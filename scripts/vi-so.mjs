@@ -48,9 +48,14 @@ function speakToken(tok) {
   return w;
 }
 
+// OmniVoice nuốt chữ "nghìn" (đo 27/11/2026, giọng default: "mười hai nghìn bảy trăm" → nghe "mười hai bảy trăm",
+// "ba nghìn bốn trăm" → "ba tư"); "ngàn" đọc đúng 12/12 lần thử → mọi "nghìn" gửi đi (kể cả chữ viết sẵn) đổi thành "ngàn".
+// Phụ đề vẫn theo câu gốc. "lẻ" đọc được ("linh" bị nuốt) nên giữ "lẻ".
+const SAY = { 'nghìn': 'ngàn', 'Nghìn': 'Ngàn', 'NGHÌN': 'NGÀN' };
+const fixWord = (w) => w.replace(/^([("“'‘]*)(nghìn|Nghìn|NGHÌN)(?=[.,;:!?…)"”'’]*$)/u, (_, p, x) => p + SAY[x]);
 export function speakVi(text) {
   const toks = text.split(/\s+/).filter(Boolean);
-  const parts = toks.map(speakToken);
+  const parts = toks.map((t) => speakToken(t).map(fixWord));
   return { spoken: parts.flat().join(' '), counts: parts.map((p) => p.length), changed: parts.some((p, i) => p.length !== 1 || p[0] !== toks[i]) };
 }
 

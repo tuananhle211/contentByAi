@@ -3,7 +3,7 @@
 // Hướng CHÂN THẬT (người dùng 20/11): thế giới thật (bệnh phong, trại phong, điện tín, xe khách Cẩm Phả 1996), cái rợn nhỏ, chối được
 // (tiếng gõ, mùi thuốc lào), đúng MỘT khoảnh khắc "không thể": tiếng gõ thứ tư từ trong tủ, chỉ tôi và bà nghe, bố bảo là gió.
 import * as thumbs from '/videos/142-ong-ke-tieng-go-thu-tu/thumbs.js';
-import { AMBER, COLD, shade, cold, tag, quote, chapter, nextScene, subScene, oil, hearth, broom } from '/channel/nhan-gian.js';
+import { AMBER, COLD, shade, cold, tag, quote, chapter, nextScene, subScene, oil, hearth, broom, doc } from '/channel/nhan-gian.js';
 import { sanNha, SAN, congNha, CONG, suong, baiMo, mam, gocDa } from '/channel/nhan-gian-babi.js';
 import { ngoXom, bepVach } from '/channel/nhan-gian-magiau.js';
 import {
@@ -15,7 +15,6 @@ import { dollBike } from '/channel/nhan-gian-doll.js';
 const after = (k, c, off = 0) => k.t > k.cue(c, off);
 const black = (k, c = '#07060a') => { k.ctx.fillStyle = c; k.ctx.fillRect(-200, -200, k.W + 400, k.H + 400); };
 const zoom = (k, cx, cy, s, fn) => k.group({ x: cx, y: cy, s }, () => k.group({ x: -cx, y: -cy }, fn));
-const grain = (sc) => ({ ...sc, draw(k) { const s = 1 + 0.05 * Math.min(1, k.t / Math.max(1, k.d)); k.group({ x: k.W / 2, y: k.H / 2, s }, () => k.group({ x: -k.W / 2, y: -k.H / 2 }, () => sc.draw(k))); sepia(k, 0.72); } });
 const DAY = { x: 960, y: 300, r: 1700 };
 const dimDay = (k) => shade(k, 0.18, [DAY], { vig: 0.45 });
 const dimDusk = (k, x = 960) => shade(k, 0.5, [{ x, y: 560, r: 1100, warm: 1 }], { vig: 0.5 });
@@ -94,7 +93,7 @@ Một ảnh thờ ghi năm 1968, một tờ giấy báo tử ghi năm 1996, mộ
     },
     {
       say: '{a}Đây là Nhân Gian Chưa Kể. Nếu bạn muốn nghe tiếp những chuyện chưa có lời giải, hãy bấm đăng ký. {b}Còn bây giờ, xin bạn tắt bớt đèn.',
-      draw(k) { black(k); const fade = 1 - k.at('b', 3, 'linear') * 0.7; oil(k, 960, 790, 2.1); shade(k, 0.84, [{ x: 960, y: 620, r: 680 * fade, warm: 1, flicker: 1 }], { vig: 0.5 }); k.text('NHÂN GIAN CHƯA KỂ', 960, 300, { size: 92, font: 'title', color: AMBER, fx: 'fade', p: k.at('a', 1) * fade }); },
+      draw(k) { black(k); const fade = 1 - k.at('b', 3, 'linear') * 0.7; oil(k, 960, 790, 2.1); shade(k, 0.84, [{ x: 960, y: 620, r: 680 * fade, warm: 1, flicker: 1 }], { vig: 0.5 }); k.text('NHÂN GIAN CHƯA KỂ', 960, 300, { size: 92, maxWidth: 760, font: 'title', color: AMBER, fx: 'fade', p: k.at('a', 1) * fade }); },
     },
 
     // ===== CHƯƠNG 1 =====
@@ -335,6 +334,7 @@ Một ảnh thờ ghi năm 1968, một tờ giấy báo tử ghi năm 1996, mộ
     },
     {
       say: '{a}Tối ấy cô Thoa đạp xe chở tôi về. Cô và bà nói chuyện dưới bếp đến khuya. Tôi chỉ nghe được tiếng cô, càng lúc càng to, còn bà thì im lặng. {b}Sáng hôm sau, cô ra bưu điện xã đánh điện cho bố tôi. Bức điện chỉ có mấy chữ: {q}Anh Thắng về ngay. Chuyện của bố.',
+      vs: (k) => (after(k, 'b') ? 0.88 : undefined),
       draw(k) {
         if (k.t < k.cue('b')) { bepVach(k); hearth(k, 1300, 900, 1.2, 0.7); ch(k, 760, 980, 360, { ...CO, view: 'side', face: 'angry', arms: 'point', talk: 0.7 }); ch(k, 1080, 990, 330, { ...BA, view: 'side', flip: true, action: 'sit', face: 'blank', arms: 'chest' }); shade(k, 0.74, [{ x: 1300, y: 820, r: 640, warm: 1, flicker: 1 }], { vig: 0.55 }); return; }
         dienTin(k, { p: k.at('q', 3, 'linear') }); shade(k, 0.3, [{ x: 960, y: 540, r: 900 }], { vig: 0.5 });
@@ -591,5 +591,6 @@ const SO = [
   ['Tháng Chạp 1993', 'Thằng cháu ngủ hở chân. Đắp cho nó. Bà nó mắng.'],
   ['13 tháng 11 năm 1996', 'Đêm nay về. Lộc không chở. Thì đi bộ.'],
 ];
-video.scenes = video.scenes.map(grain);
-export default video;
+// 24/11/2026: người dùng chuyển mọi video sang khung dọc 1080×1920 (kể cả video dài). Cảnh vẫn vẽ trên khung ngang,
+// doc() chiếu vào khung dọc, máy quay tự bám nhân vật, đẩy chậm 5%, phủ sepia; thumbnail vẫn 16:9.
+export default doc(video, { post: (k) => sepia(k, 0.72) });

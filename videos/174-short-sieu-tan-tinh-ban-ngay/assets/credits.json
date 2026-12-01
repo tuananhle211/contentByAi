@@ -1,0 +1,52 @@
+[
+  {
+    "name": "trai-dat-that",
+    "file": "assets/trai-dat-that.jpg",
+    "w": 2560,
+    "h": 2560,
+    "src": "commons",
+    "id": "File:The Blue Marble, AS17-148-22727.jpg",
+    "title": "The Blue Marble, AS17-148-22727",
+    "author": "Harrison Schmitt / Apollo 17",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Blue_Marble,_AS17-148-22727.jpg"
+  },
+  {
+    "name": "betelgeuse",
+    "file": "assets/betelgeuse.jpg",
+    "w": 2560,
+    "h": 2560,
+    "src": "commons",
+    "id": "File:Betelgeuse captured by ALMA.jpg",
+    "title": "Betelgeuse captured by ALMA",
+    "author": "ALMA (ESO/NAOJ/NRAO)/E. O’Gorman/P. Kervella",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Betelgeuse_captured_by_ALMA.jpg"
+  },
+  {
+    "name": "lap-ho",
+    "file": "assets/lap-ho.jpg",
+    "w": 2560,
+    "h": 2560,
+    "src": "commons",
+    "id": "File:Photo of the constellation Orion produced by NOIRLab in collaboration with Eckhard Slawik, a German astrophotographer (orion).jpg",
+    "title": "Photo of the constellation Orion produced by NOIRLab in collaboration with Eckhard Slawik, a German astrophotographer (orion)",
+    "author": "E. Slawik/NOIRLab/NSF/AURA/M. Zamani",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Photo_of_the_constellation_Orion_produced_by_NOIRLab_in_collaboration_with_Eckhard_Slawik,_a_German_astrophotographer_(orion).jpg"
+  },
+  {
+    "name": "cua",
+    "file": "assets/cua.jpg",
+    "w": 2560,
+    "h": 2560,
+    "src": "commons",
+    "id": "File:Crab Nebula.jpg",
+    "title": "Crab Nebula",
+    "author": "NASA, ESA, J. Hester and A. Loll (Arizona State University)",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Crab_Nebula.jpg"
+  }
+]

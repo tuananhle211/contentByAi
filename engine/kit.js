@@ -501,6 +501,7 @@ export class Kit {
     if (a <= 0) return;
     const { W, H } = this;
     const c = (this._dark ??= Object.assign(document.createElement('canvas'), { width: W, height: H }));
+    if (c.width !== W || c.height !== H) { c.width = W; c.height = H; } // khung dọc chiếu cảnh ngang: W/H đổi theo cảnh
     const g = c.getContext('2d');
     g.globalCompositeOperation = 'source-over';
     g.clearRect(0, 0, W, H);
@@ -545,15 +546,18 @@ export class Kit {
     const { ctx } = this;
     ctx.save(); ctx.setTransform(1, 0, 0, 1, 0, 0);
     ctx.fillStyle = `rgba(${color},${0.85 * (1 - u) ** 2 * (u < 0.15 || u > 0.3 ? 1 : 0.3)})`;
-    ctx.fillRect(0, 0, this.W, this.H); ctx.restore();
+    ctx.fillRect(0, 0, ctx.canvas.width, ctx.canvas.height); ctx.restore(); // cả khung thật (khung dọc: cảnh ngang chiếu trong dải, xem doc() kênh Nhân Gian)
   }
 
   // Viền tối quanh khung.
   vignette(a = 0.5) {
-    const { ctx, W, H } = this;
-    const g = ctx.createRadialGradient(W / 2, H / 2, H * 0.35, W / 2, H / 2, W * 0.7);
+    const { ctx } = this;
+    // this._vband = { x, y, w, h }: cảnh ngang đang chiếu trong một dải của khung dọc → viền tối theo dải đó (toạ độ khung thật)
+    const b = this._vband ?? { x: 0, y: 0, w: this.W, h: this.H };
+    const cx = b.x + b.w / 2, cy = b.y + b.h / 2;
+    const g = ctx.createRadialGradient(cx, cy, Math.min(b.w, b.h) * 0.35, cx, cy, Math.max(b.w, b.h) * 0.7);
     g.addColorStop(0, 'rgba(0,0,0,0)'); g.addColorStop(1, `rgba(0,0,0,${a})`);
-    ctx.save(); ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.fillStyle = g; ctx.fillRect(0, 0, W, H); ctx.restore();
+    ctx.save(); ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.fillStyle = g; ctx.fillRect(b.x, b.y, b.w, b.h); ctx.restore();
   }
 
   // Đôi mắt phát sáng trong bóng tối (tự chớp).

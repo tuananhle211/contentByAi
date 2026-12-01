@@ -6,9 +6,10 @@ import path from 'node:path';
 import http from 'node:http';
 import crypto from 'node:crypto';
 import { spawn } from 'node:child_process';
-import { ROOT } from '../scripts/lib.mjs';
+import { ROOT, outDir, outputFile } from '../scripts/lib.mjs';
 import * as yt from '../scripts/youtube.mjs';
 import { videoReport, advice } from '../scripts/analytics.mjs';
+import { exportPubler, shareStatus, stopShare } from './facebook.mjs';
 
 const PORT = +(process.env.STUDIO_PORT ?? 5180);
 const BASE = `http://127.0.0.1:${PORT}`;
@@ -48,8 +49,9 @@ function dirSize(d) {
   return n;
 }
 function cleanupVideo(slug) {
-  const out = path.join(ROOT, 'output', slug);
-  if (!/^[\w-]+$/.test(slug) || !out.startsWith(path.join(ROOT, 'output') + path.sep) || !fs.existsSync(out)) return 0;
+  if (!/^[\w-]+$/.test(slug)) return 0;
+  const out = outDir(slug);
+  if ( !out.startsWith(path.join(ROOT, 'output') + path.sep) || !fs.existsSync(out)) return 0;
   let freed = 0;
   for (const e of fs.readdirSync(out, { withFileTypes: true })) {
     if (!HEAVY(e.name, e.isDirectory())) continue;
@@ -64,7 +66,7 @@ function scanVideos(db) {
   const dir = path.join(ROOT, 'videos');
   return fs.readdirSync(dir).filter((d) => fs.existsSync(path.join(dir, d, 'video.js'))).sort().map((slug) => {
     const src = fs.readFileSync(path.join(dir, slug, 'video.js'), 'utf8');
-    const out = path.join(ROOT, 'output', slug);
+    const out = outDir(slug);
     const ytj = readJson(path.join(out, 'youtube.json'));
     const timing = readJson(path.join(out, 'timing.json'));
     const mp4 = path.join(out, 'video.mp4');
@@ -77,12 +79,14 @@ function scanVideos(db) {
       title: ytj?.title ?? src.match(/title:\s*(['"`])(.+?)\1/)?.[2] ?? slug,
       // bản render thật > chủ đề trong Studio > dò mã nguồn (meta có thể sinh từ shortMeta() nên không chứa chữ format: 'short')
       format: timing?.format ?? topic?.format ?? (/format:\s*['"]short['"]/.test(src) || /^\d+-short-/.test(slug) ? 'short' : 'long'),
+      vertical: !!timing?.vertical, // video dài khung dọc 9:16 (meta.vertical, từ 24/11/2026)
       channel: uploaded?.channel ?? topic?.channel ?? db.channels[0]?.id,
       topic: topic?.id,
       duration: timing?.total, scenes: timing?.scenes.length,
       rendered: !!stat, size: stat?.size, renderedAt: stat?.mtime,
       disk: dirSize(out), // tổng dung lượng output/<slug> (để dọn ổ đĩa)
-      sourceChangedAt: fs.statSync(path.join(dir, slug, 'video.js')).mtime,
+      // mọi file .js của video (chế độ song song: hình nằm ở hinh-*.js, chung.js), không chỉ video.js
+      sourceChangedAt: new Date(Math.max(...fs.readdirSync(path.join(dir, slug)).filter((f) => f.endsWith('.js') && f !== 'thumbs.js').map((f) => fs.statSync(path.join(dir, slug, f)).mtimeMs))),
       thumb: fs.existsSync(path.join(out, 'thumbnail.jpg')) ? `/output/${slug}/thumbnail.jpg?v=${fs.statSync(path.join(out, 'thumbnail.jpg')).mtimeMs}` : null,
       description: fs.existsSync(path.join(out, 'description.txt')) ? fs.readFileSync(path.join(out, 'description.txt'), 'utf8') : null,
       ytDescription: ytj?.description ?? null,
@@ -200,7 +204,7 @@ function pump() {
 }
 
 // ---------- trạng thái đăng của từng video ----------
-const uploadedFile = (slug) => path.join(ROOT, 'output', slug, 'uploaded.json');
+const uploadedFile = (slug) => path.join(outDir(slug), 'uploaded.json');
 const ytCache = new Map();
 const anaCache = new Map();
 function syncTopic(slug, st) {
@@ -246,7 +250,7 @@ async function stats(channel, refresh) {
 // Video đăng tay trên YouTube Studio có tiêu đề trùng video trong xưởng → tự liên kết, rồi tự đặt thumbnail.jpg của xưởng
 // (người dùng yêu cầu 09/11 để khỏi đặt tay). Mỗi video chỉ đặt một lần (uploaded.json → thumbSet).
 async function autoThumb(slug) {
-  const f = uploadedFile(slug), up = readJson(f), img = path.join(ROOT, 'output', slug, 'thumbnail.jpg');
+  const f = uploadedFile(slug), up = readJson(f), img = path.join(outDir(slug), 'thumbnail.jpg');
   if (!up || up.thumbSet || up.thumbFail || !fs.existsSync(img)) return;
   try {
     const token = await yt.accessToken(up.channel);
@@ -311,7 +315,7 @@ function planChannel(db, chId, reset) {
 }
 
 // ---------- HTTP ----------
-const MIME = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.css': 'text/css; charset=utf-8', '.json': 'application/json', '.jpg': 'image/jpeg', '.png': 'image/png', '.mp4': 'video/mp4', '.ttf': 'font/ttf', '.svg': 'image/svg+xml' };
+const MIME = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.css': 'text/css; charset=utf-8', '.json': 'application/json', '.jpg': 'image/jpeg', '.png': 'image/png', '.mp4': 'video/mp4', '.ttf': 'font/ttf', '.svg': 'image/svg+xml', '.csv': 'text/csv; charset=utf-8' };
 
 function sendFile(req, res, file) {
   if (!fs.existsSync(file) || fs.statSync(file).isDirectory()) { res.writeHead(404); res.end('Không tìm thấy'); return; }
@@ -358,7 +362,7 @@ async function route(req, res) {
   if (p === '/') return sendFile(req, res, path.join(ROOT, 'studio', 'index.html'));
   for (const dir of ['studio', 'output', 'engine']) {
     if (p.startsWith(`/${dir}/`)) {
-      const f = path.join(ROOT, p);
+      const f = dir === 'output' ? outputFile(p) : path.join(ROOT, p);
       if (!f.startsWith(path.join(ROOT, dir) + path.sep)) return json(res, 403, { error: 'path' });
       return sendFile(req, res, f);
     }
@@ -521,6 +525,18 @@ async function route(req, res) {
     }
     return json(res, 200, { freed, done, skipped });
   }
+  // Gói Facebook qua Publer: { slugs, start (ISO | null = Publer tự xếp), gapHours } → CSV mỗi kênh + link tạm cho Publer tải video.
+  if (p === '/api/facebook/publer' && M === 'POST') {
+    const b = await body(req);
+    const slugs = [...new Set((Array.isArray(b.slugs) ? b.slugs : []).filter((x) => typeof x === 'string' && /^[\w-]+$/.test(x)))];
+    if (!slugs.length) return json(res, 400, { error: 'Chưa chọn video nào' });
+    const gap = Math.min(Math.max(+b.gapHours || 24, 1), 24 * 14);
+    const db = load();
+    try { return json(res, 200, await exportPubler(db, scanVideos(db), { slugs, start: b.start || null, gapHours: gap })); }
+    catch (e) { return json(res, 400, { error: e.message }); }
+  }
+  if (p === '/api/facebook/share' && M === 'GET') return json(res, 200, shareStatus());
+  if (p === '/api/facebook/share/stop' && M === 'POST') { stopShare(); return json(res, 200, { ok: true }); }
   if (p === '/api/jobs' && M === 'POST') {
     const b = await body(req);
     if (!fs.existsSync(path.join(ROOT, 'videos', path.basename(b.slug ?? ''), 'video.js'))) return json(res, 400, { error: 'Không có video' });

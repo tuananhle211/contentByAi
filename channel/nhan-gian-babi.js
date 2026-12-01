@@ -105,8 +105,8 @@ export function anhCuoi(k, x, y, s = 1, o = {}) {
   P(ctx, '#5a3e28', 4, () => ctx.rect(-118, -148, 236, 296)); P(ctx, '#c8c2b4', 2, () => ctx.rect(-98, -128, 196, 256));
   ctx.save(); ctx.beginPath(); ctx.rect(-98, -128, 196, 256); ctx.clip();
   ctx.fillStyle = '#a8a298'; ctx.fillRect(-98, -128, 196, 256);
-  doll(k, -42, 130, 230, { kind: 'man', skin: '#cfc9bc', hair: 'short', hairColor: '#2c2a26', top: '#4e4c48', topStyle: 'shirt', pants: '#3a3834', shadow: false, face: 'calm' });
-  doll(k, 44, 130, 220, { kind: 'woman', skin: '#d8d2c6', hair: 'bun', hairColor: '#2c2a26', top: o.flower ? '#b4574f' : '#7e7a72', topStyle: 'canh', print: 'flower', printColor: '#d8d2c6', pants: '#3a3834', shadow: false, face: 'calm' });
+  doll(k, -42, 130, 230, { kind: 'man', skin: '#cfc9bc', hair: 'short', hairColor: '#2c2a26', top: '#4e4c48', topStyle: 'shirt', pants: '#3a3834', shadow: false, face: 'calm', vw: 0 });
+  doll(k, 44, 130, 220, { kind: 'woman', skin: '#d8d2c6', hair: 'bun', hairColor: '#2c2a26', top: o.flower ? '#b4574f' : '#7e7a72', topStyle: 'canh', print: 'flower', printColor: '#d8d2c6', pants: '#3a3834', shadow: false, face: 'calm', vw: 0 });
   ctx.restore(); ctx.restore();
 }
 // ---------- giày len hồng: nhìn nghiêng một đôi. Đáy (x, y), rộng ~170·s. o.mud (bùn 0..1), o.ash (cháy dở)

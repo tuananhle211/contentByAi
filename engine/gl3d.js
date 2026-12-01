@@ -35,6 +35,15 @@ export function three(k, key, build, update, x = 0, y = 0, w = k.W, h = k.H, o =
   renderer.setClearColor(0x000000, 0);
   renderer.render(st.scene, st.camera);
   k.ctx.save(); k.ctx.globalAlpha *= o.alpha ?? 1; k.ctx.drawImage(renderer.domElement, x, y, w, h); k.ctx.restore();
+  return st;
+}
+
+// Toạ độ màn hình (trong khung x,y,w,h đã truyền cho three) của một vật 3D hoặc điểm [x,y,z] — dùng để đặt nhãn 2D lên cảnh 3D.
+// Gọi SAU three(): const st = three(...); const [sx, sy, front] = toScreen(st, st.planets.earth, 0, 0, W, H);
+export function toScreen(st, obj, x = 0, y = 0, w, h) {
+  const v = Array.isArray(obj) ? new THREE.Vector3(...obj) : obj.getWorldPosition(new THREE.Vector3());
+  v.project(st.camera);
+  return [x + (v.x + 1) / 2 * w, y + (1 - v.y) / 2 * h, v.z < 1];
 }
 
 // Bầu trời sao 3D (điểm sáng trên mặt cầu lớn), kích thước theo độ sáng.

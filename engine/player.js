@@ -55,9 +55,10 @@ async function loadImages(slug, map = {}) {
 window.__setup = async ({ slug, timing: tm, bust = '' }) => {
   video = (await import(`/videos/${slug}/video.js${bust}`)).default;
   timing = tm;
-  [W, H] = video.meta.format === 'short' ? [1080, 1920] : [1920, 1080];
+  // meta.vertical: video dài khung dọc (từ 24/11/2026) — vẫn là video dài, thumbnail vẫn 16:9
+  [W, H] = video.meta.format === 'short' || video.meta.vertical ? [1080, 1920] : [1920, 1080];
   canvas.width = W; canvas.height = H;
-  await Promise.all(['56px "Patrick Hand"', '56px Pangolin', '500 56px "Be Vietnam Pro"', '600 56px "Be Vietnam Pro"', '800 56px "Be Vietnam Pro"'].map((f) => document.fonts.load(f, 'Tiếng Việt')));
+  await Promise.all(['56px "Patrick Hand"', '56px Pangolin', '500 56px "Be Vietnam Pro"', '600 56px "Be Vietnam Pro"', '800 56px "Be Vietnam Pro"', '700 56px "Playfair Display"', 'italic 500 56px "Playfair Display"', '500 56px "IBM Plex Mono"'].map((f) => document.fonts.load(f, 'Tiếng Việt')));
   brush = video.meta.look === 'brush' ? makeBrush(W, H, video.meta.brush ?? {}) : null;
   sctx = brush ? brush.buf.getContext('2d') : ctx;
   kit = new Kit(brush ? brush.buf : canvas, { W, H, images: await loadImages(slug, video.meta.images), style: video.meta.style });
@@ -95,7 +96,7 @@ function drawCaptions(gt) {
   if (!cap) return;
   const clean = video.meta.style === 'clean';
   let size = W < H ? (clean ? 76 : 84) : 60;
-  const y = W < H ? H * 0.74 : H - 90;
+  const y = video.meta.captionY ?? (W < H ? H * 0.74 : H - 90); // video dài khung dọc: doc() đặt ngay dưới dải hình
   const font = (s) => (clean ? `800 ${s}px "Be Vietnam Pro"` : `${s}px Pangolin`);
   ctx.save();
   ctx.font = font(size);
@@ -183,6 +184,16 @@ window.__frame = async (gt, q = 0.92) => { await renderReady(gt); return canvas.
 window.__frameTip = async (gt) => [await window.__frame(gt), window.__tipActive];
 
 window.__thumbnail = () => {
+  // video dài khung dọc: thumbnail YouTube vẫn 16:9 → vẽ thumbnail(k) trên khung ngang riêng
+  if (video.meta.vertical && video.meta.format !== 'short' && video.thumbnail) {
+    const c = Object.assign(document.createElement('canvas'), { width: 1920, height: 1080 });
+    const tk = new Kit(c, { W: 1920, H: 1080, images: kit.images, style: video.meta.style });
+    tk.credits = kit.credits;
+    tk.ctx.drawImage(makePaper(1920, 1080), 0, 0);
+    tk.begin({ scene: 999, t: 1e9, d: 1, gt: 0, cues: {}, still: true, pencil: false });
+    video.thumbnail(tk);
+    return c.toDataURL('image/png');
+  }
   for (const c of new Set([ctx, sctx])) c.setTransform(1, 0, 0, 1, 0, 0);
   if (brush) sctx.clearRect(0, 0, W, H); else ctx.drawImage(paper, 0, 0);
   // không có thumbnail(k) riêng → dùng khung cuối cảnh đầu (đủ cue thật của cảnh đó)

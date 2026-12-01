@@ -31,8 +31,8 @@ export function shade(k, a = 0.8, lights = [], o = {}) {
 export function cold(k, a = 0.85) {
   const { ctx } = k;
   ctx.save(); ctx.setTransform(1, 0, 0, 1, 0, 0);
-  ctx.globalCompositeOperation = 'color'; ctx.globalAlpha = a; ctx.fillStyle = '#3d5b86'; ctx.fillRect(0, 0, k.W, k.H);
-  ctx.globalCompositeOperation = 'multiply'; ctx.globalAlpha = 0.35 * a; ctx.fillStyle = '#5a7aa8'; ctx.fillRect(0, 0, k.W, k.H);
+  ctx.globalCompositeOperation = 'color'; ctx.globalAlpha = a; ctx.fillStyle = '#3d5b86'; ctx.fillRect(0, 0, ctx.canvas.width, ctx.canvas.height);
+  ctx.globalCompositeOperation = 'multiply'; ctx.globalAlpha = 0.35 * a; ctx.fillStyle = '#5a7aa8'; ctx.fillRect(0, 0, ctx.canvas.width, ctx.canvas.height);
   ctx.restore();
 }
 // Hạt bụi bay trong vùng sáng.
@@ -48,27 +48,37 @@ export function dust(k, x, y, w, h, n = 26, a = 0.5) {
 }
 
 // ---------- chữ ----------
+// Khung dọc (doc() bên dưới): chữ không vẽ trong cảnh mà xếp hàng k._vq, vẽ sau ở vùng chữ của khung dọc.
+const portrait = (k) => k.H > k.W;
 // Nhãn thời gian / địa điểm góc trên trái (vẽ sau shade).
 export function tag(k, text, cue = 0) {
+  if (k._vq) return void k._vq.push(() => tag(k, text, cue));
   const p = k.at(cue, 0.8);
+  if (portrait(k)) return void k.text(text, 44, (k._vy0 ?? VY0) + 52, { size: 32, font: 'title', align: 'left', color: AMBER, fx: 'fade', p, maxWidth: k.W - 88, outline: '#000', outlineWidth: 6 });
   k.text(text, 70, 70, { size: 34, font: 'title', align: 'left', color: AMBER, fx: 'fade', p, outline: '#000', outlineWidth: 6 });
 }
-// Câu thoại / câu chốt: chữ trắng ngà ở dưới khung, hiện mờ dần (vẽ sau shade).
+// Câu thoại / câu chốt: chữ trắng ngà ở dưới khung, hiện mờ dần (vẽ sau shade). Khung dọc: vùng chữ phía trên hình.
 export function quote(k, text, cue, o = {}) {
+  if (k._vq) return void k._vq.push(() => quote(k, text, cue, o));
   const p = k.at(cue, o.dur ?? 0.9);
   if (p <= 0) return;
   if (o.until != null && k.t > k.cue(o.until)) return;
+  if (portrait(k)) {
+    const size = Math.round(Math.min(76, Math.max(58, (o.size ?? 50) * 1.15)));
+    return void k.text(text, k.W / 2, (k._vy0 ?? VY0) / 2 + 10, { size, font: o.font ?? 'title', color: o.color ?? PAPER, fx: 'fade', p, maxWidth: k.W - 100, lineHeight: 1.18, outline: '#000', outlineWidth: 10 });
+  }
   k.text(text, o.x ?? k.W / 2, o.y ?? 975, { size: o.size ?? 50, font: o.font ?? 'title', color: o.color ?? PAPER, fx: 'fade', p, maxWidth: 1600, outline: '#000', outlineWidth: 8 });
 }
 // Thẻ chương: hiện 3 giây đầu cảnh, nền tối mờ.
 export function chapter(k, n, title) {
+  if (k._vq) return void k._vq.push(() => chapter(k, n, title));
   const a = k.still ? 0 : Math.min(1, k.t / 0.4) * Math.max(0, Math.min(1, (3.2 - k.t) / 0.6));
   if (a <= 0) return;
-  const { ctx } = k;
-  ctx.save(); ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.globalAlpha = a * 0.75; ctx.fillStyle = '#05060a'; ctx.fillRect(0, 0, k.W, k.H); ctx.restore();
+  const { ctx } = k, v = portrait(k), cy = v ? (k._vy0 ?? VY0) + 540 : 515;
+  ctx.save(); ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.globalAlpha = a * 0.75; ctx.fillStyle = '#05060a'; ctx.fillRect(0, 0, ctx.canvas.width, ctx.canvas.height); ctx.restore();
   ctx.save(); ctx.globalAlpha = a;
-  k.text(`CHƯƠNG ${n}`, k.W / 2, 470, { size: 36, font: 'title', color: AMBER });
-  k.text(title, k.W / 2, 560, { size: 84, font: 'title', color: PAPER, maxWidth: 1600 });
+  k.text(`CHƯƠNG ${n}`, k.W / 2, cy - (v ? 110 : 45), { size: v ? 40 : 36, font: 'title', color: AMBER });
+  k.text(title, k.W / 2, cy + (v ? 10 : 45), { size: v ? 88 : 84, font: 'title', color: PAPER, maxWidth: v ? k.W - 120 : 1600 });
   ctx.restore();
 }
 // Tờ giấy bản ghi các điều dặn: items = [[chữ, cue], …].
@@ -357,43 +367,171 @@ export function hospital(k) {
 }
 
 // ---------- cuối video (tông tối, thay cho template sáng) ----------
-// Poster tập sau: say chứa {next}. art(k) vẽ trong khung 1120×560 tâm (960, 520).
+// Poster tập sau: say chứa {next}. art(k) vẽ trong khung 1120×560 tâm (960, 520). Khung dọc: poster thu vào giữa, chữ bên dưới.
 export function nextScene({ say, title, hook, art, sfx = [] }) {
   return {
-    say, sfx: [['gong', 'next', 0.35], ...sfx],
+    say, sfx: [['gong', 'next', 0.35], ...sfx], vnative: true,
     draw(k) {
-      const { ctx } = k;
+      const { ctx } = k, v = portrait(k);
       ctx.fillStyle = '#07080c'; ctx.fillRect(-100, -100, k.W + 200, k.H + 200);
       const p = k.at('next', 0.9);
-      k.text('TẬP SAU', k.W / 2, 110, { size: 56, font: 'title', color: AMBER, fx: 'fade', p });
-      ctx.save(); ctx.globalAlpha = p; ctx.beginPath(); ctx.rect(400, 200, 1120, 600); ctx.clip();
-      if (art) art(k);
+      // khung poster: ngang = (400, 200, 1120×600); dọc = cùng khung thu 0,857 lần, đặt từ y 520
+      const [fx, fy, fs] = v ? [60, 520, 960 / 1120] : [400, 200, 1];
+      k.text('TẬP SAU', k.W / 2, v ? 430 : 110, { size: v ? 60 : 56, font: 'title', color: AMBER, fx: 'fade', p });
+      ctx.save(); ctx.globalAlpha = p; ctx.beginPath(); ctx.rect(fx, fy, 1120 * fs, 600 * fs); ctx.clip();
+      if (art) { const W = k.W, H = k.H; k.group({ x: fx - 400 * fs, y: fy - 200 * fs, s: fs }, () => { k.W = 1920; k.H = 1080; try { art(k); } finally { k.W = W; k.H = H; } }); }
       ctx.restore();
-      ctx.save(); ctx.globalAlpha = p; ctx.strokeStyle = 'rgba(239,228,204,0.6)'; ctx.lineWidth = 4; ctx.strokeRect(400, 200, 1120, 600); ctx.restore();
-      k.text(title, k.W / 2, 880, { size: 62, font: 'title', color: PAPER, fx: 'fade', p: k.at(k.cue('next', 0.6), 0.8), maxWidth: 1600 });
-      if (hook) k.text(hook, k.W / 2, 975, { size: 40, color: COLD, fx: 'fade', p: k.at(k.cue('next', 1.4), 0.8), maxWidth: 1600 });
+      ctx.save(); ctx.globalAlpha = p; ctx.strokeStyle = 'rgba(239,228,204,0.6)'; ctx.lineWidth = 4; ctx.strokeRect(fx, fy, 1120 * fs, 600 * fs); ctx.restore();
+      // tiêu đề nhiều dòng: đo trước (p 0 chỉ trả kích thước) rồi đặt mép trên ngay dưới khung poster, không đè khung
+      const to = { size: v ? 64 : 62, font: 'title', color: PAPER, fx: 'fade', maxWidth: v ? 980 : 1600 };
+      const ty = (v ? 1075 : 845) + k.text(title, 0, 0, { ...to, p: 0 }).h / 2, tb = k.text(title, k.W / 2, ty, { ...to, p: k.at(k.cue('next', 0.6), 0.8) });
+      // dòng hook đặt ngay dưới tiêu đề (tiêu đề dài xuống 2–3 dòng thì hook lùi xuống theo)
+      if (hook) k.text(hook, k.W / 2, Math.max(v ? 1265 : 975, ty + tb.h / 2 + (v ? 50 : 40)), { size: v ? 44 : 40, color: COLD, fx: 'fade', p: k.at(k.cue('next', 1.4), 0.8), maxWidth: v ? 960 : 1600 });
     },
   };
 }
-// Mời đăng ký: say chứa {q} (câu hỏi) và {sub}.
+// Mời đăng ký: say chứa {q} (câu hỏi) và {sub}. art(k) vẽ trên khung ngang 1920×1080 (khung dọc: chiếu vào dải hình).
 export function subScene({ say, question, channel = 'Nhân Gian Chưa Kể', art }) {
   return {
-    say, sfx: [['click', ['sub', 1.6], 0.6]],
+    say, sfx: [['click', ['sub', 1.6], 0.6]], vnative: true,
     draw(k) {
-      const { ctx } = k;
+      const { ctx } = k, v = portrait(k), y0 = k._vy0 ?? VY0;
       ctx.fillStyle = '#07080c'; ctx.fillRect(-100, -100, k.W + 200, k.H + 200);
-      if (art) art(k);
-      k.text(question, k.W / 2, 330, { size: 70, font: 'title', color: PAPER, fx: 'fade', p: k.at('q', 1), maxWidth: 1500 });
-      const p = k.at('sub', 0.6), clicked = k.t > k.cue('sub', 1.6);
+      if (art) { if (v) { const W = k.W, H = k.H; k.group({ x: k.W / 2 - 960, y: y0 }, () => { k.W = 1920; k.H = 1080; try { art(k); } finally { k.W = W; k.H = H; } }); } else art(k); }
+      k.text(question, k.W / 2, v ? y0 + 230 : 330, { size: 70, font: 'title', color: PAPER, fx: 'fade', p: k.at('q', 1), maxWidth: v ? 960 : 1500 });
+      const p = k.at('sub', 0.6), clicked = k.t > k.cue('sub', 1.6), by = v ? y0 + 560 : 560;
       if (p > 0) {
         ctx.save(); ctx.globalAlpha = p;
-        B(ctx, clicked ? '#3a3a3a' : '#b0302a', () => ctx.roundRect(710, 560, 500, 120, 60), 0);
+        B(ctx, clicked ? '#3a3a3a' : '#b0302a', () => ctx.roundRect(k.W / 2 - 250, by, 500, 120, 60), 0);
         ctx.restore();
-        k.text(clicked ? 'ĐÃ ĐĂNG KÝ' : 'ĐĂNG KÝ', k.W / 2, 622, { size: 52, font: 'title', color: '#fff', p });
-        k.text(channel, k.W / 2, 780, { size: 48, font: 'title', color: AMBER, fx: 'fade', p: k.at(k.cue('sub', 0.6), 0.8) });
+        k.text(clicked ? 'ĐÃ ĐĂNG KÝ' : 'ĐĂNG KÝ', k.W / 2, by + 62, { size: 52, font: 'title', color: '#fff', p });
+        k.text(channel, k.W / 2, by + 220, { size: 48, font: 'title', color: AMBER, fx: 'fade', p: k.at(k.cue('sub', 0.6), 0.8) });
       }
     },
   };
+}
+
+// ---------- Video dài khung dọc 1080×1920 (người dùng 24/11/2026: mọi video sang dọc, kể cả video dài) ----------
+// Cảnh vẫn vẽ trên "thế giới" ngang 1920×1080 như cũ; doc(video) chiếu thế giới ấy vào một dải của khung dọc:
+//   y 0–VY0: vùng chữ (quote) · dải hình cao 1080·VS (tag ở góc trên trái dải) · phụ đề cứng ở mép dưới dải (meta.captionY).
+// Máy quay tự bám nhân vật: trước khi vẽ, dò vị trí mọi doll() trong cảnh (mỗi 0,25 giây), lấy tâm nhóm (người đang nói
+// nặng ký hơn), làm mượt; đổi cảnh con (cắt) thì máy quay nhảy theo, cùng cảnh thì lia. Ghi đè từng cảnh bằng
+//   vx: 1200 | (k) => x | [[0, 700], ['b', 1300], ['c', 960, 'cut']]   (mốc: giây|cue, x, 'cut' = nhảy; mặc định lia 1,2 giây)
+//   vs: 0.9 | (k) => số — độ phóng riêng cảnh này (đồ vật rộng như bức điện, cuốn sổ: thu nhỏ cho lọt khung).
+// Đồ vật muốn máy quay nhìn vào: đẩy { x, w } vào k._vprobe khi đang dò (xem so() trong nhan-gian-ke.js).
+// o = { s: VS (độ phóng), y0: VY0, push: 0.05 (máy quay đẩy chậm trong cảnh), post(k) (phủ toàn khung sau cùng, vd sepia) }.
+// Lấp hai dải ngoài dải hình (trên/dưới) bằng chính cảnh vừa vẽ: phóng phủ cả khung, nhoè (thu nhỏ rồi phóng), tối đi.
+// Facebook đánh dấu "Bordered video" (video chưa lấp đầy 9:16) khi để dải đen — 2 Short ngày 27/11/2026 bị dính, view tụt còn 0,17 lần.
+const _fb = {};
+export function fillBars(k, y0, bh, o = {}) {
+  const { ctx } = k, src = ctx.canvas, W = src.width, H = src.height;
+  const c1 = (_fb.a ??= Object.assign(document.createElement('canvas'), { width: 108, height: 130 })), c2 = (_fb.b ??= Object.assign(document.createElement('canvas'), { width: 27, height: 33 }));
+  const g1 = c1.getContext('2d'), g2 = c2.getContext('2d');
+  g1.imageSmoothingQuality = 'high'; g1.clearRect(0, 0, 108, 130); g1.drawImage(src, 0, y0, W, bh, 0, 0, 108, 130);
+  g2.imageSmoothingQuality = 'high'; g2.clearRect(0, 0, 27, 33); g2.drawImage(c1, 0, 0, 27, 33);
+  const sc = Math.max(W / 27, H / 33), dw = 27 * sc, dh = 33 * sc;
+  ctx.save(); ctx.setTransform(1, 0, 0, 1, 0, 0);
+  ctx.beginPath(); ctx.rect(0, 0, W, y0); ctx.rect(0, y0 + bh, W, H - y0 - bh); ctx.clip();
+  ctx.imageSmoothingEnabled = true; ctx.imageSmoothingQuality = 'high';
+  ctx.drawImage(c2, (W - dw) / 2, (H - dh) / 2, dw, dh);
+  ctx.fillStyle = `rgba(5,6,10,${o.dim ?? 0.45})`; ctx.fillRect(0, 0, W, H);
+  ctx.restore();
+  // mép dải hình hoà vào phần lấp (không còn đường cắt cứng)
+  const d = o.dim ?? 0.45, g = ctx.createLinearGradient(0, y0, 0, y0 + bh);
+  g.addColorStop(0, `rgba(5,6,10,${d})`); g.addColorStop(0.07, 'rgba(5,6,10,0)'); g.addColorStop(0.93, 'rgba(5,6,10,0)'); g.addColorStop(1, `rgba(5,6,10,${d})`);
+  ctx.save(); ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.fillStyle = g; ctx.fillRect(0, y0, W, bh); ctx.restore();
+}
+export const VY0 = 320, VS = 1.2;
+export function doc(video, o = {}) {
+  const y0 = o.y0 ?? VY0, bh = 1080 * (o.s ?? VS);
+  video.meta = { ...video.meta, vertical: true, captions: video.meta.captions ?? true, captionY: video.meta.captionY ?? y0 + bh - 90, camera: 0 };
+  video.scenes = video.scenes.map((sc) => (sc.vnative ? { ...sc, draw(k) { k._vy0 = o.y0 ?? VY0; sc.draw(k); o.post?.(k); } } : docScene(sc, o)));
+  return video;
+}
+function docScene(sc, o) {
+  const y0 = o.y0 ?? VY0, track = {};
+  return {
+    ...sc,
+    draw(k) {
+      const { ctx } = k, W = k.W, H = k.H, s0 = (typeof sc.vs === 'function' ? sc.vs(k) : sc.vs) ?? o.s ?? VS, bh = 1080 * (o.s ?? VS), vis = W / s0;
+      const s = s0 * (1 + (o.push ?? 0.05) * Math.min(1, k.t / Math.max(1, k.d)));
+      const cx = aimAt(k, sc, track, vis);
+      ctx.fillStyle = '#05060a'; ctx.fillRect(-50, -50, W + 100, H + 100);
+      ctx.save(); ctx.beginPath(); ctx.rect(0, y0, W, bh); ctx.clip();
+      k._vq = []; k._vband = { x: 0, y: y0, w: W, h: bh };
+      try {
+        k.group({ x: W / 2, y: y0 + bh / 2, s }, () => k.group({ x: -cx, y: -540 }, () => { k.W = 1920; k.H = 1080; sc.draw(k); }));
+      } finally { k.W = W; k.H = H; k._vband = null; ctx.restore(); }
+      const q = k._vq; k._vq = null;
+      fillBars(k, y0, bh); // lấp dải trên/dưới bằng cảnh nhoè — không để viền đen (Facebook "Bordered video")
+      k._vy0 = y0; q.forEach((f) => f());
+      o.post?.(k);
+    },
+  };
+}
+// Tâm khung (x thế giới) lúc k.t.
+function aimAt(k, sc, tr, vis) {
+  const lo = vis / 2, hi = 1920 - vis / 2, cl = (x) => Math.max(lo, Math.min(hi, x)), v = sc.vx;
+  if (typeof v === 'number') return cl(v);
+  if (typeof v === 'function') return cl(v(k));
+  if (Array.isArray(v)) {
+    let x = v[0][1];
+    for (const kf of v.slice(1)) {
+      const t0 = k.cue(kf[0]);
+      if (k.t < t0) break;
+      x = kf[2] === 'cut' ? kf[1] : x + (kf[1] - x) * k.ease.inOut(Math.min(1, (k.t - t0) / (kf[3] ?? 1.2)));
+    }
+    return cl(x);
+  }
+  if (tr.d !== k.d || tr.cues !== k.cues) buildTrack(k, sc, tr, vis);
+  const { ts, xs, cut } = tr;
+  let i = 0; while (i < ts.length - 2 && k.t >= ts[i + 1]) i++;
+  if (cut[i + 1] || k.t <= ts[i]) return cl(k.t >= ts[i + 1] ? xs[i + 1] : xs[i]);
+  return cl(xs[i] + (xs[i + 1] - xs[i]) * Math.min(1, (k.t - ts[i]) / (ts[i + 1] - ts[i])));
+}
+// Vẽ "câm" cảnh ở thời điểm t (cắt hết nét vẽ) để lấy vị trí nhân vật → { x, sig }.
+function probe(k, sc, t, vis) {
+  const { ctx } = k, keep = { t: k.t, p: k.p, W: k.W, H: k.H, idx: k.idx, tip: k.tip, _vq: k._vq, _vband: k._vband };
+  Object.assign(k, { t, p: Math.min(1, t / Math.max(0.01, k.d)), W: 1920, H: 1080, _vq: [], _vband: null, _vprobe: [] });
+  ctx.save(); ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.beginPath(); ctx.rect(0, 0, 1, 1); ctx.clip();
+  try { sc.draw(k); } catch { /* cảnh lỗi ở mốc lẻ: bỏ qua mẫu này */ } finally { ctx.restore(); }
+  const pts = k._vprobe.filter((p) => p.w > 0.05 && p.x > -400 && p.x < 2320); k._vprobe = null;
+  Object.assign(k, keep);
+  const fit = (ps) => { const a = Math.min(...ps.map((p) => p.x)), b = Math.max(...ps.map((p) => p.x)); return b - a <= vis - 300 ? (a + b) / 2 : null; };
+  let x = null;
+  if (pts.length) {
+    // không lọt cả nhóm: lấy cụm nhân vật nặng ký nhất lọt được khung (người đang nói tính 2,5)
+    const q = pts.slice().sort((a, b) => a.x - b.x); let best = null;
+    for (let i = 0; i < q.length; i++) { let w = 0, j = i; for (; j < q.length && q[j].x - q[i].x <= vis - 300; j++) w += q[j].w; if (!best || w > best.w + 1e-6) best = { w, x: (q[i].x + q[j - 1].x) / 2 }; }
+    x = fit(pts) ?? best.x;
+  }
+  return { x: x ?? 960, sig: pts.map((p) => Math.round(p.x / 80)).sort((a, b) => a - b).join(',') };
+}
+// Dò cả cảnh: mẫu 0,25 giây; chỗ tâm nhảy > 120px mà bộ nhân vật đổi khác = cắt cảnh con → chia đôi tìm đúng khung cắt.
+function buildTrack(k, sc, tr, vis) {
+  const d = k.d, T = []; for (let t = 0; t < d; t += 0.25) T.push(t); T.push(d);
+  const P = T.map((t) => probe(k, sc, t, vis));
+  const ts = [T[0]], raw = [P[0].x], cut = [false];
+  for (let i = 1; i < T.length; i++) {
+    let a = T[i - 1], pa = P[i - 1], b = T[i], pb = P[i];
+    if (Math.abs(pb.x - pa.x) > 120 && pb.sig !== pa.sig) {
+      for (let n = 0; n < 5; n++) { const m = (a + b) / 2, pm = probe(k, sc, m, vis); if (pm.sig === pa.sig && Math.abs(pm.x - pa.x) < Math.abs(pm.x - pb.x)) { a = m; pa = pm; } else { b = m; pb = pm; } }
+      if (a > ts.at(-1)) { ts.push(a); raw.push(pa.x); cut.push(false); }
+      ts.push(b); raw.push(pb.x); cut.push(true);
+      if (b === T[i]) continue;
+    }
+    ts.push(T[i]); raw.push(P[i].x); cut.push(false);
+  }
+  // làm mượt trong từng đoạn liền (±0,6 giây); đoạn gần như đứng yên (< 40px) → giữ cố định
+  const seg = []; let s0 = 0;
+  for (let i = 1; i <= ts.length; i++) if (i === ts.length || cut[i]) { seg.push([s0, i]); s0 = i; }
+  const xs = raw.slice();
+  for (const [a, b] of seg) {
+    for (let i = a; i < b; i++) { let sum = 0, n = 0; for (let j = a; j < b; j++) if (Math.abs(ts[j] - ts[i]) <= 0.6) { sum += raw[j]; n++; } xs[i] = sum / n; }
+    const part = xs.slice(a, b), mn = Math.min(...part), mx = Math.max(...part);
+    if (mx - mn < 40) { const m = part.reduce((x, y) => x + y, 0) / part.length; for (let i = a; i < b; i++) xs[i] = m; }
+  }
+  Object.assign(tr, { d, cues: k.cues, ts, xs, cut });
 }
 
 // ---------- Shorts (khung 1080×1920; nội dung trong y 150–1300, phụ đề ở y≈1420) ----------
@@ -405,9 +543,7 @@ export function vframe(k, cx, fn, o = {}) {
   ctx.save(); ctx.beginPath(); ctx.rect(0, y0, W, 1080 * s); ctx.clip();
   k.group({ x: W / 2 - cx * s, y: y0, s }, () => { k.W = 1920; k.H = 1080; try { fn(); } finally { k.W = W; k.H = H; } });
   ctx.restore();
-  const g = ctx.createLinearGradient(0, y0, 0, y0 + 1080 * s);
-  g.addColorStop(0, 'rgba(5,6,10,0.9)'); g.addColorStop(0.12, 'rgba(5,6,10,0)'); g.addColorStop(0.88, 'rgba(5,6,10,0)'); g.addColorStop(1, 'rgba(5,6,10,0.95)');
-  ctx.fillStyle = g; ctx.fillRect(0, y0, W, 1080 * s);
+  fillBars(k, y0, 1080 * s, { dim: o.dim ?? 0.5 }); // Shorts: lấp dải trên/dưới — không viền đen
 }
 // Chữ lớn khung dọc (vẽ sau vframe). cue = lúc hiện.
 export function vline(k, text, y, cue = 0, o = {}) {

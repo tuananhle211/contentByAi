@@ -7,7 +7,7 @@
 //   --set-next: ghi khung kế tiếp (khung thứ hai nếu có --set, không thì khung đầu) vào planAt của chủ đề có tiêu đề này (tập sau)
 import fs from 'node:fs';
 import path from 'node:path';
-import { ROOT } from './lib.mjs';
+import { ROOT, outDir } from './lib.mjs';
 
 const args = process.argv.slice(2);
 const opt = (k, d) => { const i = args.indexOf(`--${k}`); return i >= 0 ? args[i + 1] : d; };
@@ -24,7 +24,7 @@ const rules = ch.schedule;
 const taken = new Set();
 for (const t of db.topics.filter((t) => t.channel === chId)) {
   if (t.planAt) taken.add(+new Date(t.planAt));
-  const up = t.slug && fs.existsSync(path.join(ROOT, 'output', t.slug, 'uploaded.json')) && JSON.parse(fs.readFileSync(path.join(ROOT, 'output', t.slug, 'uploaded.json'), 'utf8'));
+  const up = t.slug && fs.existsSync(path.join(outDir(t.slug), 'uploaded.json')) && JSON.parse(fs.readFileSync(path.join(outDir(t.slug), 'uploaded.json'), 'utf8'));
   if (up?.publishAt) taken.add(+new Date(up.publishAt));
 }
 

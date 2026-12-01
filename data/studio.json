@@ -66,7 +66,11 @@
             5,
             6
           ],
-          "time": "20:00"
+          "times": [
+            "12:00",
+            "17:00"
+          ],
+          "time": "12:00"
         }
       },
       "url": "https://www.youtube.com/@neubanlaa"
@@ -108,6 +112,45 @@
         }
       },
       "url": "https://www.youtube.com/@hatbuixanh"
+    },
+    {
+      "id": "pho-suong",
+      "name": "Chuyện Ma Phố Sương",
+      "handle": "@chuyenmaphosuong",
+      "description": "Truyện ma Đà Lạt 1997–1999 li kỳ, bí ẩn, có cú lật và xúc động, kể ngôi \"tôi\" (Đăng lúc lớn), dàn nhân vật cố định Khuê áo mưa vàng · ông Tư · anh Khánh · cô Hạnh, anime 2D, 15–17 phút (tạo 22/11/2026 là trinh thám Kỳ Án Phố Sương, đổi hướng 23/11)",
+      "schedule": {
+        "tz": "+07:00",
+        "long": {
+          "days": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "time": "20:00"
+        },
+        "short": {
+          "days": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "time": "12:00"
+        }
+      }
+    },
+    {
+      "id": "chuyen-nha-ben",
+      "name": "Chuyện Nhà Bên (thử)",
+      "handle": "",
+      "description": "Kênh THỬ 23/11/2026 cho Facebook Reels: drama gia đình có cú lật, 60–90 giây dọc 9:16, nhiều giọng (OmniVoice female-capcut, thien_tam, minh_quan, review-phim), hoạt hình anime như Phố Sương, câu hỏi chia phe cuối video."
     }
   ],
   "topics": [
@@ -791,15 +834,15 @@
     },
     {
       "id": "3d34f8be4a",
-      "title": "Từ Hạt Cát Đến Rìa Vũ Trụ: So Sánh Kích Thước",
+      "title": "Từ Hạt Cát Đến Rìa Vũ Trụ: So Sánh Kích Thước Vũ Trụ",
       "channel": "hat-bui-xanh",
       "pillar": "Khổng lồ & quy mô",
       "format": "long",
-      "status": "idea",
-      "notes": "Quy mô 74; Hành Tinh Lắm Chuyện 44K → 1,05M. Thang ×10.",
-      "slug": null,
+      "status": "uploaded",
+      "notes": "Quy mô 74; Hành Tinh Lắm Chuyện 44K → 1,05M. Thang ×10.\nTập 175 (27/11): thang 7 bước hạt cát → rìa vũ trụ; hook-20-giay (hạt cát giơ lên trời → hàng nghìn thiên hà ở giây ~13); móc 2: Voyager 1 chạm 1 ngày ánh sáng 18/11/2026; vòng mở giữa video: ảnh Pale Blue Dot cho xem ở cuối. Concept: #16 kỷ lục, #5 điều chưa biết, #2 kỳ lạ, #11 cảm động (hạt bụi xanh), #3 chọn phe. Tập sau: Kẻ Săn Mồi Đáng Sợ Nhất (đã hứa: con có cú cắn mạnh gấp nhiều lần T. rex = Megalodon; kẻ giết nhiều người nhất mỗi năm bé bằng hạt gạo = muỗi). Short 176 Voyager 1 ngày ánh sáng, 177 Mặt Trời = hạt cát → sao gần nhất 14 km.",
+      "slug": "175-tu-hat-cat-den-ria-vu-tru",
       "createdAt": "2026-11-11T02:05:29.826Z",
-      "planAt": null
+      "planAt": "2026-11-27T13:00:00.000Z"
     },
     {
       "id": "0e291966a9",
@@ -820,7 +863,7 @@
       "pillar": "Kẻ săn mồi",
       "format": "long",
       "status": "idea",
-      "notes": "Động vật nguy hiểm 64; tiền sử + hiện tại.",
+      "notes": "Động vật nguy hiểm 64; tiền sử + hiện tại.\nĐã hứa ở cuối tập 175: phải có Megalodon cú cắn mạnh gấp nhiều lần T. rex, và muỗi (bé bằng hạt gạo) là loài giết nhiều người nhất mỗi năm.",
       "slug": null,
       "createdAt": "2026-11-11T02:05:29.831Z",
       "planAt": null
@@ -831,11 +874,11 @@
       "channel": "hat-bui-xanh",
       "pillar": "Nếu một ngày",
       "format": "long",
-      "status": "idea",
-      "notes": "Điểm 60, 7 kênh nhỏ thắng, 0% kênh lớn → chỗ trống.",
-      "slug": null,
+      "status": "published",
+      "notes": "Điểm 60, 7 kênh nhỏ thắng, 0% kênh lớn → chỗ trống. | Tập 10 (23/11): thang đếm ngược tương lai; mở bằng ZTF SLRN-2020 (sao nuốt hành tinh, Webb 2025 quan sát lại); khổng lồ đỏ ~250 lần (Schröder & Smith 2008), Trái Đất giằng co 2 lực, Titan ấm lên (giả thuyết), chớp heli, tinh vân Vành Nhẫn Nam (trả móc tập 139), sao lùn trắng 5,5 tấn/thìa, Chấm xanh nhạt. Concept: #16 kỷ lục, #5 điều chưa biết, #9 bật mí, #2 kỳ lạ, #11 cảm động, #3 chọn phe (bị nuốt hay trôi lạnh). Tập sau: Betelgeuse (s33 cài vòng mở, s43 móc). Shorts: 155, 156. Làm song song 3 agent vẽ + 2 agent Short.",
+      "slug": "154-khi-mat-troi-chet",
       "createdAt": "2026-11-11T02:05:29.834Z",
-      "planAt": "2026-11-20T13:00:00.000Z"
+      "planAt": "2026-11-24T13:00:00.000Z"
     },
     {
       "id": "7a4dfad52a",
@@ -1010,11 +1053,11 @@
       "channel": "hat-bui-xanh",
       "pillar": "Vũ trụ bí ẩn",
       "format": "long",
-      "status": "idea",
-      "notes": "Điểm 52 (\"sao betelgeuse\", 48% Shorts → làm kèm Shorts). Đợt mờ 2019–2020, siêu tân tinh, khoảng cách ~550–700 năm ánh sáng.",
-      "slug": null,
+      "status": "uploaded",
+      "notes": "Điểm 52 (\"sao betelgeuse\", 48% Shorts → làm kèm Shorts). Đợt mờ 2019–2020, siêu tân tinh, khoảng cách ~550–700 năm ánh sáng. | Tập 11 (26/11): hook theo skill hook-20-giay (khung 0 ảnh ALMA + câu hỏi, 20s đầu không tên/năm); to hơn quỹ đạo Sao Hỏa (Joyce 2020), đợt mờ lớn = màn bụi (Montargès 2021), củ hành → lõi sắt, sáng như bán nguyệt, 1054 sao khách, an toàn (>10× vùng nguy hiểm), sao đồng hành Siwarha (Howell 2025, chưa chắc). Concept: #5, #9, #2, #16, #11, #3 (xem nổ hay yên 100.000 năm). Tập sau: Từ Hạt Cát Đến Rìa Vũ Trụ. Người dùng yêu cầu đăng trưa nay 26/11 → hẹn 13:30 (12:00 không kịp).",
+      "slug": "172-betelgeuse-sap-no",
       "createdAt": "2026-11-12T01:49:49.612Z",
-      "planAt": "2026-11-21T13:00:00.000Z"
+      "planAt": "2026-11-26T05:15:00.000Z"
     },
     {
       "id": "dc7e9d6be9",
@@ -1321,7 +1364,7 @@
       "slug": "122-short-cau-co-nam-cai-bong",
       "title": "Bốn đứa chơi cầu cơ trong lớp, trên tường lại có năm cái bóng… #shorts",
       "notes": "Short 1 của tập 121 Cầu Cơ: TUNG, Nam Ròm, có người đứng nhìn, 5 cái bóng, dấu chân ướt tầng ba. 43,7s, vòng lặp, related → 121.",
-      "planAt": "2026-11-22T13:00:00.000Z"
+      "planAt": "2026-11-26T05:00:00.000Z"
     },
     {
       "id": "9f3aaaa0d3",
@@ -1333,7 +1376,7 @@
       "slug": "123-short-cau-co-dung-thua",
       "title": "Bà tôi dặn: đêm có ai gọi tên ngoài cửa sổ, đừng thưa… #shorts",
       "notes": "Short 2 của tập 121 Cầu Cơ: tiếng gọi Nam Ròm ơi ra tắm sông, vũng nước rong, dép vẫn ướt. 43,5s, vòng lặp, related → 121.",
-      "planAt": "2026-11-23T13:00:00.000Z"
+      "planAt": "2026-11-26T10:00:00.000Z"
     },
     {
       "id": "30c5f64973",
@@ -1341,11 +1384,11 @@
       "createdAt": "2026-11-18T04:15:10.925Z",
       "pillar": "Tâm linh dân gian",
       "format": "long",
-      "status": "rendered",
+      "status": "uploaded",
       "slug": "124-ong-ba-bi-nha-may-may-dua",
       "title": "Ông Ba Bị | Nhà Mày Mấy Đứa? Tôi Đáp Hai, Ông Bảo Thiếu Một",
       "notes": "Tập 6 Nhân Gian Chưa Kể (đã hứa trên poster 121). Kịch bản 18/11 ở kich-ban.md, có Sổ dữ kiện, đã soát bằng scripts/soat-kich-ban.mjs. Cú lật: em gái không chết năm 1988, bà nội trao cho ông già đeo bị, mẹ biết mà không gọi lại; giày len to dần mỗi năm. Tập sau: Ma Giấu (năm 2001, bảy đứa đi trốn, tám đứa chạy về). Render 18/11: 13:37, GPU. Thumbnail A/B/C; poster tập sau: Ma Giấu.",
-      "planAt": "2026-11-24T13:00:00.000Z"
+      "planAt": "2026-11-26T13:00:00.000Z"
     },
     {
       "id": "4bd839cd0a",
@@ -1357,7 +1400,7 @@
       "slug": "125-short-ong-ba-bi-dem-thieu-mot",
       "title": "Ông ăn mày hỏi nhà tôi mấy đứa, tôi đáp hai, ông lắc đầu: đếm thiếu một… #shorts",
       "notes": "Short của tập 124 Ông Ba Bị, không lộ lời thú nhận của bà và mẹ.",
-      "planAt": "2026-11-25T13:00:00.000Z"
+      "planAt": "2026-11-27T05:00:00.000Z"
     },
     {
       "id": "cc8a0df15a",
@@ -1369,7 +1412,7 @@
       "slug": "126-short-ong-ba-bi-doi-giay-da-dot",
       "title": "Mẹ tôi đan một đôi giày len rồi đem đốt, năm sau nó tự quay về… #shorts",
       "notes": "Short của tập 124 Ông Ba Bị, không lộ lời thú nhận của bà và mẹ.",
-      "planAt": "2026-11-26T13:00:00.000Z"
+      "planAt": "2026-11-27T10:00:00.000Z"
     },
     {
       "id": "07e9b1c6b6",
@@ -1377,7 +1420,7 @@
       "createdAt": "2026-11-18T06:45:09.824Z",
       "pillar": "Tâm linh dân gian",
       "format": "long",
-      "status": "rendered",
+      "status": "uploaded",
       "slug": "127-ma-giau-bay-dua-di-tron",
       "title": "Ma Giấu | Bảy Đứa Đi Trốn, Lúc Mở Mắt Tám Đứa Chạy Về",
       "notes": "Đã hứa trên poster 124. Kịch bản + sổ dữ kiện ở kich-ban.md. Cú lật: bố đếm đến bảy mươi rồi bỏ em gái trong hầm năm 1979, trồng cây nhãn lên đúng chỗ ấy; đếm nốt ba mươi tiếng sau 22 năm. Tập sau: Ông Giẳng Ông Giăng (năm 1997, đêm ba mươi, trăng dưới giếng). Render 18/11: 12:38, GPU. Thumbnail A/B/C. Sửa 20/11: bỏ ba điều cấm (giữ một điều kiêng), hướng chân thật (một khoảnh khắc không thể; dép ở bờ ao; Tít kẹt trong hốc đất, truyền nước; công an xã). Render lại 12:37.",
@@ -1393,7 +1436,7 @@
       "slug": "128-short-ma-giau-tam-dua-chay-ve",
       "title": "Bảy đứa chúng tôi đi trốn, lúc mở mắt lại có tám đứa chạy về… #shorts",
       "notes": "Short của tập 127 Ma Giấu, không lộ chuyện cái hầm và lời thú nhận của bố.",
-      "planAt": "2026-11-28T13:00:00.000Z"
+      "planAt": "2026-11-28T05:00:00.000Z"
     },
     {
       "id": "b537a784c7",
@@ -1405,7 +1448,7 @@
       "slug": "129-short-ma-giau-bat-com-de-phan",
       "title": "Em tôi bị ma giấu, sáng ra bát cơm để phần có một thìa đất… #shorts",
       "notes": "Short của tập 127 Ma Giấu, không lộ chuyện cái hầm và lời thú nhận của bố. Sửa 20/11: bỏ ngọn tre và đếm ngược ba bữa; 48 giây.",
-      "planAt": "2026-11-29T13:00:00.000Z"
+      "planAt": "2026-11-28T10:00:00.000Z"
     },
     {
       "id": "87765c14dd",
@@ -1413,11 +1456,11 @@
       "createdAt": "2026-11-18T09:05:27.876Z",
       "pillar": "Tâm linh dân gian",
       "format": "long",
-      "status": "rendered",
+      "status": "uploaded",
       "slug": "130-ong-giang-trang-duoi-gieng",
       "title": "Ông Giẳng Ông Giăng | Trăng Dưới Giếng Hát Bằng Giọng Bố Tôi",
       "notes": "Tập dài 16:10. Kịch bản + sổ dữ kiện: videos/130-ong-giang-trang-duoi-gieng/kich-ban.md. Tập sau đã hứa: Nu Na Nu Nống | Bàn Chân Thứ Mười Một. Sửa 20/11: bỏ ba điều cấm (giữ một điều kiêng: không hát đáp); hướng chân thật, trăng + tiếng hát dưới giếng là hiện tượng không thể duy nhất; bỏ dây gàu, gối ướt, chum đầy, dấu chân, nước trong hũ. Render lại 15:54.",
-      "planAt": "2026-11-30T13:00:00.000Z"
+      "planAt": "2026-11-28T13:00:00.000Z"
     },
     {
       "id": "cacf64235b",
@@ -1429,7 +1472,7 @@
       "slug": "131-short-trang-duoi-gieng",
       "title": "Đêm ba mươi không có trăng, tôi cúi xuống giếng lại thấy trăng tròn… #shorts",
       "notes": "Short 1 của tập 130. Sửa 20/11: một điều kiêng; 42 giây.",
-      "planAt": "2026-12-01T13:00:00.000Z"
+      "planAt": "2026-11-29T05:00:00.000Z"
     },
     {
       "id": "b3dda9f323",
@@ -1441,7 +1484,7 @@
       "slug": "132-short-gieng-toi-da-dap-lai",
       "title": "Dưới giếng có người hát, và tôi đã lỡ đáp lại một câu… #shorts",
       "notes": "Short 2 của tập 130. Sửa 20/11: viết lại theo hướng chân thật (trăng tắt, ốm sốt, mơ thấy nước); 44 giây.",
-      "planAt": "2026-12-02T13:00:00.000Z"
+      "planAt": "2026-11-29T10:00:00.000Z"
     },
     {
       "id": "25e6871c9b",
@@ -1449,11 +1492,11 @@
       "createdAt": "2026-11-19T06:41:01.999Z",
       "pillar": "Tâm linh dân gian",
       "format": "long",
-      "status": "rendered",
+      "status": "uploaded",
       "slug": "133-nu-na-nu-nong-ban-chan-thu-muoi-mot",
       "title": "Nu Na Nu Nống | Năm Đứa Ngồi Chơi, Tôi Đếm Được Mười Một Bàn Chân",
       "notes": "Tập dài. Kịch bản + sổ dữ kiện: videos/133-nu-na-nu-nong-ban-chan-thu-muoi-mot/kich-ban.md. Khung mới: không có điều cấm. Tập sau đã hứa: Bắc Kim Thang | Đám Rước Không Người. Sửa 20/11 (hướng chân thật): chỉ giữ bàn chân thứ mười một ở hiên đình; ván cuối là khoảng chiếu trống. Render lại 14:17.\n21/11: sửa hook 0–20s theo số liệu Facebook (niềm tin quen thuộc + cú bẻ, bỏ năm/địa danh), render lại.",
-      "planAt": "2026-12-03T13:00:00.000Z"
+      "planAt": "2026-11-29T13:00:00.000Z"
     },
     {
       "id": "eea0c182c4",
@@ -1465,7 +1508,7 @@
       "slug": "134-short-muoi-mot-ban-chan",
       "title": "Năm đứa ngồi chơi nu na nu nống, tôi đếm được mười một bàn chân… #shorts",
       "notes": "Short 1 của tập 133. Sửa 20/11: bỏ ván thứ hai có bàn chân thứ chín; 44 giây.",
-      "planAt": "2026-12-04T13:00:00.000Z"
+      "planAt": "2026-11-30T05:00:00.000Z"
     },
     {
       "id": "2505c7efcc",
@@ -1477,7 +1520,7 @@
       "slug": "135-short-me-ra-ben-song",
       "title": "Nửa đêm, dưới chăn hai mẹ con tôi có năm bàn chân… #shorts",
       "notes": "Short 2 của tập 133. Sửa 20/11: bỏ bàn chân thứ năm và dấu chân bốn ngón; tiêu đề mới; 43 giây.",
-      "planAt": "2026-12-05T13:00:00.000Z"
+      "planAt": "2026-11-30T10:00:00.000Z"
     },
     {
       "id": "68f24471f0",
@@ -1485,11 +1528,11 @@
       "createdAt": "2026-11-19T08:20:22.901Z",
       "pillar": "Tâm linh dân gian",
       "format": "long",
-      "status": "rendered",
+      "status": "uploaded",
       "slug": "136-bac-kim-thang-dam-ruoc-khong-nguoi",
       "title": "Bắc Kim Thang | Đám Rước Không Người Dừng Trước Bến Nhà Tôi",
       "notes": "Tập dài. Kịch bản + sổ dữ kiện: videos/136-bac-kim-thang-dam-ruoc-khong-nguoi/kich-ban.md. Khung: món đồ lạ + lời hứa, không có điều cấm. Tập sau đã hứa: Ông Kẹ | Tiếng Gõ Thứ Tư. Sửa 20/11 (hướng chân thật): chỉ giữ đám rước không người đêm rằm (chỉ tôi thấy); đêm 17 má tự thắp cá chép gọi má. Render lại.\n21/11: sửa hook 0–20s theo số liệu Facebook (niềm tin quen thuộc + cú bẻ, bỏ năm/địa danh), render lại.",
-      "planAt": "2026-12-06T13:00:00.000Z"
+      "planAt": "2026-11-30T13:00:00.000Z"
     },
     {
       "id": "839c304dd0",
@@ -1501,7 +1544,7 @@
       "slug": "137-short-dam-ruoc-khong-nguoi",
       "title": "Nửa đêm rằm tháng Tám, có một đám rước không người đi qua bờ kinh… #shorts",
       "notes": "Short 1 của tập 136. Sửa 20/11: bỏ cá chép trôi ngược; 50 giây.",
-      "planAt": "2026-12-07T13:00:00.000Z"
+      "planAt": "2026-12-01T05:00:00.000Z"
     },
     {
       "id": "8deb89881c",
@@ -1513,7 +1556,7 @@
       "slug": "138-short-38-cai-long-den",
       "title": "Bà già bên kia kinh mất, để lại 38 cái lồng đèn ghi tên một người không ai biết… #shorts",
       "notes": "Short 2 của tập 136.",
-      "planAt": "2026-12-08T13:00:00.000Z"
+      "planAt": "2026-12-01T10:00:00.000Z"
     },
     {
       "id": "40eea9820c",
@@ -1545,11 +1588,11 @@
       "createdAt": "2026-11-20T02:40:42.579Z",
       "pillar": "Tâm linh dân gian",
       "format": "long",
-      "status": "rendered",
+      "status": "uploaded",
       "slug": "142-ong-ke-tieng-go-thu-tu",
       "title": "Ông Kẹ | Tiếng Gõ Thứ Tư Phát Ra Từ Trong Tủ Nhà Tôi",
       "notes": "Tập dài 16:06. Kịch bản + sổ dữ kiện: videos/142-ong-ke-tieng-go-thu-tu/kich-ban.md. Khung: tiếng gõ lặp lại + bí mật gia đình 28 năm (ông bị phong); hướng chân thật, một khoảnh khắc \"không thể\". Tập sau đã hứa: Báo Mộng | Ông Bảo Đào Dưới Gốc Khế, Sâu Một Gang Tay (đổi 20/11, Chim Lợn trùng tập 112).\n21/11: sửa hook 0–20s theo số liệu Facebook (niềm tin quen thuộc + cú bẻ, bỏ năm/địa danh), render lại.",
-      "planAt": "2026-12-09T13:00:00.000Z"
+      "planAt": "2026-12-01T13:00:00.000Z"
     },
     {
       "id": "f71a15712b",
@@ -1561,7 +1604,7 @@
       "slug": "143-short-ong-ke-go-ba-tieng",
       "title": "Bà tôi bảo Ông Kẹ gõ cửa đúng ba tiếng. Đêm ấy, bà ra mở cửa… #shorts",
       "notes": "Short 1 của tập 142.",
-      "planAt": "2026-12-10T13:00:00.000Z"
+      "planAt": "2026-12-02T05:00:00.000Z"
     },
     {
       "id": "05676a4f57",
@@ -1573,7 +1616,570 @@
       "slug": "144-short-ong-mat-nam-1968",
       "title": "Ông tôi mất năm 1968. Năm 1996, có người mang đến giấy báo tử của ông… #shorts",
       "notes": "Short 2 của tập 142.",
-      "planAt": "2026-12-11T13:00:00.000Z"
+      "planAt": "2026-12-02T10:00:00.000Z"
+    },
+    {
+      "id": "ec659c691b",
+      "channel": "pho-suong",
+      "createdAt": "2026-11-22T12:56:38.617Z",
+      "pillar": "Trinh thám ai là hung thủ",
+      "format": "long",
+      "status": "rendered",
+      "title": "Ai Là Hung Thủ? | Mất Điện 8 Phút, Chiếc Đồng Hồ Vàng Biến Mất",
+      "notes": "[CẤT 23/11 — kênh đổi hướng sang truyện ma; không đăng trừ khi người dùng bảo] Hồ sơ 01 (tập mở kênh). Logic đầy đủ ở channel/pho-suong-series.md §5: giỗ đầu ông Chu, biệt thự số 9 dốc Hoa Hồng, 20/12/1997, cúp điện 21:10–21:18, đồng hồ quả lắc dây cót dừng 9:12. Nghi phạm Vinh/Lan/Tuấn/Hoa; hung thủ Tuấn (nến đỏ bàn thờ, giấu đồng hồ vàng trong thân đồng hồ quả lắc). Lật: nắp sau khắc \"Cho Vinh — 3.4.1949\". Concept: #9 bí mật, #3 tranh cãi (Tuấn đúng hay sai), #11 cảm động, #2 kỳ lạ. Tập sau: Phòng 203 Khoá Trong. · Video 145 (22/11), Shorts 146, 147. Concept: #9 bí mật, #3 tranh cãi, #11 cảm động, #2 kỳ lạ.",
+      "slug": "145-dong-ho-dung-luc-9-gio-12"
+    },
+    {
+      "id": "12b81aa3b3",
+      "channel": "pho-suong",
+      "createdAt": "2026-11-22T12:56:38.617Z",
+      "pillar": "Trinh thám ai là hung thủ",
+      "format": "long",
+      "status": "idea",
+      "title": "Ai Là Hung Thủ? | Phòng 203 Khoá Trong, Chìa Vẫn Treo Trên Móc",
+      "notes": "[CẤT 23/11 — kênh đổi hướng sang truyện ma; không đăng trừ khi người dùng bảo] Hồ sơ 02, nhà nghỉ Đồi Thông. Mẹo: thẻ gỗ chìa 203 còn ướt sương lúc 22:00; cửa gỗ thông nở vì ẩm. Lật: ông giáo già tìm mộ em, cháu giấu lá thư vì người em còn sống. Phác ý — dựng Sổ dữ kiện khi làm (series.md §6)."
+    },
+    {
+      "id": "a44be49b42",
+      "channel": "pho-suong",
+      "createdAt": "2026-11-22T12:56:38.617Z",
+      "pillar": "Trinh thám ai là hung thủ",
+      "format": "long",
+      "status": "idea",
+      "title": "Ai Là Hung Thủ? | Vườn Dâu Bị Phá Trong Một Đêm Sương Muối",
+      "notes": "[CẤT 23/11 — kênh đổi hướng sang truyện ma; không đăng trừ khi người dùng bảo] Hồ sơ 03, vườn dâu Trại Mát. Mẹo: dấu giày in trên lớp sương muối → đến sau 3–4 giờ sáng. Lật: con trai chủ vườn phá để mẹ không bán vườn. Cần kiểm giờ sương muối đóng ở Đà Lạt."
+    },
+    {
+      "id": "dd6c05f2e7",
+      "channel": "pho-suong",
+      "createdAt": "2026-11-22T12:56:38.617Z",
+      "pillar": "Trinh thám ai là hung thủ",
+      "format": "long",
+      "status": "idea",
+      "title": "Ai Là Hung Thủ? | Tiếng Đàn Lúc Nửa Đêm Trong Biệt Thự Bỏ Hoang",
+      "notes": "[CẤT 23/11 — kênh đổi hướng sang truyện ma; không đăng trừ khi người dùng bảo] Hồ sơ 04. Không khí ma (kéo khán giả Nhân Gian) nhưng giải thích trọn: băng cát-xét + máy hẹn giờ, sương làm tiếng vọng xa. Người thợ lên dây đàn tự trốn. Cần kiểm máy hẹn giờ phổ biến 1998."
+    },
+    {
+      "id": "37639ec728",
+      "channel": "pho-suong",
+      "createdAt": "2026-11-22T12:56:38.617Z",
+      "pillar": "Trinh thám ai là hung thủ",
+      "format": "long",
+      "status": "idea",
+      "title": "Ai Là Hung Thủ? | Lá Thư Của Người Đã Mất Đến Chậm Ba Ngày",
+      "notes": "[CẤT 23/11 — kênh đổi hướng sang truyện ma; không đăng trừ khi người dùng bảo] Hồ sơ 06, bưu điện Đà Lạt. Mẹo: con tem phát hành sau ngày người viết mất. Lật: thư do vợ người mất viết theo lời dặn. Cần kiểm lịch phát hành tem 1997–1998."
+    },
+    {
+      "id": "94ae048c45",
+      "channel": "pho-suong",
+      "createdAt": "2026-11-22T12:56:38.617Z",
+      "pillar": "Trinh thám ai là hung thủ",
+      "format": "long",
+      "status": "idea",
+      "title": "Ai Là Hung Thủ? | Bức Tranh 20 Năm Tuổi Vẫn Còn Dính Tay",
+      "notes": "[CẤT 23/11 — kênh đổi hướng sang truyện ma; không đăng trừ khi người dùng bảo] Hồ sơ 07, triển lãm bên hồ Xuân Hương. Mẹo: sơn dầu dày còn dính → mới vẽ. Lật: con gái hoạ sĩ giữ bức chân dung mẹ. Cần kiểm thời gian khô sơn dầu."
+    },
+    {
+      "id": "b5676afa9c",
+      "channel": "pho-suong",
+      "createdAt": "2026-11-22T12:56:38.617Z",
+      "pillar": "Trinh thám ai là hung thủ",
+      "format": "long",
+      "status": "idea",
+      "title": "Ai Là Hung Thủ? | Chiếc Túi Bị Tráo Trên Chuyến Tàu Trại Mát",
+      "notes": "[CẤT 23/11 — kênh đổi hướng sang truyện ma; không đăng trừ khi người dùng bảo] Hồ sơ 05, tàu du lịch Đà Lạt – Trại Mát. Mẹo về vị trí toa/đầu máy — PHẢI kiểm cách tàu quay đầu trước khi dùng."
+    },
+    {
+      "id": "d350c015f2",
+      "channel": "pho-suong",
+      "createdAt": "2026-11-22T13:42:02.100Z",
+      "pillar": "Trinh thám ai là hung thủ",
+      "format": "short",
+      "status": "rendered",
+      "slug": "146-short-dong-ho-qua-lac-dung",
+      "title": "Mất điện 8 phút. Đồng hồ quả lắc dừng ở phút thứ 2. Vì sao đó là bằng chứng? #shorts",
+      "notes": "[CẤT 23/11 — kênh đổi hướng sang truyện ma; không đăng trừ khi người dùng bảo] Short 1 của tập 145 (câu đố dây cót, không lộ hung thủ)."
+    },
+    {
+      "id": "ca5bf90f7d",
+      "channel": "pho-suong",
+      "createdAt": "2026-11-22T13:42:02.100Z",
+      "pillar": "Trinh thám ai là hung thủ",
+      "format": "short",
+      "status": "rendered",
+      "slug": "147-short-nen-cua-chi-mau-gi",
+      "title": "Cả nhà nghi người giúp việc. Cô bé 12 tuổi chỉ hỏi: nến của chị màu gì? #shorts",
+      "notes": "[CẤT 23/11 — kênh đổi hướng sang truyện ma; không đăng trừ khi người dùng bảo] Short 2 của tập 145 (minh oan chị Hoa bằng màu nến, không lộ hung thủ)."
+    },
+    {
+      "id": "1c659421bb",
+      "channel": "pho-suong",
+      "createdAt": "2026-11-23T01:59:19.915Z",
+      "pillar": "Truyện ma Đà Lạt",
+      "format": "long",
+      "status": "rendered",
+      "title": "Truyện Ma Đà Lạt | Cô Gái Đi Nhờ Xe Để Quên Chiếc Khăn Len Đỏ",
+      "notes": "Truyện 01 (mở kênh sau đổi hướng). Anh Khánh chở cô gái trong sương, ngoảnh lại không còn ai, trên yên khăn len đỏ + cành mimosa. Lật: 19 năm ông Tư lặng lẽ lấy chiếc khăn bà Thục để trên ghế đá mỗi năm. Bỏ ngỏ: năm ông ốm, ai quàng khăn về? Concept: #4 tâm linh, #9 bí mật, #11 cảm động, #2 kỳ lạ.",
+      "slug": "148-co-gai-di-nho-xe-khan-len-do",
+      "planAt": "2026-11-24T13:00:00.000Z"
+    },
+    {
+      "id": "f78085c298",
+      "channel": "pho-suong",
+      "createdAt": "2026-11-23T01:59:19.915Z",
+      "pillar": "Truyện ma Đà Lạt",
+      "format": "long",
+      "status": "idea",
+      "title": "Truyện Ma Đà Lạt | Phòng 203 Đêm Nào Cũng Có Người Gõ Cửa Lúc 3 Giờ",
+      "notes": "Truyện 02 (series.md §0b)."
+    },
+    {
+      "id": "fe1336c71c",
+      "channel": "pho-suong",
+      "createdAt": "2026-11-23T01:59:19.915Z",
+      "pillar": "Truyện ma Đà Lạt",
+      "format": "long",
+      "status": "idea",
+      "title": "Truyện Ma Đà Lạt | Cuộn Phim Rửa Ra Thừa Một Người",
+      "notes": "Truyện 03."
+    },
+    {
+      "id": "5e39a301ca",
+      "channel": "pho-suong",
+      "createdAt": "2026-11-23T01:59:19.915Z",
+      "pillar": "Truyện ma Đà Lạt",
+      "format": "long",
+      "status": "idea",
+      "title": "Truyện Ma Đà Lạt | Tiếng Đàn Piano Trong Biệt Thự Khoá Cửa",
+      "notes": "Truyện 04."
+    },
+    {
+      "id": "6999e28dcb",
+      "channel": "pho-suong",
+      "createdAt": "2026-11-23T01:59:19.915Z",
+      "pillar": "Truyện ma Đà Lạt",
+      "format": "long",
+      "status": "idea",
+      "title": "Truyện Ma Đà Lạt | Chuyến Tàu Đêm Không Có Trong Lịch",
+      "notes": "Truyện 05."
+    },
+    {
+      "id": "a3fe42bef7",
+      "channel": "pho-suong",
+      "createdAt": "2026-11-23T02:12:02.554Z",
+      "pillar": "Truyện ma Đà Lạt",
+      "format": "short",
+      "status": "rendered",
+      "slug": "149-short-co-gai-di-nho-xe",
+      "title": "Anh tôi chở một cô gái trong sương. Đến nơi ngoảnh lại, sau xe không còn ai #shorts",
+      "notes": "Short 1 của truyện 148.",
+      "planAt": "2026-11-25T05:00:00.000Z"
+    },
+    {
+      "id": "939ab67d49",
+      "channel": "pho-suong",
+      "createdAt": "2026-11-23T02:12:02.554Z",
+      "pillar": "Truyện ma Đà Lạt",
+      "format": "short",
+      "status": "rendered",
+      "slug": "150-short-binh-muoi-chin-canh-mimosa",
+      "title": "Mười chín năm bà để khăn cho con gái đã mất. Sáng ra chỉ còn một cành hoa. Ai lấy? #shorts",
+      "notes": "Short 2 của truyện 148.",
+      "planAt": "2026-11-26T05:00:00.000Z"
+    },
+    {
+      "id": "af1dfc7d2d",
+      "channel": "chuyen-nha-ben",
+      "createdAt": "2026-11-23T03:48:12.580Z",
+      "pillar": "Drama gia đình có cú lật",
+      "format": "short",
+      "status": "script",
+      "slug": "151-chuyen-nha-ben-chiec-dong-ho-cu",
+      "title": "Bố chia nhà: anh trai được căn nhà 3 tầng, tôi chỉ được chiếc đồng hồ cũ… #shorts",
+      "notes": "Tập thử Facebook Reels nhiều giọng. Lật: trong hộp đồng hồ có sổ tiết kiệm 360 tháng tiền con gái gửi về. Câu hỏi chia phe: chia như bố hay chia đều từ đầu."
+    },
+    {
+      "id": "871a01e148",
+      "channel": "chuyen-nha-ben",
+      "createdAt": "2026-11-23T04:41:44.865Z",
+      "pillar": "Drama gia đình có cú lật",
+      "format": "short",
+      "status": "rendered",
+      "slug": "153-chuyen-nha-ben-bo-di-cau-ca",
+      "title": "Mười năm bố tôi nói đi câu cá, chưa mang về con cá nào. Hôm ấy tôi đi theo… #shorts",
+      "notes": "Tập thử 03 (thay 152 bị chê cringe): bố giả đi câu, thật ra vào viện dưỡng lão bóc cam cho mẹ đẻ bị lẫn, bà gọi bố là anh Hai; bố chọn không nhận. Giọng: tôi female-capcut, bố default, bà nguyet_nga."
+    },
+    {
+      "id": "972f8dc14b",
+      "title": "Vì Sao Biển Sẽ Cạn Trước Khi Mặt Trời Chết?",
+      "channel": "hat-bui-xanh",
+      "pillar": "Short",
+      "format": "short",
+      "notes": "Short 1 của tập 154 (Mặt Trời chết). Related video: 154.",
+      "slug": "155-short-bien-can-truoc",
+      "createdAt": "2026-11-23T08:58:22.773Z",
+      "status": "published",
+      "planAt": "2026-11-24T04:00:00.000Z"
+    },
+    {
+      "id": "2c335c5494",
+      "title": "Mặt Trời Sẽ Nuốt Trái Đất Thật Không?",
+      "channel": "hat-bui-xanh",
+      "pillar": "Short",
+      "format": "short",
+      "notes": "Short 2 của tập 154 (Mặt Trời chết). Related video: 154.",
+      "slug": "156-short-mat-troi-nuot-trai-dat",
+      "createdAt": "2026-11-23T08:58:22.774Z",
+      "status": "uploaded",
+      "planAt": "2026-11-24T11:00:00.000Z"
+    },
+    {
+      "id": "afae68a7ef",
+      "channel": "chuyen-nha-ben",
+      "createdAt": "2026-11-23T09:28:36.578Z",
+      "pillar": "Drama gia đình có cú lật",
+      "format": "short",
+      "status": "rendered",
+      "slug": "154-chuyen-nha-ben-me-chong-ac",
+      "title": "Bà mẹ chồng ác nhất xóm #shorts",
+      "notes": "Tập thử 04: học công thức Short \"Lão già keo kiệt\" (Vin No Brain 556K): hook nghịch lý → 3 nhịp ác → bị đuổi → hệ quả → thư lý do ngược đời → câu chốt. Mẹ chồng hành dâu để dâu bỏ đi, thoát người con trai say rượu đánh người."
+    },
+    {
+      "id": "8efac29b1c",
+      "channel": "chuyen-nha-ben",
+      "createdAt": "2026-11-23T09:47:14.550Z",
+      "pillar": "Kẻ ác → cú lật xúc động",
+      "format": "short",
+      "status": "rendered",
+      "slug": "155-chuyen-nha-ben-co-giao-xe-bai-van",
+      "title": "Cô giáo xé bài văn của tôi trước cả lớp #shorts",
+      "notes": "Kịch bản: channel/chuyen-nha-ben-kich-ban.md"
+    },
+    {
+      "id": "9ecafc9d5d",
+      "channel": "chuyen-nha-ben",
+      "createdAt": "2026-11-23T09:47:14.551Z",
+      "pillar": "Kẻ ác → cú lật xúc động",
+      "format": "short",
+      "status": "rendered",
+      "slug": "156-chuyen-nha-ben-ba-chu-tro",
+      "title": "Bà chủ trọ keo nhất phố #shorts",
+      "notes": "Kịch bản: channel/chuyen-nha-ben-kich-ban.md"
+    },
+    {
+      "id": "e982470a01",
+      "channel": "chuyen-nha-ben",
+      "createdAt": "2026-11-23T09:47:14.551Z",
+      "pillar": "Kẻ ác → cú lật xúc động",
+      "format": "short",
+      "status": "rendered",
+      "slug": "157-chuyen-nha-ben-anh-ca-gianh-dat",
+      "title": "Anh cả đuổi tôi ra khỏi nhà để giành đất #shorts",
+      "notes": "Kịch bản: channel/chuyen-nha-ben-kich-ban.md"
+    },
+    {
+      "id": "0558818ad2",
+      "channel": "chuyen-nha-ben",
+      "createdAt": "2026-11-23T09:47:14.551Z",
+      "pillar": "Kẻ ác → cú lật xúc động",
+      "format": "short",
+      "status": "rendered",
+      "slug": "158-chuyen-nha-ben-bo-duong",
+      "title": "Bố dượng không cho tôi gọi ông là bố #shorts",
+      "notes": "Kịch bản: channel/chuyen-nha-ben-kich-ban.md"
+    },
+    {
+      "id": "87f70fecd1",
+      "channel": "chuyen-nha-ben",
+      "createdAt": "2026-11-23T09:47:14.551Z",
+      "pillar": "Kẻ ác → cú lật xúc động",
+      "format": "short",
+      "status": "rendered",
+      "slug": "159-chuyen-nha-ben-ong-gia-ben-ho",
+      "title": "Đứa trẻ nào cũng ghét ông già bên hồ #shorts",
+      "notes": "Kịch bản: channel/chuyen-nha-ben-kich-ban.md"
+    },
+    {
+      "id": "6503e9d08e",
+      "channel": "chuyen-nha-ben",
+      "createdAt": "2026-11-23T09:47:14.551Z",
+      "pillar": "Kẻ ác → cú lật xúc động",
+      "format": "short",
+      "status": "rendered",
+      "slug": "160-chuyen-nha-ben-gui-me-vien-duong-lao",
+      "title": "Cả họ chửi anh tôi bất hiếu #shorts",
+      "notes": "Kịch bản: channel/chuyen-nha-ben-kich-ban.md"
+    },
+    {
+      "id": "da7772aa44",
+      "channel": "chuyen-nha-ben",
+      "createdAt": "2026-11-23T09:47:14.551Z",
+      "pillar": "Kẻ ác → cú lật xúc động",
+      "format": "short",
+      "status": "rendered",
+      "slug": "161-chuyen-nha-ben-em-chong-chup-len",
+      "title": "Ba năm em chồng chụp lén tôi #shorts",
+      "notes": "Kịch bản: channel/chuyen-nha-ben-kich-ban.md"
+    },
+    {
+      "id": "e821395f46",
+      "channel": "chuyen-nha-ben",
+      "createdAt": "2026-11-23T09:47:14.551Z",
+      "pillar": "Kẻ ác → cú lật xúc động",
+      "format": "short",
+      "status": "rendered",
+      "slug": "162-chuyen-nha-ben-me-bo-di",
+      "title": "Mẹ bỏ tôi lại, đi theo một người đàn ông lạ #shorts",
+      "notes": "Kịch bản: channel/chuyen-nha-ben-kich-ban.md"
+    },
+    {
+      "id": "6690652bf6",
+      "channel": "chuyen-nha-ben",
+      "createdAt": "2026-11-23T09:47:14.551Z",
+      "pillar": "Kẻ ác → cú lật xúc động",
+      "format": "short",
+      "status": "rendered",
+      "slug": "163-chuyen-nha-ben-chong-doi-ly-hon",
+      "title": "Chồng đòi ly hôn khi tôi mang bầu tháng thứ bảy #shorts",
+      "notes": "Kịch bản: channel/chuyen-nha-ben-kich-ban.md"
+    },
+    {
+      "id": "a35c0fa6d7",
+      "channel": "chuyen-nha-ben",
+      "createdAt": "2026-11-23T09:47:14.551Z",
+      "pillar": "Kẻ ác → cú lật xúc động",
+      "format": "short",
+      "status": "rendered",
+      "slug": "164-chuyen-nha-ben-bo-xe-ho-chieu",
+      "title": "Bố xé hộ chiếu của tôi một tuần trước ngày bay #shorts",
+      "notes": "Kịch bản: channel/chuyen-nha-ben-kich-ban.md"
+    },
+    {
+      "id": "5cc97e6d38",
+      "channel": "neu-ban-la",
+      "pillar": "",
+      "status": "uploaded",
+      "createdAt": "2026-11-24T08:16:28.746Z",
+      "title": "Báo Mộng | Dưới Gốc Khế, Một Gang Tay",
+      "format": "long",
+      "slug": "165-bao-mong-duoi-goc-khe",
+      "planAt": "2026-12-02T13:00:00.000Z",
+      "notes": "Tập dài, KHUNG DỌC 1080×1920 (từ 24/11 mọi video dọc). Kịch bản + sổ dữ kiện: videos/165-bao-mong-duoi-goc-khe/kich-ban.md. Khung: lời báo mộng + kỷ vật đào lên + ngày hẹn 14/7 âm; không điều cấm; một khoảnh khắc không thể (ba nén hương cháy trước khi ai đến). Tập sau đã hứa: Ảnh Ba Người | Tấm Ảnh Mẹ Tôi Giấu Dưới Đáy Hòm."
+    },
+    {
+      "id": "890662f943",
+      "channel": "neu-ban-la",
+      "pillar": "",
+      "status": "rendered",
+      "createdAt": "2026-11-24T08:16:28.746Z",
+      "title": "Ông tôi báo mộng: dưới gốc khế, sâu một gang tay… #shorts",
+      "format": "short",
+      "slug": "166-short-duoi-goc-khe",
+      "planAt": "2026-12-03T10:00:00.000Z",
+      "notes": "Short 1 của tập 165. Không lộ bố là Bình."
+    },
+    {
+      "id": "dbe99c323b",
+      "channel": "neu-ban-la",
+      "pillar": "",
+      "status": "rendered",
+      "createdAt": "2026-11-24T08:16:28.746Z",
+      "title": "Ngôi mộ nhỏ không tên, năm nào cũng có một bà từ Hà Nội về thắp hương… #shorts",
+      "format": "short",
+      "slug": "167-short-ba-nen-huong",
+      "planAt": "2026-12-04T05:00:00.000Z",
+      "notes": "Short 2 của tập 165. Không lộ bố là Bình, không lộ ai nằm dưới mộ."
+    },
+    {
+      "id": "30bd33fdf6",
+      "title": "Ảnh Ba Người | Tấm Ảnh Mẹ Tôi Giấu Dưới Đáy Hòm",
+      "channel": "neu-ban-la",
+      "pillar": "",
+      "format": "long",
+      "status": "uploaded",
+      "slug": "168-anh-ba-nguoi-day-hom",
+      "createdAt": "2026-11-24T08:20:40.561Z",
+      "notes": "Tập dài, khung dọc. Kịch bản + sổ dữ kiện: videos/168-anh-ba-nguoi-day-hom/kich-ban.md. Khung: lỗi lầm của người kể (lén viết thư) kéo người lạ từ quá khứ tới. Một khoảnh khắc không thể: ảnh in lại từ phim gốc có hai cô nắm tay mẹ. Tập sau đã hứa: Tấm Gương | Bà Ngoại Tôi Không Cho Ai Gỡ Tấm Gương Đầu Giường.",
+      "planAt": "2026-12-03T13:00:00.000Z"
+    },
+    {
+      "id": "84955ae2b1",
+      "channel": "neu-ban-la",
+      "pillar": "",
+      "createdAt": "2026-11-25T02:30:53.683Z",
+      "title": "Mẹ tôi kiêng chụp ảnh ba người cả đời. Dưới đáy hòm của mẹ lại có một tấm… #shorts",
+      "format": "short",
+      "status": "rendered",
+      "slug": "169-short-anh-ba-nguoi",
+      "planAt": "2026-12-04T10:00:00.000Z",
+      "notes": "Short 1 của tập 168. Không lộ chuyện đò lật, không lộ ai cứu ai."
+    },
+    {
+      "id": "3892846249",
+      "channel": "neu-ban-la",
+      "pillar": "",
+      "createdAt": "2026-11-25T02:30:53.683Z",
+      "title": "Một bà cụ lạ đứng ở cổng, gọi mẹ tôi bằng một cái tên cả phố chưa từng nghe… #shorts",
+      "format": "short",
+      "status": "rendered",
+      "slug": "170-short-nguoi-goi-ten-lua",
+      "planAt": "2026-12-05T05:00:00.000Z",
+      "notes": "Short 2 của tập 168. Không lộ cuốn sổ của ông lái đò."
+    },
+    {
+      "id": "1848136ccc",
+      "channel": "neu-ban-la",
+      "pillar": "",
+      "createdAt": "2026-11-25T02:30:53.683Z",
+      "title": "Tấm Gương | Bà Ngoại Tôi Không Cho Ai Gỡ Tấm Gương Đầu Giường",
+      "format": "long",
+      "status": "rendered",
+      "slug": "172-tam-guong-dau-giuong",
+      "notes": "Tập dài, khung dọc, theo skill hook-20-giay (không giới thiệu kênh). Kịch bản + sổ dữ kiện: videos/172-tam-guong-dau-giuong/kich-ban.md. Tập sau đã hứa: Cúng Cô Hồn | Năm Nào Bà Tôi Cũng Nấu Dư Một Bát Cháo.",
+      "planAt": "2026-12-04T13:00:00.000Z"
+    },
+    {
+      "id": "8c1f40d66f",
+      "title": "Ông Kẹ gõ đúng 3 tiếng, nhà tôi đêm đó nghe tới tiếng thứ 4… #shorts",
+      "channel": "neu-ban-la",
+      "pillar": "",
+      "format": "short",
+      "status": "rendered",
+      "slug": "171-short-tieng-go-thu-tu",
+      "planAt": "2026-12-03T05:00:00.000Z",
+      "createdAt": "2026-11-25T10:13:10.466Z",
+      "notes": "Short 3 của tập 142, hook mới theo phân tích Facebook 25/11 (3 giây đầu 37%, rớt ở giây 20–24). Đăng ngay hôm nay để giữ chuỗi đăng liên tiếp."
+    },
+    {
+      "id": "60430778cf",
+      "title": "Vì Sao Ngôi Sao Này Bỗng Mờ Đi Gần Hai Phần Ba?",
+      "channel": "hat-bui-xanh",
+      "pillar": "Short",
+      "format": "short",
+      "notes": "Short 1 của tập 172 (Betelgeuse). Related video: 172.",
+      "slug": "173-short-betelgeuse-mo-di",
+      "createdAt": "2026-11-26T04:28:18.672Z",
+      "status": "uploaded",
+      "planAt": "2026-11-26T12:00:00.000Z"
+    },
+    {
+      "id": "5e79de3087",
+      "title": "Nếu Ngôi Sao Này Nổ, Ban Ngày Có Thấy Không?",
+      "channel": "hat-bui-xanh",
+      "pillar": "Short",
+      "format": "short",
+      "notes": "Short 2 của tập 172 (Betelgeuse). Related video: 172.",
+      "slug": "174-short-sieu-tan-tinh-ban-ngay",
+      "createdAt": "2026-11-26T04:28:18.674Z",
+      "status": "uploaded",
+      "planAt": "2026-11-27T01:00:00.000Z"
+    },
+    {
+      "id": "0d33eae9af",
+      "channel": "hat-bui-xanh",
+      "title": "Con Tàu Bay Xa Nhất Của Loài Người Đang Ở Đâu?",
+      "status": "uploaded",
+      "slug": "176-short-voyager-mot-ngay-anh-sang",
+      "format": "short",
+      "notes": "Short của tập 175 (related).",
+      "createdAt": "2026-11-27T02:30:52.191Z",
+      "pillar": "Short",
+      "planAt": "2026-11-28T05:00:00.000Z"
+    },
+    {
+      "id": "8d6def4c58",
+      "channel": "hat-bui-xanh",
+      "title": "Nếu Mặt Trời Chỉ Bằng Hạt Cát, Ngôi Sao Gần Nhất Ở Đâu?",
+      "status": "uploaded",
+      "slug": "177-short-mat-troi-bang-hat-cat",
+      "format": "short",
+      "notes": "Short của tập 175 (related).",
+      "createdAt": "2026-11-27T02:30:52.191Z",
+      "pillar": "Short",
+      "planAt": "2026-11-28T11:00:00.000Z"
+    },
+    {
+      "id": "f5d042f9dc",
+      "channel": "neu-ban-la",
+      "pillar": "",
+      "createdAt": "2026-11-27T07:08:56.906Z",
+      "title": "Bà ngoại tôi treo gương đối diện giường suốt 40 năm, không cho ai gỡ… #shorts",
+      "format": "short",
+      "status": "rendered",
+      "slug": "173-short-guong-doi-giuong",
+      "planAt": "2026-12-05T10:00:00.000Z",
+      "notes": "Short 1 của tập 172. Không lộ cuộc cãi nhau đêm 1983."
+    },
+    {
+      "id": "ff27d90391",
+      "channel": "neu-ban-la",
+      "pillar": "",
+      "createdAt": "2026-11-27T07:08:56.906Z",
+      "title": "Chỗ giữa giường của bà tôi, 16 năm không ai được nằm… #shorts",
+      "format": "short",
+      "status": "rendered",
+      "slug": "174-short-cho-giua-giuong",
+      "planAt": "2026-12-06T05:00:00.000Z",
+      "notes": "Short 2 của tập 172. Không lộ câu nói và lý do treo gương."
+    },
+    {
+      "id": "5d9fc9b7ec",
+      "channel": "neu-ban-la",
+      "pillar": "",
+      "createdAt": "2026-11-27T07:08:56.906Z",
+      "title": "Cúng Cô Hồn | Năm Nào Bà Tôi Cũng Nấu Dư Một Bát Cháo",
+      "format": "long",
+      "status": "rendered",
+      "slug": "178-cung-co-hon-bat-chao-du",
+      "notes": "Đã hứa trên poster cuối 172: rằm tháng Bảy cúng cô hồn ngoài ngõ, trẻ con giật đồ cúng; năm tôi 8 tuổi có đứa trẻ lạ không giật gì, chỉ ăn hết bát cháo trắng; bà dặn từ nay năm nào cũng nấu dư một bát. Hướng chân thật, khung dọc, theo skill hook-20-giay. | 28/11: kịch bản 2.345 chữ, 43 cảnh. Khung: bát cháo đặt riêng mỗi rằm + thằng bé áo nâu quay lại sau 10 năm; cú lật: nạn đói Ất Dậu, bà 10 tuổi ăn mất bát cháo của em Tí, \"Chị ơi, em no rồi\". Một khoảnh khắc không thể: rằm 2005. Concept #4 #9 #11 #2 #3. Tập sau: Huýt Sáo Ban Đêm.",
+      "planAt": "2026-12-05T13:00:00.000Z"
+    },
+    {
+      "id": "08aa294603",
+      "channel": "neu-ban-la",
+      "pillar": "",
+      "createdAt": "2026-11-28T14:38:51.174Z",
+      "title": "Thằng bé ăn bát cháo cúng cô hồn, rồi gọi bà tôi là chị… #shorts",
+      "format": "short",
+      "status": "script",
+      "slug": "179-short-chao-cung-co-hon",
+      "planAt": "2026-12-06T10:00:00.000Z",
+      "notes": "Short 1 của 178 (không lộ nạn đói Ất Dậu)."
+    },
+    {
+      "id": "62ef883e62",
+      "channel": "neu-ban-la",
+      "pillar": "",
+      "createdAt": "2026-11-28T14:38:51.174Z",
+      "title": "Rằm nào nhà tôi cũng nấu dư một bát cháo, sáng ra bát nào cũng sạch… #shorts",
+      "format": "short",
+      "status": "script",
+      "slug": "180-short-bat-chao-ghe-dau",
+      "planAt": "2026-12-07T05:00:00.000Z",
+      "notes": "Short 2 của 178 (không lộ nạn đói Ất Dậu)."
+    },
+    {
+      "id": "49994749a1",
+      "title": "Huýt Sáo Ban Đêm | Ông Tôi Cấm Cả Nhà Huýt Sáo Sau Khi Trời Tối",
+      "channel": "neu-ban-la",
+      "pillar": "",
+      "format": "long",
+      "status": "rendered",
+      "notes": "Đã hứa trên poster cuối 178. Khung: một điều kiêng (huýt sáo ban đêm) + tín hiệu cũ thời chống Pháp (câu sáo gọi–đáp giữa hai anh em, ngọn đèn ở cửa sổ = có động). Cú lật: ông nội bị ép huýt gọi em về chỗ chết (1953), 45 năm tin mình lừa em; ông Cửu (nấp cùng) kể ông Út đã thấy đèn mà vẫn tự về để cứu nhà, láy dài cho bạn chạy. Khoảnh khắc không thể: ván cầu ao lún + vệt chân trần ướt. Concept: #4 tâm linh, #9 bí mật, #11 cảm động, #3 tranh cãi (bạn có huýt không?). Tập sau: Phơi Áo Qua Đêm.",
+      "slug": "181-huyt-sao-ban-dem",
+      "createdAt": "2026-11-28T14:38:51.174Z",
+      "planAt": "2026-12-06T13:00:00.000Z"
+    },
+    {
+      "id": "4ca4322e9b",
+      "title": "Phơi Áo Qua Đêm | Cái Áo Mẹ Tôi Quên Ngoài Dây Phơi",
+      "channel": "neu-ban-la",
+      "pillar": "",
+      "format": "long",
+      "status": "idea",
+      "notes": "Đã hứa trên poster cuối 181: các cụ kiêng phơi quần áo qua đêm (sợ người khuất mượn mặc). Một đêm mẹ quên cái áo của bố ngoài dây phơi; sáng ra áo ướt sũng, mùi nước sông, trong túi áo có một nắm cát; đêm ấy trời không mưa. Hướng chân thật, khung khác 181 (không dùng tín hiệu gọi–đáp).",
+      "slug": null,
+      "createdAt": "2026-12-01T03:17:30.730Z"
     }
   ]
 }

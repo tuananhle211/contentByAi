@@ -42,6 +42,53 @@ function make(sec, f, peak) {
 }
 const saw = (ph) => 2 * ((ph / TAU) % 1) - 1;
 
+// Huýt sáo miệng: sóng sin gần thuần (+ chút hoạ âm), lướt cao độ giữa các nốt, rung nhẹ, hơi thở (nhiễu lọc quanh cao độ).
+// notes: [{ f (Hz, 0 = nghỉ), d (giây), g (giây lướt vào nốt, mặc định 0.04), a (âm lượng), f2 + trill (Hz) = láy giữa f và f2, rise (quãng tám đi lên trong nốt) }]
+// o: { vib (độ rung), vibHz, breath (hơi), wobble (âm lượng chập chờn của người già), far (0..1: xa + vang), seed }
+const CAU_DAU = [{ f: 1047, d: 0.2 }, { f: 1175, d: 0.2 }, { f: 1319, d: 0.24 }, { f: 1568, d: 0.46 }, { f: 1319, d: 0.22 }, { f: 1175, d: 0.22 }, { f: 1047, d: 0.6 }];
+const CAU_SAU = [{ f: 1319, d: 0.22 }, { f: 1175, d: 0.22 }, { f: 1047, d: 0.24 }, { f: 880, d: 0.26 }, { f: 784, d: 0.4 }, { f: 0, d: 0.08 }];
+function whistleTune(notes, o = {}) {
+  const vib = o.vib ?? 0.006, vibHz = o.vibHz ?? 5.4, breath = o.breath ?? 0.14, far = o.far ?? 0;
+  const n = noiseGen(o.seed ?? 3), w = noiseGen((o.seed ?? 3) + 7), bp = biquad('bp'), hp = biquad('hp');
+  const starts = []; let acc = 0.05;
+  for (const nt of notes) { starts.push(acc); acc += nt.d; }
+  const total = acc + 0.25 + far * 0.9;
+  const dry = new Float32Array(N(total));
+  let ph = 0, f = notes.find((x) => x.f)?.f ?? 1000, amp = 0, wob = 1;
+  for (let i = 0; i < dry.length; i++) {
+    const t = i / SR;
+    let j = starts.length - 1; while (j > 0 && starts[j] > t) j--;
+    const nt = notes[j], u = t - starts[j], inNote = t >= starts[0] && t < acc;
+    let target = nt.f, aT = inNote && nt.f ? (nt.a ?? 1) : 0;
+    if (nt.f && nt.trill) {
+      const sq = 0.5 + 0.5 * Math.tanh(3.5 * Math.sin(TAU * nt.trill * u));
+      target = (nt.f + (nt.f2 - nt.f) * sq) * 2 ** ((nt.rise ?? 0) * Math.min(1, u / nt.d) ** 1.6);
+    }
+    if (inNote && nt.f) {
+      const g = nt.g ?? 0.04;
+      f += (target - f) * Math.min(1, 1 / (g * SR * 0.35)); // lướt cao độ
+      if (u < 0.018 && !nt.trill) aT *= 0.55;               // lưỡi ngắt nhẹ đầu nốt
+    }
+    amp += (aT - amp) * (aT > amp ? 0.0016 : 0.0009);
+    if (o.wobble && i % 441 === 0) wob = 1 - o.wobble * Math.abs(w()) * (w() > 0.4 ? 1 : 0.35);
+    const fv = f * (1 + vib * Math.sin(TAU * vibHz * t) + (o.wobble ? 0.004 * w() : 0));
+    ph += (TAU * fv) / SR;
+    const tone = Math.sin(ph) + 0.06 * Math.sin(2 * ph);
+    const air = bp(n(), fv, 9) * breath * 2.2 + hp(n(), 3500) * breath * 0.12;
+    dry[i] = (tone * (1 - breath * 0.6) + air) * amp * wob;
+  }
+  if (far > 0) { // xa: bớt sáng + vang của mặt ao / bụi tre
+    const lp = biquad('lp'), out = new Float32Array(dry.length);
+    for (let i = 0; i < dry.length; i++) {
+      let v = lp(dry[i], 5200 - far * 2600) * (1 - far * 0.25);
+      for (const [dl, gn] of [[0.083, 0.32], [0.149, 0.22], [0.233, 0.15], [0.371, 0.09]]) { const k = i - N(dl); if (k > 0) v += out[k] * gn * far; }
+      out[i] = v;
+    }
+    return normalize(out, 0.8);
+  }
+  return normalize(dry, 0.8);
+}
+
 export const SFX = {
   // Nảy ra / xuất hiện
   pop() {
@@ -243,6 +290,55 @@ export const SFX = {
       const tap = (bp(n(), 1500, 1.2) * 0.7 + lp(n(), 600) * 0.6) * Math.exp(-t * 90);
       return (body + tap) * Math.min(1, t * 2000);
     }, 0.9);
+  },
+  // Kỳ Án Phố Sương (22/11/2026): tích tắc đồng hồ — một tiếng "tắc" kim loại nhỏ, khô
+  tick() {
+    const n = noiseGen(71), bp = biquad('bp');
+    return make(0.12, (t) => (bp(n(), 3800, 6) * Math.exp(-t * 160) + Math.sin(TAU * 2400 * t) * Math.exp(-t * 120) * 0.35) * Math.min(1, t * 4000), 0.7);
+  },
+  // Nắp đồng hồ quả quýt đóng "tách": hai tiếng kim loại sát nhau + ngân nhẹ (khoảnh khắc Khuê tìm ra hung thủ)
+  snap() {
+    const n = noiseGen(73), bp = biquad('bp'), bp2 = biquad('bp');
+    return make(0.6, (t) => {
+      const c1 = bp(n(), 4200, 5) * Math.exp(-t * 200);
+      const t2 = t - 0.035, c2 = t2 > 0 ? bp2(n(), 2900, 4) * Math.exp(-t2 * 150) : 0;
+      const ring = [3100, 5200, 7400].reduce((s, f, i) => s + Math.sin(TAU * f * t) * Math.exp(-t * (14 + i * 8)) / (i + 2), 0) * 0.5;
+      return (c1 + c2 * 0.9 + ring) * Math.min(1, t * 6000);
+    }, 0.85);
+  },
+  // Chuông đồng hồ quả lắc điểm giờ: bốn nốt chuông ống ngân dài
+  chime() {
+    const notes = [659.3, 523.3, 587.3, 392.0];
+    return make(4.2, (t) => notes.reduce((s, f, i) => {
+      const u = t - i * 0.55; if (u < 0) return s;
+      return s + [1, 2.76, 5.4].reduce((a, m, j) => a + Math.sin(TAU * f * m * u) * Math.exp(-u * (1.1 + j * 1.6)) / (j + 1), 0) * Math.min(1, u * 800);
+    }, 0), 0.75);
+  },
+  // ---------- Huýt Sáo Ban Đêm (tập 181, 01/12/2026): tiếng huýt sáo miệng + tiếng lội nước ----------
+  // Câu đầu: 7 nốt đi lên rồi đi xuống (ai trong làng cũng thuộc).
+  huyt() { return whistleTune(CAU_DAU, { seed: 81 }); },
+  // Câu sau: 5 nốt đi xuống + cái đuôi láy dài vút lên như tiếng chim (chỉ ông Út huýt được). Nghe từ bụi tre bên kia ao: hơi xa, có vang.
+  huyt2() { return whistleTune([...CAU_SAU, { f: 1047, f2: 1245, trill: 13, d: 1.05, rise: 1.0, a: 0.95 }, { f: 2350, d: 0.28, g: 0.22, a: 0.5 }], { seed: 82, far: 0.6 }); },
+  // Câu sau, đuôi láy dài gấp đôi (đêm 1953: láy dài cho bạn kịp bò ra khỏi bụi tre).
+  huyt2dai() { return whistleTune([...CAU_SAU, { f: 1047, f2: 1245, trill: 13, d: 2.4, rise: 1.0, a: 0.95 }, { f: 2350, d: 0.35, g: 0.25, a: 0.5 }], { seed: 83, far: 0.6 }); },
+  // Thằng bé 10 tuổi huýt lại câu sau: được mấy nốt, hụt hơi, đuôi láy hỏng.
+  huytbe() { return whistleTune([...CAU_SAU.map((n) => ({ ...n, f: n.f * 0.985 })), { f: 1020, f2: 1090, trill: 6, d: 0.35, a: 0.45 }], { seed: 84, breath: 0.32, vib: 0.012 }); },
+  // Ông già 65 tuổi huýt câu đầu: run, hụt hơi, hơi non giọng, có nốt vỡ.
+  huytgia() { return whistleTune(CAU_DAU.map((n, i) => ({ ...n, f: n.f * 0.97, d: n.d * 1.18, a: i === 4 ? 0.55 : n.a ?? 1 })), { seed: 85, breath: 0.38, vib: 0.03, vibHz: 6.2, wobble: 0.35 }); },
+  // Lội nước chậm rãi: 5 bước (oàm… oàm), mỗi bước một tiếng nước rẽ + nước nhỏ giọt.
+  loi() {
+    const n = noiseGen(91), bp = biquad('bp'), lp = biquad('lp'), dr = noiseGen(92);
+    const steps = [0, 0.95, 1.95, 2.9, 3.9];
+    return make(4.8, (t) => {
+      let s = 0;
+      for (const [i, t0] of steps.entries()) {
+        const u = t - t0; if (u < 0 || u > 0.85) continue;
+        const env = Math.min(1, u / 0.12) * Math.exp(-u * 4.2);
+        s += (bp(n(), 380 + 520 * Math.exp(-u * 5) + 60 * i, 1.4) * 0.9 + lp(n(), 260) * 0.5) * env;
+        const v = u - 0.3; if (v > 0 && v < 0.4 && dr() > 0.9985) s += 0.4; // giọt rơi lại xuống mặt nước
+      }
+      return s;
+    }, 0.7);
   },
   // Chuông chùa / cồng trầm
   gong() {

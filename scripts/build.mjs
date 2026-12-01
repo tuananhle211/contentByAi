@@ -5,7 +5,7 @@
 //   node scripts/build.mjs <slug>              dựng toàn bộ
 //   node scripts/build.mjs <slug> --stills     chỉ xuất ảnh tĩnh mỗi cảnh (xem nhanh bố cục)
 //   node scripts/build.mjs <slug> --preview    tạo giọng + mở trình xem trước trên trình duyệt
-//   tuỳ chọn: --fps 30  --workers 4  --stills 3.5,10,42 (giây cụ thể)
+//   tuỳ chọn: --fps 30  --workers 4  --stills 3.5,10,42 (giây cụ thể)  --stills-dir stills-c2 (thư mục ảnh riêng)
 //   --cool (hoặc RENDER_COOL=1 trong .env): render mát máy — chạy ưu tiên nền (macOS dồn sang nhân tiết kiệm điện),
 //          2 tab Chromium, nén bằng chip phần cứng (h264_videotoolbox). Chậm hơn ~2–3 lần, Mac ít nóng hơn hẳn. --no-cool để tắt.
 import fs from 'node:fs';
@@ -15,7 +15,7 @@ import crypto from 'node:crypto';
 import { once } from 'node:events';
 import { spawn } from 'node:child_process';
 import { chromium } from 'playwright-core';
-import { ROOT, loadEnv, run, duration, serve, resolveVideo, fmtTime } from './lib.mjs';
+import { ROOT, loadEnv, run, duration, serve, resolveVideo, fmtTime, outDir } from './lib.mjs';
 import { renderTrack, toPcm16, SR } from './sfx.mjs';
 import { speakVi, regroupWords } from './vi-so.mjs';
 
@@ -63,13 +63,16 @@ async function newPage() {
 const page0 = await newPage();
 const script = await page0.evaluate(async (slug) => {
   const v = (await import(`/videos/${slug}/video.js`)).default;
-  return { meta: v.meta, scenes: v.scenes.map(({ say, dur, minDur, lead, tail, chapter, sfx, transition }) => ({ say, dur, minDur, lead, tail, chapter, sfx, transition })) };
+  return { meta: v.meta, scenes: v.scenes.map(({ say, dur, minDur, lead, tail, chapter, sfx, transition, hinh }) => ({ say, dur, minDur, lead, tail, chapter, sfx, transition, hinh })) };
 }, slug);
 const meta = script.meta;
 
 // ---------- 2. giọng đọc ----------
 // meta.voices = { kid: { voice, rate, pitch, elevenVoice } } — vai phụ; lời thoại dạng mảng: say: ['dẫn chuyện…', { v: 'kid', text: '…' }].
-const provider = meta.tts ?? process.env.TTS ?? (process.env.ELEVENLABS_API_KEY ? 'elevenlabs' : 'edge');
+// --tts-silent: giọng im lặng + mốc từ ước tính (0,3 giây/từ) — chỉ để soát bố cục khi máy chủ giọng đọc tắt. KHÔNG render thật với cờ này.
+const SILENT = flag('tts-silent');
+const provider = SILENT ? 'silent' : meta.tts ?? process.env.TTS ?? (process.env.ELEVENLABS_API_KEY ? 'elevenlabs' : 'edge');
+if (SILENT && !flag('stills')) throw new Error('--tts-silent chỉ dùng với --stills (soát bố cục), không render video thật.');
 const baseVoice = {
   voice: meta.voice ?? 'vi-VN-HoaiMyNeural', rate: meta.rate ?? '+0%', pitch: meta.pitch ?? '+0Hz',
   eleven: meta.elevenVoice ?? process.env.ELEVENLABS_VOICE_ID,
@@ -138,7 +141,13 @@ const complete = (j) => {
 const todo = segs.filter((j) => !complete(j));
 if (todo.length) {
   log(`Tạo giọng đọc cho ${todo.length}/${segs.length} đoạn…`);
-  if (provider === 'edge') {
+  if (provider === 'silent') {
+    for (const j of todo) {
+      const ws = j.text.split(/\s+/).filter(Boolean);
+      await run('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'lavfi', '-i', 'anullsrc=r=44100:cl=mono', '-t', String(ws.length * 0.3 + 0.1), '-b:a', '64k', j.file]);
+      fs.writeFileSync(j.file + '.json', JSON.stringify(ws.map((w, i) => ({ t: i * 0.3, d: 0.26, text: w }))));
+    }
+  } else if (provider === 'edge') {
     const jf = path.join(CACHE, `jobs-${process.pid}.json`);
     fs.writeFileSync(jf, JSON.stringify(todo.map((j) => ({ text: j.text, voice: j.vo.voice, rate: j.vo.rate, pitch: j.vo.pitch, out: j.file }))));
     await run(path.join(ROOT, '.venv', 'bin', 'python'), [path.join(ROOT, 'scripts', 'tts_edge.py'), jf], { quiet: false });
@@ -312,7 +321,9 @@ function chunkWords(words, maxWords, maxChars) {
 }
 const short = meta.format === 'short';
 // format ghi lại để Studio phân tab Video dài/Shorts theo bản render thật (meta có thể sinh từ hàm như shortMeta()).
-const timing = { format: short ? 'short' : 'long', total, scenes, captions: chunkWords(allWords, short ? 4 : 12, short ? 20 : 64) };
+// meta.vertical: video dài khung dọc 1080×1920 → phụ đề cứng ngắn như Shorts
+const narrow = short || !!meta.vertical;
+const timing = { format: short ? 'short' : 'long', ...(meta.vertical ? { vertical: true } : {}), total, scenes, captions: chunkWords(allWords, narrow ? 4 : 12, narrow ? 20 : 64) };
 fs.writeFileSync(path.join(out, 'timing.json'), JSON.stringify(timing));
 log(`Thời lượng: ${fmtTime(total)} · ${scenes.length} cảnh`);
 // Video dài phải ≥ meta.minDuration giây (mặc định 8 phút — người dùng yêu cầu, đủ chèn quảng cáo giữa video).
@@ -399,13 +410,16 @@ if (flag('meta')) {
 } else if (flag('stills')) {
   // ảnh tĩnh không cần trộn âm thanh (bước trộn chậm khi máy bận) — --audio để vẫn trộn
   if (flag('audio')) await mixAudio();
-  const dir = path.join(out, 'stills');
+  // --stills-dir <tên>: thư mục riêng (chế độ song song — mỗi agent soát chương mình mà không xoá ảnh của agent khác)
+  const dir = path.join(out, opt('stills-dir', 'stills'));
   fs.rmSync(dir, { recursive: true, force: true });
   fs.mkdirSync(dir, { recursive: true });
   const list = /^[\d.,]+$/.test(opt('stills', '')) ? opt('stills') : null;
   const times = list ? list.split(',').map(Number) : scenes.map((s) => s.start + s.dur - 0.25);
   for (const [i, t] of times.entries()) {
-    fs.writeFileSync(path.join(dir, `${String(i + 1).padStart(2, '0')}-${t.toFixed(1)}s.jpg`), decode(await page0.evaluate((t) => window.__frame(t, 0.85), t)));
+    // chế độ song song (engine/song-song.js): tên ảnh kèm mã cảnh (01-s01-12.3s.jpg) để mỗi agent tìm đúng ảnh chương mình
+    const id = !list && script.scenes[i]?.hinh ? `${script.scenes[i].hinh}-` : '';
+    fs.writeFileSync(path.join(dir, `${String(i + 1).padStart(2, '0')}-${id}${t.toFixed(1)}s.jpg`), decode(await page0.evaluate((t) => window.__frame(t, 0.85), t)));
     page0.check();
   }
   log(`Ảnh tĩnh: ${dir}`);
@@ -502,7 +516,7 @@ if (chapters.length) chapters[0][0] = 0;
 // đang riêng tư không hẹn giờ → bỏ qua; build lại khi video đó đã lên để có link.
 const links = (meta.links ?? []).map(([label, target]) => {
   if (/^https?:\/\//.test(target)) return `${label}: ${target}`;
-  const f = path.join(ROOT, 'output', target, 'uploaded.json');
+  const f = path.join(outDir(target), 'uploaded.json');
   const up = fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, 'utf8')) : null;
   if (!up || (up.privacy === 'private' && !up.publishAt)) { log(`Bỏ link "${label}": ${target} chưa đăng công khai`); return ''; }
   return `${label}: ${up.url}`;
@@ -510,8 +524,10 @@ const links = (meta.links ?? []).map(([label, target]) => {
 // Ảnh thật (scripts/anh-that.mjs) → mục ghi công trong mô tả.
 const creditsFile = path.join(ROOT, 'videos', slug, 'assets', 'credits.json');
 const photoCredits = fs.existsSync(creditsFile) ? JSON.parse(fs.readFileSync(creditsFile, 'utf8')) : [];
+// Kênh không để link ra ngoài YouTube trong mô tả: bỏ URL (và ngoặc chứa URL) trong tên tác giả lấy từ Commons.
+const noLink = (a = '') => a.replace(/\s*\([^()]*https?:[^()]*\)/g, '').replace(/https?:\/\/\S+/g, '').replace(/\s{2,}/g, ' ').trim();
 const creditBlock = photoCredits.length
-  ? `🖼️ ${meta.lang === 'en' ? 'Image credits' : 'Nguồn hình ảnh'}\n${photoCredits.map((c) => `• ${c.type === 'clip' ? '[video] ' : ''}${c.title} — ${c.author} (${c.license}, ${c.src === 'nasa' ? 'NASA Image Library' : 'Wikimedia Commons'})`).join('\n')}`
+  ? `🖼️ ${meta.lang === 'en' ? 'Image credits' : 'Nguồn hình ảnh'}\n${photoCredits.map((c) => `• ${c.type === 'clip' ? '[video] ' : ''}${c.title} — ${noLink(c.author)} (${c.license}, ${c.src === 'nasa' ? 'NASA Image Library' : 'Wikimedia Commons'})`).join('\n')}`
   : '';
 const description = [
   meta.description?.trim(),

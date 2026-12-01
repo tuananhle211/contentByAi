@@ -247,6 +247,9 @@ const ARMS = { // [khuỷu, tay] tương đối vai (đơn vị), bên phải; b
 // ---------- API: người ----------
 export function doll(k, x, y, h, o = {}) {
   const { ctx } = k, P = o, K = KIND[P.kind ?? 'man'] ?? KIND.man, gt = T(k);
+  // Khung dọc (doc() trong nhan-gian.js) dò vị trí nhân vật để máy quay bám theo: ghi tâm thân (toạ độ thế giới 1920×1080).
+  // Người đang nói nặng ký hơn; o.vw = 0 để máy quay bỏ qua nhân vật này.
+  if (k._vprobe) { const m = ctx.getTransform(), py = y - h * 0.5; k._vprobe.push({ x: m.a * x + m.c * py + m.e, w: (o.talk ? 2.5 : 1) * (o.alpha ?? 1) * (o.vw ?? 1) }); }
   const side = o.view === 'side', dir = o.flip ? -1 : 1;
   const total = K.body + K.R * 2 * 0.95 + 2;
   const s = h / total;

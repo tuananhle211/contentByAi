@@ -19,7 +19,7 @@ await page.goto(`${url}/engine/player.html`);
 const shots = await page.evaluate(async (slug) => {
   const { Kit } = await import('/engine/kit.js');
   const mod = await import(`/videos/${slug}/thumbs.js?${Date.now()}`);
-  await Promise.all(['56px "Patrick Hand"', '56px Pangolin', '500 56px "Be Vietnam Pro"', '800 56px "Be Vietnam Pro"'].map((f) => document.fonts.load(f, 'Tiếng Việt')));
+  await Promise.all(['56px "Patrick Hand"', '56px Pangolin', '500 56px "Be Vietnam Pro"', '800 56px "Be Vietnam Pro"', '700 56px "Playfair Display"', '800 56px "Playfair Display"', 'italic 500 56px "Playfair Display"', '500 56px "IBM Plex Mono"'].map((f) => document.fonts.load(f, 'Tiếng Việt')));
   // Ảnh cho thumbnail: meta.images của video + ảnh thật trong assets/credits.json (scripts/anh-that.mjs).
   let map = {};
   const credits = {};

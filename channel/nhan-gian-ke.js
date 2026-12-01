@@ -105,7 +105,7 @@ export function anhOng(k, x, y, s = 1, o = {}) {
   const { ctx } = k; ctx.save(); ctx.translate(x, y); ctx.scale(s, s);
   P(ctx, '#3a2418', 4, () => ctx.rect(-80, -100, 160, 200)); P(ctx, '#9a9488', 2, () => ctx.rect(-64, -84, 128, 150));
   ctx.save(); ctx.beginPath(); ctx.rect(-64, -84, 128, 150); ctx.clip();
-  doll(k, 0, 150, 300, { kind: 'man', skin: '#c8b8a8', hair: 'short', hairColor: '#2a2420', top: '#4a4440', topStyle: 'shirt', pants: '#333', face: 'calm', shadow: false, view: 'front' });
+  doll(k, 0, 150, 300, { kind: 'man', skin: '#c8b8a8', hair: 'short', hairColor: '#2a2420', top: '#4a4440', topStyle: 'shirt', pants: '#333', face: 'calm', shadow: false, view: 'front', vw: 0 }); // vw 0: ảnh thờ không kéo máy quay khung dọc
   ctx.restore();
   P(ctx, '#e8e0c8', 0, () => ctx.rect(-64, 70, 128, 26)); ctx.fillStyle = '#2a1c14'; ctx.font = '600 15px "Be Vietnam Pro"'; ctx.textAlign = 'center'; ctx.fillText(o.years ?? '1925 – 1968', 0, 89);
   ctx.restore();
@@ -290,6 +290,8 @@ export function so(k, x, y, s = 1, o = {}) {
     if (line) out.push([line, HAND(32), 24, i]);
   }
   const skip = Math.max(0, out.length - ROWS * 2);
+  // khung dọc: máy quay nhìn vào trang có dòng đang tô (hoặc dòng cuối)
+  if (k._vprobe) { const rows = out.slice(skip), want = o.hi ?? rows.at(-1)?.[3], r = rows.findIndex((x) => x[3] === want), m = ctx.getTransform(), lx = r >= ROWS ? 385 : -355; k._vprobe.push({ x: m.a * lx + m.e, w: 1 }); }
   out.slice(skip).forEach(([t, font, ind, i], row) => {
     const page = row < ROWS ? 0 : 1, r = row % ROWS, px = page ? 40 : -700, y = -364 + r * 56, last = o.shaky && i === L.length - 1;
     if (o.hi === i) { ctx.fillStyle = 'rgba(232,180,80,0.3)'; ctx.fillRect(px - 6, y - 38, 690, 54); }

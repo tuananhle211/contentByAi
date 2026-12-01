@@ -26,3 +26,21 @@ channel/research/giong-omnivoice/
 # Rác hệ thống
 .DS_Store
 *.bak
+
+# File media (ảnh, âm thanh, video) — chỉ giữ trên máy. Ảnh minh hoạ README trong .github vẫn đưa lên.
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.gif
+*.mp4
+*.mov
+*.webm
+*.mp3
+*.wav
+*.m4a
+*.ogg
+*.aac
+*.flac
+!.github/*.jpg
+!.github/*.png

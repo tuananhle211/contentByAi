@@ -16,6 +16,8 @@ Ngày 13/11/2026 kênh đổi hướng: bỏ truyện lừa đảo kể ngôi "b
 | Câu định vị | Những chuyện người xưa truyền tai nhau, mà chưa ai giải thích được |
 | Ngách | Truyện tâm linh xoay quanh **một tín ngưỡng hoặc điều kiêng kỵ dân gian Việt có thật** (ma xó, ma da, quỷ nhập tràng, gọi hồn, chim lợn, bùa Lỗ Ban, trùng tang…). Truyện hư cấu, tín ngưỡng phải đúng |
 | Định dạng | **Một truyện trọn trong một video dài 15–20 phút**, không chia phần. Series nhiều tập tụt view rất nhanh (xem báo cáo) |
+| Khung hình | **DỌC 1080×1920 cho mọi video, kể cả video dài** (người dùng 24/11/2026: "Từ giờ chuyển hết video sang dạng dọc kể cả video dài"). Một file `video.mp4` dùng chung cho YouTube và Facebook. Thumbnail YouTube vẫn 16:9. **Khung phải lấp đầy 9:16, không viền đen** (Facebook 28/11: dải đen = "Bordered video", hạ điểm Reel) — `doc()`/`vframe()` tự lấp bằng `fillBars`. Xem mục Hình → Khung dọc |
+| Sổ tay vẽ | `channel/neu-ban-la-so-tay-ve.md` (API rút gọn cho agent vẽ, chế độ song song) |
 | Nghiên cứu | `channel/research/2026-11-13-tim-ngach-tam-linh.md`. Kênh mẫu: Chuyện Ma Đừng Kể, Khuất mặt Kỳ Truyện, Nam Dị Lục, Dạ Hành Dị Tạp |
 | Thiết lập kênh | `channel/neu-ban-la-thiet-lap.md` (tên, mô tả, từ khoá, ảnh) · ảnh kênh: `channel/art-neu-ban-la.js` |
 | Bộ dùng chung | `channel/nhan-gian.js` (nhân vật, phông, ánh sáng, chữ, cảnh cuối) |
@@ -44,14 +46,23 @@ Ngày 13/11/2026 kênh đổi hướng: bỏ truyện lừa đảo kể ngôi "b
   Chi tiết ma quái được phép vô lý; **mọi thứ của người sống thì phải hợp lý**.
 - **Gài rồi trả**: 5–7 chi tiết đời thường gài ở chương 1–2, tất cả phải trả hết ở cuối. Lập bảng gài → trả trong `kich-ban.md`.
 - **Kết để mở**: không giải thích khoa học; dừng ở một chi tiết rợn mới hoặc một câu hỏi không lời đáp; câu cuối vọng lại câu mở đầu.
+- **Tình tiết mạnh nhất phải nghe/thấy trong 3 giây đầu** (Facebook 28/11): câu đầu ghép niềm tin quen thuộc với cú bẻ ("Các cụ kiêng treo gương đối diện giường. Vậy mà trong gương nhà bà tôi có hai người nằm."). Khung đầu là hình của chính tình tiết ấy.
 - **Hook 0–20 giây = [niềm tin/trò chơi/tục dân gian ai cũng biết] + [cú bẻ kỳ vọng]** (số liệu Facebook 21/11, xem Bài học từ dữ liệu). Câu đầu là chính niềm tin ấy ("Các cụ bảo, chim lợn kêu trên mái nhà nào…", "Ông Kẹ gõ cửa đúng ba tiếng…"); cú bẻ đến trước giây 20 ("Nhưng không ai trong nhà tôi chết cả", "bàn chân thứ mười một"). **20 giây đầu không nói năm nào, làng nào, tỉnh nào, nhà mấy gian**; bối cảnh để sau. Không lộ cú lật chính.
-- Giây 20–35: cảnh hook thứ hai đẩy tiếp biến cố (một chi tiết lạ hơn + lời hứa "phải … sau tôi mới biết"). Rồi mới đến câu giới thiệu kênh + lời mời đăng ký + "xin bạn tắt bớt đèn".
+- **Viết và chấm hook theo skill `hook-20-giay`** (công thức từng giây, bảng chấm 10 điểm, số liệu Facebook).
+- Giây 20–35: cảnh hook thứ hai đẩy tiếp biến cố (một chi tiết lạ hơn, kèm lời hứa "phải … sau tôi mới biết").
+- **Từ tập làm sau 25/11:** không đặt lời giới thiệu kênh, lời mời đăng ký hay "xin bạn tắt bớt đèn" trước biến cố đầu tiên. Dời câu ấy xuống cuối chương 1 hoặc bỏ hẳn, vì số liệu cho thấy người xem rớt ở giây 20–24 (xem `hook-20-giay` mục 3). Tập 165, 168 giữ nguyên, người dùng không render lại.
+- **Khung đầu tiên (giây 0) phải là hình rợn hoặc lạ nhất của truyện** (vật chứng, ví dụ tấm ảnh hai mặt nhoè, bàn tay đo một gang), không mở bằng cảnh nhà cửa. Trong 20 giây đầu đổi hình mỗi 3–4 giây; chữ trên hình hiện ngay từ câu đầu. Người dùng ngày 25/11: "20s phải thật cuốn hút, khiến người xem phải ở lại để coi hết."
 - **Biến cố đầu tiên của dòng truyện chính trước phút 2**: đừng để chương 1 dựng làng, dựng nhà quá 60–80 giây; không giải thích lại thứ hook đã nói.
 - **Ba vật chứng cụ thể** người xem nhớ được (mâm đồng méo, bát cơm có thìa đất, hộp sắt, chiếc chiếu cũ, nắm cát ướt…), mỗi vật quay lại ít nhất hai lần.
 - Khi báo cáo kịch bản mới, thêm 1 dòng: **Hook lần này là gì + dự đoán tỉ lệ xem 3 giây (FB) có vượt 46,74% (Chim Lợn) không, vì sao.**
 - Giữa truyện hỏi người xem đúng 1 câu.
 - Cuối video: poster tập sau với một tình huống cụ thể, và câu hỏi bình luận chia hai phe.
-- Dài khoảng 2.900–3.300 chữ (tách theo khoảng trắng), tương đương 15–17 phút ở tốc độ 0,95.
+- **Dài 2.300–2.700 chữ (≈ 11–13 phút ở tốc độ 0,95), không dưới 8 phút** (từ 28/11; trước đó 2.900–3.300 chữ). Lý do: Facebook 28/11 — 5 tập dài nhiều view nhất chỉ được xem hết 2,5–5,3%, trung bình xem 15–21% độ dài (2–3 phút đầu của tập 13–14 phút).
+- **Cắt đoạn đệm, giữ nhịp đoạn giữa:**
+  - Cảnh nào không đẩy truyện (chỉ nhắc lại điều đã biết, tả cảnh cho đủ dài, giải thích bối cảnh) thì bỏ.
+  - Cứ 90–120 giây phải có một móc mới: chi tiết lạ hơn, vật chứng lộ thêm một lớp, câu hỏi mới, hoặc một lời hứa ngầm ("phải mười năm sau tôi mới biết…").
+  - Mỗi chương ≤ 2,5 phút và kết bằng một câu móc sang chương sau.
+- **Chia truyện thành 2 phần:** trợ lý Page gợi ý, **chưa áp dụng** — trước đây series nhiều tập tụt view nhanh, và tập dưới 8 phút mất quảng cáo giữa video trên YouTube. Chờ người dùng quyết.
 - **An toàn**:
   - Luôn nói "các cụ tin rằng", "người ta gọi là".
   - Không hướng dẫn nghi lễ, không cổ súy "nuôi ma cầu lợi". Phim "Ma Xó" (06/2026) từng phải rời rạp sau văn bản nhắc nhở của Cục Điện ảnh.
@@ -75,6 +86,13 @@ Ngày 13/11/2026 kênh đổi hướng: bỏ truyện lừa đảo kể ngôi "b
 
 ## Hình
 2D phẳng **tông tối**, mỗi cảnh một nguồn sáng ấm: bếp lửa, đèn dầu hoặc trăng.
+
+**Khung dọc (từ 24/11/2026, tập mẫu `videos/165-bao-mong-duoi-goc-khe`, tập 142 đã chuyển):**
+- Cảnh vẫn vẽ trên thế giới ngang 1920×1080 bằng bộ hình cũ. Cuối `video.js`: `export default doc(video, { post: (k) => sepia(k, 0.72) })` (hàm `doc` trong `channel/nhan-gian.js`). Không bọc `grain` như cũ: `doc` tự đẩy máy quay 5%, đặt `meta.vertical`, `captions: true` (phụ đề cứng ở mép dưới hình), `camera: 0`.
+- `doc` phóng thế giới 1,2 lần vào dải hình (y 320–1616), nên mỗi lúc chỉ thấy ~900px bề ngang. Máy quay tự dò `doll()` để bám nhân vật (người đang nói nặng ký hơn), đổi cảnh con thì nhảy, cùng cảnh thì lia. Ghi đè bằng `vx` / `vs` trong cảnh; đồ vật lệch tâm dùng `aim()`.
+- **Dựng cảnh cho khung dọc:** nhân vật đứng thành cụm ≤ 600px; dùng nhiều cận mặt và cận đồ vật; đồ vật rộng (giấy, sổ mở) thì `vs: 0.88` hoặc để máy quay nhìn vào trang đang đọc.
+- `quote` tự lên vùng chữ phía trên hình, `tag` vào góc trên trái dải hình, `chapter` ra giữa khung. `nextScene` / `subScene` tự dàn lại cho khung dọc.
+- Shorts vẫn dùng `vframe` / `vline` như cũ.
 
 **Thứ tự vẽ trong `draw`:** phông → nhân vật → `shade(k, a, lights)` → chữ (`tag`, `quote`, `chapter`). Chữ phải vẽ sau `shade`.
 - `shade` phủ tối và khoét vùng sáng; `a` từ 0.35 (ban ngày trong nhà) đến 0.9 (đêm).
@@ -112,8 +130,25 @@ Ngày 13/11/2026 kênh đổi hướng: bỏ truyện lừa đảo kể ngôi "b
   - `footer` ghi "Truyện hư cấu dựa trên tín ngưỡng dân gian về …", câu định vị kênh và lời mời đăng ký;
   - `links` gồm link đăng ký `https://www.youtube.com/@nhangianchuake?sub_confirmation=1`.
 - **Tags:** từ khoá tín ngưỡng của tập + `truyện ma, chuyện tâm linh, truyện ma hoạt hình, hoạt hình kinh dị, nhân gian chưa kể`. Hashtags: `truyenma`, `tamlinh` + 1 thẻ chủ đề.
-- **Facebook (Page Nhân Gian Chưa Kể):** video dài đăng bản ngang 16:9 như YouTube, Shorts bản dọc (người dùng chốt 21/11: không làm bản dọc riêng cho video dài). Chú thích viết tay ở `videos/<slug>/facebook.txt`: ngôi "tôi", giọng làng quê, kể lại đúng hook (niềm tin + cú bẻ), **< 400 ký tự, ≤ 5 hashtag** (`#<chủ đề> #truyenma #tamlinh #nhangianchuake`).
-- **Shorts:** mỗi tập 2 Shorts 40–50 giây cắt từ những đoạn không lộ cú lật (gợi ý ở cuối `kich-ban.md`).
+- **Facebook (Page Nhân Gian Chưa Kể):** đăng đúng file `video.mp4` dọc như YouTube (từ 24/11 mọi video đã dọc, có phụ đề cứng; từ 28/11 lấp đầy 9:16).
+  - **Mọi video, kể cả từng Short, phải có `videos/<slug>/facebook.txt`.** Không có thì dễ bị chép mô tả YouTube: quá 400 ký tự, 9 hashtag. Short 167 dính lỗi này + viền đen, chỉ được 0,17 lần view trung bình.
+  - **Caption 10–400 ký tự tính cả hashtag, không viết hoa toàn bộ, đúng 5 hashtag cố định** (theo trợ lý Page 28/11).
+  - **Video dài:**
+    ```
+    [Tên truyện] | [câu dẫn kịch tính nhất] 🕯️
+    [1–2 câu bí ẩn]. Bạn đã bao giờ nghe về điều này chưa?
+    🕯️ Nhấn theo dõi trang để cập nhật những chuyện người xưa truyền tai nhau mỗi ngày.
+    #truyenma #tamlinh #nhangianchuake #chuyentamlinh #kinhdi
+    ```
+  - **Short:**
+    ```
+    [câu tiêu đề gây tò mò]…
+    [một tình tiết gay cấn]. Xem bản đầy đủ ngay trên trang của mình nhé!
+    #shorts #reels #truyenma #tamlinh #nhangianchuake
+    ```
+  - **Đoạn nhá truyện dài** (ngôi "tôi", 300+ ký tự) của tập dài → `videos/<slug>/facebook-comment.txt`, ghim làm bình luận đầu. Gói Publer tự đưa vào cột bình luận đầu.
+  - Mẫu: `videos/172-tam-guong-dau-giuong/facebook.txt` + `facebook-comment.txt`, `videos/173-short-guong-doi-giuong/facebook.txt`.
+- **Shorts:** mỗi tập 2 Shorts 40–50 giây cắt từ những đoạn không lộ cú lật (gợi ý ở cuối `kich-ban.md`). Dùng `vframe` (tự lấp 9:16, không viền đen); mỗi Short có `facebook.txt` theo mẫu Short ở trên.
 - **Lịch (người dùng chốt 21/11/2026):** mỗi ngày một video, 20:00 giờ Việt Nam; thứ tự tập dài rồi 2 Short của nó (poster cuối mỗi tập dài nối tập kế). `channels[].schedule` đã đặt mọi ngày 20:00.
 
 ## Hàng chờ truyện
@@ -133,6 +168,21 @@ Theo nhu cầu tìm kiếm, xem báo cáo.
 14. ✅ Bắc Kim Thang: video 136 + Shorts 137, 138 (19/11). Khung: món đồ lạ (38 lồng đèn) + lời hứa 37 năm; bộ cảnh miền Tây `channel/nhan-gian-kinh.js`; SFX `drum`.
 15. ✅ Ông Kẹ | Tiếng Gõ Thứ Tư: video 142 + Shorts 143, 144 (20/11). Khung: tiếng gõ lặp lại trong đêm + bí mật gia đình 28 năm (ông bị phong, vào trại, bà báo đã chết; Ông Kẹ gõ ba tiếng chính là ông về thăm con). Một điều kiêng duy nhất ("nghe gõ đừng thưa"). Tập đầu theo hướng CHÂN THẬT: một khoảnh khắc "không thể" duy nhất (tiếng gõ thứ tư trong tủ). Bộ cảnh `channel/nhan-gian-ke.js` (gian giữa, tủ gỗ mở được, buồng + màn, cửa gỗ, trại phong, nghĩa trang trại, giấy báo tử, sổ, điện tín); SFX `knock`.
 16. Báo Mộng | Dưới Gốc Khế, Một Gang Tay: đã hứa trên poster cuối 142 (thay Chim Lợn, trùng 112). Năm 2003, ông nội mất được 49 ngày về báo mộng cho bố đúng một câu "dưới gốc khế, sâu một gang tay"; bố đào được hộp sắt han gỉ, trong có chiếc vòng bạc trẻ con khắc tên một người nhà chưa ai nghe. Giữ hướng chân thật; khung khác 133/136/142.
+17. ✅ Báo Mộng | Dưới Gốc Khế, Một Gang Tay: video 165 + Shorts 166, 167 (24/11). Tập dài đầu tiên làm khung dọc. Khung: lời báo mộng + kỷ vật đào lên (hộp luộc kim tiêm, vòng bạc "Lương An", tờ giấy sổ đỡ đẻ) + ngày hẹn có sẵn (14/7 âm người mẹ về thắp hương). Cú lật: bố chính là đứa trẻ tên An, ông đổi con năm 1967 rồi nói dối người mẹ. Một khoảnh khắc "không thể": ba nén hương đã cháy trên mộ nhỏ lúc chưa ai đến.
+18. ✅ Ảnh Ba Người | Tấm Ảnh Mẹ Tôi Giấu Dưới Đáy Hòm: video 168 + Shorts 169, 170 (25/11).
+    - Khung: lỗi lầm của người kể (lén viết thư theo con dấu hiệu ảnh) kéo người lạ từ quá khứ tới cổng.
+    - Cú lật: hai cô "chết thay" thực ra chết vì đỡ mẹ trên mạn đò lật; bà Nhàn, người gieo tiếng "mang dớp", quỳ xin lỗi.
+    - Một khoảnh khắc "không thể": ảnh in lại từ phim gốc có hai cô nắm tay mẹ.
+    - Hook 20 giây làm theo yêu cầu "thật cuốn hút": khung đầu là tấm ảnh hai mặt nhoè, rồi hai cú bẻ "Mẹ đứng giữa. Mẹ vẫn sống." và "hai mặt nhoè như bị nước ngấm".
+19. Tấm Gương | Bà Ngoại Tôi Không Cho Ai Gỡ Tấm Gương Đầu Giường: đã hứa trên poster cuối 168.
+    - Kiêng treo gương đối diện giường; bà ngoại treo đúng chỗ ấy 40 năm.
+    - Năm tôi 12 tuổi, nửa đêm thấy trong gương có hai người nằm, bà quay mặt vào tường.
+20. ✅ Cúng Cô Hồn | Năm Nào Bà Tôi Cũng Nấu Dư Một Bát Cháo: video 178 (28/11). Shorts 179, 180 viết xong, chưa có giọng (máy chủ giọng hỏng; người dùng 01/12 bảo bỏ qua).
+21. ✅ Huýt Sáo Ban Đêm | Ông Tôi Cấm Cả Nhà Huýt Sáo Sau Khi Trời Tối: video 181 (01/12), không làm Short (người dùng bảo bỏ qua).
+    - Khung: một điều kiêng + tín hiệu gọi–đáp thời chống Pháp (câu sáo đầu/câu sau, đèn ở cửa sổ = có động) mà người kể vô tình đánh thức.
+    - Cú lật: ông bị lính ép huýt gọi em về năm 1953, 45 năm tin mình lừa em; ông Cửu nấp cùng kể em đã thấy đèn mà vẫn tự về, láy dài cho bạn chạy.
+    - Một khoảnh khắc "không thể": ván cầu ao lún, vệt chân trần ướt. Tập đầu có âm thật mang nội dung (tiếng huýt sáo tổng hợp `huyt`/`huyt2`).
+22. Phơi Áo Qua Đêm | Cái Áo Mẹ Tôi Quên Ngoài Dây Phơi: đã hứa trên poster cuối 181 (kiêng phơi quần áo qua đêm; áo ướt sũng mùi nước sông, túi có nắm cát, đêm không mưa).
 8. Trùng tang (đang bão hoà).
 
 ## Bài học từ dữ liệu
@@ -179,4 +229,21 @@ Theo nhu cầu tìm kiếm, xem báo cáo.
   - Mọi video dài rớt từ 100% xuống 28–34% ở giây 22–24: mở đầu kể bối cảnh quá sớm (Ma Xó mở bằng góc bếp nhà bà ngoại; nhiều tập mở bằng "Năm 1994, xóm tôi…").
   - Thời gian xem trung bình tốt nhất 3:06 (Chim Lợn): giữ nhịp ấy.
   - Đã sửa hook và render lại 133, 136, 142 + Short 144 (bỏ năm/địa danh khỏi 20 giây đầu, mở bằng niềm tin), gộp cảnh dựng làng của 133. **121–130 người dùng đã đăng (Facebook/YouTube, có tập chưa có `uploaded.json`) → giữ nguyên, không render lại.** Trước khi sửa tập cũ, hỏi người dùng tập nào đã đăng.
+- **25/11: số liệu Facebook đợt 2** (chi tiết ở skill `hook-20-giay`):
+  - Tỉ lệ xem 3 giây rớt còn 36,8–37,9%: Ông Kẹ bản cũ 37,05%, mở bằng "bà dặn".
+  - Người lạ chỉ còn 49–87% (trước đây 96–98%), giữ chân rớt ở giây 20–24.
+  - Đã làm Short 171 "Tiếng gõ thứ 4" theo hook Page gợi ý.
+- **24/11: chuyển mọi video sang khung dọc 1080×1920, kể cả video dài** (người dùng, sau số liệu Facebook ưu tiên video dọc có phụ đề). Đảo lại quyết định 21/11 "video dài vẫn để ngang". Tập 142 render lại dọc (bản ngang cũ giữ ở `video-ngang.mp4`). Các tập 121–136 đã đăng thì giữ nguyên.
+- **28/11: trợ lý Page, 28 ngày tới 27/11:**
+  - Kênh tăng mạnh: 2,3 triệu lượt xem, 1 triệu người xem, +13.782 người theo dõi, 99 bài. Không bị giới hạn phân phối. Ảnh Ba Người (168) và Báo Mộng (165) cao hơn trung bình của kênh.
+  - **Ba lỗi kỹ thuật:**
+    1. Caption quá 400 ký tự hoặc 9 hashtag.
+    2. Viền đen: 2 Short 27/11 bị "Bordered video" (dải đen của `vframe`); Gọi Hồn, Chim Lợn, Ma Xó là 16:9.
+    3. Giữ chân: xem hết 2,5–5,3%, xem trung bình 15–21%.
+  - **Đã sửa:**
+    - `fillBars` lấp kín 9:16 cho `doc()`/`vframe()`.
+    - Viết lại `facebook.txt` theo mẫu cho 21 video sắp đăng (131–174).
+    - Thêm `facebook-comment.txt` cho 6 tập dài.
+    - Rút độ dài tập, thêm luật nhịp đoạn giữa, đưa tình tiết mạnh nhất vào 3 giây đầu.
+  - Video render trước 28/11 còn dải đen, nhưng đã đăng hết (người dùng 28/11: "còn mỗi video gương thôi") → giữ nguyên. Chỉ bộ Tấm Gương 172–174 render lại có `fillBars`.
 - (Số liệu giữ chân: cập nhật bằng skill `phan-tich` sau khi đăng.)

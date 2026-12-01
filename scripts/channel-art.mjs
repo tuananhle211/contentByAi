@@ -21,7 +21,7 @@ await page.goto(`${url}/engine/player.html`);
 const shots = await page.evaluate(async (mod) => {
   const { Kit } = await import('/engine/kit.js');
   const art = await import(`${mod}?${Date.now()}`);
-  await Promise.all(['56px "Patrick Hand"', '56px Pangolin', '500 56px "Be Vietnam Pro"', '800 56px "Be Vietnam Pro"'].map((f) => document.fonts.load(f, 'Tiếng Việt')));
+  await Promise.all(['56px "Patrick Hand"', '56px Pangolin', '500 56px "Be Vietnam Pro"', '800 56px "Be Vietnam Pro"', '700 56px "Playfair Display"', '800 56px "Playfair Display"', 'italic 500 56px "Playfair Display"', '500 56px "IBM Plex Mono"'].map((f) => document.fonts.load(f, 'Tiếng Việt')));
   const res = {};
   for (const [name, fn] of Object.entries(art)) {
     if (typeof fn !== 'function') continue;

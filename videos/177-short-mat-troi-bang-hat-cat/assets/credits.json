@@ -1,0 +1,67 @@
+[
+  {
+    "name": "cat-gobi",
+    "file": "assets/cat-gobi.jpg",
+    "w": 1920,
+    "h": 1920,
+    "src": "commons",
+    "id": "File:Sand from Gobi Desert.jpg",
+    "title": "Sand from Gobi Desert",
+    "author": "Siim Sepp",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sand_from_Gobi_Desert.jpg"
+  },
+  {
+    "name": "mat-troi",
+    "file": "assets/mat-troi.jpg",
+    "w": 1920,
+    "h": 1920,
+    "src": "commons",
+    "id": "File:Full disk of the Sun (eso1703e-comparisona).jpg",
+    "title": "Full disk of the Sun (eso1703e-comparisona)",
+    "author": "NASA/SDO, ALMA (ESO/NAOJ/NRAO)",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Full_disk_of_the_Sun_(eso1703e-comparisona).jpg"
+  },
+  {
+    "name": "bai-bien",
+    "file": "assets/bai-bien.jpg",
+    "w": 2560,
+    "h": 1920,
+    "src": "commons",
+    "id": "File:My Khe Beach Danang Coastline.jpg",
+    "title": "My Khe Beach Danang Coastline",
+    "author": "Jpatokal",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:My_Khe_Beach_Danang_Coastline.jpg"
+  },
+  {
+    "name": "proxima",
+    "file": "assets/proxima.jpg",
+    "w": 604,
+    "h": 592,
+    "src": "commons",
+    "id": "File:New shot of Proxima Centauri, our nearest neighbour.jpg",
+    "title": "New shot of Proxima Centauri, our nearest neighbour",
+    "author": "ESA/Hubble & NASA",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:New_shot_of_Proxima_Centauri,_our_nearest_neighbour.jpg"
+  },
+  {
+    "name": "tien-nu",
+    "file": "assets/tien-nu.jpg",
+    "w": 1920,
+    "h": 1262,
+    "src": "commons",
+    "id": "File:Andromeda Galaxy (with h-alpha).jpg",
+    "title": "Andromeda Galaxy (with h-alpha)",
+    "author": "Adam Evans",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Andromeda_Galaxy_(with_h-alpha).jpg"
+  }
+]

@@ -292,7 +292,7 @@ export function countdown(k, big, small) {
   const a = k.still ? 0 : Math.min(1, k.t / 0.3) * Math.max(0, Math.min(1, (3 - k.t) / 0.5));
   if (a <= 0) return;
   const { ctx } = k;
-  ctx.save(); ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.globalAlpha = a * 0.8; ctx.fillStyle = '#04050a'; ctx.fillRect(0, 0, k.W, k.H); ctx.restore();
+  ctx.save(); ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.globalAlpha = a * 0.8; ctx.fillStyle = '#04050a'; ctx.fillRect(0, 0, ctx.canvas.width, ctx.canvas.height); ctx.restore();
   ctx.save(); ctx.globalAlpha = a;
   const sc = 1 + 0.06 * (1 - Math.min(1, k.t / 0.4));
   k.group({ x: k.W / 2, y: 520, s: sc }, () => {

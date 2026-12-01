@@ -20,8 +20,10 @@ function scenes(slug) {
     return [...md.matchAll(/^\d+\.\s+(.+)$/gm)].map((m) => m[1].trim());
   }
   const src = fs.readFileSync(`videos/${slug}/video.js`, 'utf8');
-  const out = []; const re = /say:\s*(['`])((?:\\.|(?!\1).)*)\1/gs; let m;
-  while ((m = re.exec(src))) out.push(m[2].replace(/\\'/g, "'").replace(/\{[a-z0-9]+\}/gi, '').replace(/\s+/g, ' ').trim());
+  // say: 'chuỗi' hoặc say: ['đoạn', { text: 'đoạn', pause }] (mảng — Short chèn khoảng nghỉ): gộp mọi chuỗi trong mảng
+  const out = []; const re = /say:\s*(?:(['`])((?:\\.|(?!\1).)*)\1|\[([\s\S]*?)\]\s*[,}])/gs; let m;
+  const clean = (x) => x.replace(/\\'/g, "'").replace(/\{[a-z0-9]+\}/gi, '').replace(/\s+/g, ' ').trim();
+  while ((m = re.exec(src))) out.push(clean(m[3] != null ? [...m[3].matchAll(/(['`])((?:\\.|(?!\1).)*)\1/gs)].map((x) => x[2]).filter((x) => x.length > 2).join(' ') : m[2]));
   return out;
 }
 

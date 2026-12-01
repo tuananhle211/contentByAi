@@ -11,6 +11,7 @@ Mỗi kênh có một skill riêng `.claude/skills/kenh-<id>/SKILL.md` giữ "vi
 - `kenh-ancient-humans` — kênh tiếng Anh về người cổ đại (tên chưa chốt).
 - `kenh-noi-co-sach` — Nói Có Sách (tiếng Việt, Shorts: câu nói xưa về gia đình, hai phe tranh luận).
 - `kenh-neu-ban-la` — Nếu Bạn Là (tiếng Việt, truyện lừa đảo/đời ngầm ngôi "bạn", chibi bặm trợn, 2 tập × ~10 phút, một giọng).
+- `kenh-pho-suong` — Chuyện Ma Phố Sương (tiếng Việt, truyện ma Đà Lạt 1997 có cú lật + xúc động, dàn nhân vật cố định Khuê/Đăng/ông Tư/Khánh/cô Hạnh, anime 2D, 15–17 phút; đổi hướng từ trinh thám 23/11/2026).
 
 Kênh lấy từ lời người dùng ("làm cho kênh nước ngoài…") hoặc trường `channel` của chủ đề trong `data/studio.json`. Không rõ kênh nào → hỏi. Đọc skill kênh trước khi viết dòng kịch bản đầu tiên; mọi chỗ skill kênh nói khác file này thì **theo skill kênh**. Kênh mới chưa có skill → tạo `kenh-<id>` theo cùng bố cục (Danh tính · Giọng kể · Câu nối tập sau · Hình & âm · Đóng gói) và hỏi người dùng các điểm chưa rõ trước khi làm video.
 
@@ -23,6 +24,7 @@ API vẽ đầy đủ và quy ước kỹ thuật: `CLAUDE.md`. Ví dụ hoàn c
 - **Kiểm tra sự thật**: mọi năm, số liệu, tên riêng, tên nhà nghiên cứu/nghiên cứu. Truyền thuyết/dã sử hay giả thuyết khoa học còn tranh cãi: nói rõ đâu là truyền thuyết/giả thuyết, đâu là bằng chứng.
 
 ## 2. Kịch bản (độ dài theo ngách)
+- **Hook: viết và chấm theo skill `hook-20-giay`** (số liệu Facebook 21–25/11/2026: khung đầu là vật chứng, niềm tin quen thuộc + cú bẻ trước giây 15, không năm/địa danh trong 20 giây đầu, không giới thiệu kênh hay mời đăng ký trước biến cố đầu tiên). Tóm tắt cũ:
 - **Hook 15 giây** (không chào hỏi, không giới thiệu kênh):
   - 0–5 giây: một câu khiến người ta dừng lướt — câu hỏi lạ, con số vô lý, hoặc đặt câu chuyện vào một khoảnh khắc cụ thể ("Mình thức dậy ở…" — ngôi kể theo skill kênh).
   - 5–15 giây: **lời hứa** — người xem phải biết video sẽ trả lời câu hỏi gì, và có một chi tiết "chỉ xem hết mới biết". Hình đổi ít nhất 2 lần trong 15 giây này.
@@ -31,6 +33,7 @@ API vẽ đầy đủ và quy ước kỹ thuật: `CLAUDE.md`. Ví dụ hoàn c
 - **Phần thân chia mục rõ ràng**: tên chương (`chapter:`) là một câu hỏi hoặc lời hứa ngắn người xem đọc trong mục lục là muốn bấm ("Con số 2.622 từ đâu ra?", không phải "Phần 2"). Mỗi chương: câu hỏi → kể/bằng chứng → câu chốt → **một câu móc sang chương sau** (đừng để chương nào kết thúc phẳng).
 - **Giọng như đang nói chuyện với một người**: xưng "mình/bạn" (tiếng Anh: "you"), câu ngắn, khẩu ngữ; đọc to từng câu — câu nào ngoài đời không ai nói (văn sách giáo khoa, liệt kê dài, mệnh đề lồng nhau) thì viết lại. Hỏi người xem một câu mỗi 30–60 giây.
 - Cứ 10–20 giây phải có hình mới. Mỗi cảnh một ý, 10–25 giây lời.
+- **Video dọc (Shorts/Reels, video dài khung dọc) phải lấp đầy 9:16, không viền đen hay dải màu phẳng ở mép** (Facebook 28/11/2026 đánh dấu "Bordered video", hạ điểm Reel). Mỗi video, kể cả Short, có `facebook.txt`: ≤ 400 ký tự tính cả hashtag, đúng 5 hashtag (skill `hook-20-giay` §6b).
 - **Shorts** (người dùng chốt 12/11/2026; skill kênh có thể đổi độ dài): 40–50 giây, ~6 cảnh, **đủ một vòng thông tin có ích**: hook → đẩy tò mò → bối cảnh → bằng chứng/cơ chế → lời giải + điều rút ra → câu vòng lại. Không thẻ tiêu đề, `meta.format: 'short', captions: true`, `lead 0.15 / tail 0.4 / pause 0.25`. Nội dung nằm trong y 150–1300 (phụ đề ở y≈1420).
   1. **Câu 1 + tiêu đề** là câu hỏi ("Vì sao…?", "Nếu… thì…?"), chuyện 2 câu có cú lật, hoặc khẳng định gây sốc về chính người xem ("bạn"). **Không** mở bằng câu trần thuật đố vui ("Trái tim này nặng 180 ký", "This X did Y", "The oldest X"). Khung đầu = thumbnail (chữ to `p: 1`).
   2. **Câu 2 đẩy tò mò lên cao hơn** (đảo ngược, con số vô lý). Điểm rơi Shorts lặp ở giây 5–7 đúng chỗ câu 2 chuyển sang giải thích.
@@ -58,6 +61,7 @@ API vẽ đầy đủ và quy ước kỹ thuật: `CLAUDE.md`. Ví dụ hoàn c
 - 13/11/2026 · **Khung kể của Short quan trọng hơn chủ đề**: câu hỏi / cú lật / "bạn" thắng; câu trần thuật đố vui thua ở cả hai kênh (Hạt Bụi Xanh: 081 "Vì sao…?" 3.126 lượt vs 080 "Trái tim này nặng 180 ký" 32 lượt; Long Story Drawn: "This X…/The oldest…" 2–93 lượt).
 - 13/11/2026 · **Đừng dồn lịch**: 3 Short/ngày ở Long Story Drawn trùng lúc lượt xem tụt từ ~350 xuống ~25/Short. Một ngày tối đa 1 tập dài + 1–2 Short mỗi kênh; Short không đăng sát giờ tập dài.
 - 13/11/2026 · Câu hỏi chọn phe 2 lựa chọn cuối tập dài có người trả lời (Hạt Bụi Xanh 079) → giữ (§2d, concept #3).
+- 27/11/2026 · **Điểm rớt sớm nhất của tập dài nằm ngay sau khoảnh khắc mở đầu, trước lời hứa**: Hạt Bụi Xanh (YouTube) 5/5 tập dài rớt 6–11% ở cảnh 2 (giây 10–22), chương mở đầu mất ~30%/phút; Nhân Gian Chưa Kể (Facebook) rớt mạnh nhất ở giây 20–24. → Mọi kênh theo skill `hook-20-giay`: câu hỏi lớn + cú bẻ trước giây 15, cảnh 2 đẩy tò mò chứ không tả cảnh/giải thích nền.
 - Tỷ lệ đăng ký mọi kênh còn < 0,3% lượt xem → theo dõi Short vòng lặp + Video liên quan (từ 12/11) có cải thiện so với cảnh "xem bản đầy đủ" cũ không.
 
 ## 2a. Câu nối tập sau — BẮT BUỘC (người dùng yêu cầu, để người xem muốn đăng ký)
@@ -72,6 +76,8 @@ Câu nối phải đúng sự thật về tập sau (đừng hứa điều tập
 Theo mục "Giọng kể" của skill kênh (Vẽ Là Hiểu: tếu táo châm biếm; kênh tiếng Anh: điềm tĩnh ngôi thứ hai, hài khô). Dữ kiện luôn chính xác 100% — câu đùa không được làm sai sự thật.
 
 ## 3. Hình
+> Video dài hơn 5 phút: phần hình chia cho nhiều agent cùng vẽ — xem **§5 Chế độ song song**. Video ≤ 5 phút và Shorts: một agent làm hết.
+
 - **Vật có thật → dùng ảnh/clip thật, không vẽ lại** (người dùng 12/11/2026: "chiếc răng này là… nhưng lại vẽ lại khiến người xem khó chịu"). Khi lời kể nói về một vật/sinh vật/địa điểm **đang tồn tại và có ảnh** (hoá thạch, răng, xương bảo tàng, con vật còn sống, con tàu, hố va chạm, thành phố…) thì hình phải là ảnh/clip thật có giấy phép (`scripts/anh-that.mjs`). **Chỉ vẽ khi mô phỏng hoặc giải thích**: sinh vật đã tuyệt chủng đang sống, cảnh không ai chụp được, so sánh quy mô, sơ đồ cơ chế, dòng thời gian, bản đồ ý tưởng, biểu đồ. Vẽ chồng lên ảnh thật (vòng, mũi tên, nhãn) là giải thích → được. Không tìm được ảnh có giấy phép → vẽ nhưng gắn chip "HÌNH MINH HOẠ". Khi soát ảnh tĩnh (§4), rà từng cảnh: "thứ này có thật và có ảnh không?" → có thì thay bằng ảnh.
 - `meta.style`, `meta.speed`, `meta.lang`, giọng đọc, bảng màu: **theo skill kênh** (cả hai kênh hiện dùng `style: 'clean'`). Dựng nhân vật bằng `k.char`, đồ vật bằng `k.prop`; mỗi nhân vật chính khai báo một preset (màu áo, mũ, tóc) ở đầu file và dùng lại suốt tập.
 - Đặt `{cue}` trong `say` ngay trước từ cần hình xuất hiện; `k.at('cue', dur)` trong `draw`.
@@ -102,3 +108,63 @@ Theo mục "Giọng kể" của skill kênh (Vẽ Là Hiểu: tếu táo châm b
 3. `node scripts/build.mjs <slug>` → trích 4–6 khung giữa chuyển động (`ffmpeg -ss t -i video.mp4 -frames:v 1`) để kiểm tra chuyển động và chuyển cảnh.
 4. Cập nhật chủ đề trong `data/studio.json`: `status: "rendered"`. Chủ đề phải có `planAt` (lịch đăng dự kiến) — nếu chưa có, gọi `POST /api/channels/<kênh>/plan` (Studio đang chạy) hoặc đặt tay theo quy tắc `channels[].schedule`. Câu "tập sau" và `when` của poster phải khớp thứ tự lịch.
 5. Báo người dùng: thời lượng, đường dẫn video/thumbnail, **giờ đăng theo lịch**, và nhắc mở "Gói đăng" trong Studio. **Không tự đăng YouTube** — đó là thao tác công khai, phải hỏi trước.
+
+## 5. Chế độ song song — nhiều agent cho một tập dài (thử từ 22/11/2026)
+**Chỉ bật cho video dài hơn 5 phút** (người dùng chốt 23/11/2026), khi phiên có công cụ Agent. Độ dài xét theo mục tiêu trong skill kênh hoặc dòng `Kịch bản: N từ · ước m:ss` của build. Video ≤ 5 phút, mọi Short, kênh chỉ làm Shorts (Nói Có Sách), sửa nhỏ, hoặc người dùng nói "làm một mình" → một agent làm hết như §1–4. Agent Short (bảng dưới) chỉ chạy kèm một tập dài đang làm song song, không bật riêng cho Short. Mục tiêu: rút ngắn khâu viết hình (khâu lâu nhất, tập 145 ~700 dòng). Giọng đọc (một máy chủ OmniVoice) và render (một máy Mac) **không** nhanh hơn khi thêm agent. Tốn token hơn ~1,5–2× vì agent nào cũng phải đọc skill kênh + bộ hình.
+
+| Khâu | Ai làm |
+|---|---|
+| Kịch bản, Sổ dữ kiện, danh sách cảnh + cue, `chung.js` | Agent chính, **một mình** (truyện liền mạch, manh mối khớp — không chia) |
+| Hình từng chương → `hinh-1.js` … `hinh-N.js` | 3–4 agent, mỗi agent một chương (~8–15 cảnh) |
+| `thumbs.js` + ảnh thumbnail | 1 agent (theo skill `thumbnail`) |
+| Mỗi Short (`videos/NNN-short-…`) | 1 agent / Short |
+| Giọng đọc | build chạy nền trong lúc các agent vẽ |
+| Ghép, soát chỗ nối, render | Agent chính |
+
+Tối đa ~6 agent cùng lúc.
+
+**Sổ tay vẽ của kênh** `channel/<kênh>-so-tay-ve.md` (có: `pho-suong`): API bộ hình của kênh rút gọn, mỗi hàm một dòng (tham số, tuỳ chọn, mặt sàn, ánh sáng), luật màu, thứ tự vẽ, lỗi hay gặp, khung `chung.js`. Agent vẽ đọc sổ tay **thay cho** cả bộ `channel/<kênh>*.js` (Phố Sương: ~150 KB) → giảm phần lớn token đọc. Kênh chưa có sổ tay → agent chính viết nó một lần trước khi chia việc (theo mẫu `channel/pho-suong-so-tay-ve.md`). **Thêm/sửa hàm `export` trong bộ hình của kênh thì cập nhật sổ tay trong cùng lần sửa.**
+
+**Bố cục file** (`engine/song-song.js`)
+- `video.js`: `meta`, mọi `say`/`chapter`/cue, thứ tự cảnh, cảnh mẫu (`titleScene`, `nextEpisodeScene`, `subscribeScene`). `soat-kich-ban.mjs` vẫn đọc lời ở đây như cũ.
+- `chung.js`: preset nhân vật của tập, bảng màu, hàm phụ (`push`, `zoom`, `black`…), hằng số bố cục (mặt sàn, vị trí đèn…). Viết xong **trước** khi chia việc. Agent vẽ chỉ dùng, không sửa.
+- `hinh-N.js`: `import … from './chung.js'` (+ `/channel/…`, `/engine/…`), xuất theo mã cảnh: `export const s12 = { draw(k) {…}, sfx: [...] }`. Được đặt thêm `tail`, `transition`, `camera`, `post`, `minDur`; **không** đặt `say`. `sfx` gộp với `sfx` khai báo trong `video.js`.
+```js
+import { ghep } from '/engine/song-song.js';
+import * as h1 from './hinh-1.js'; import * as h2 from './hinh-2.js'; import * as h3 from './hinh-3.js';
+const canh = ghep(h1, h2, h3);
+const video = { meta: {…}, scenes: [
+  titleScene({…}),
+  canh('s01', { say: '…{cua}cánh cửa…', chapter: '…' }),
+  …
+] };
+if (canh.thua().length) console.error('Mã cảnh trong hinh-*.js mà video.js không dùng:', canh.thua());
+export default video;
+```
+- Mã cảnh `sNN` đánh theo thứ tự khi viết kịch bản. Chèn cảnh về sau thì đặt `s07b`, đừng đánh số lại. Cảnh chưa có hình hiện khung "CHƯA VẼ · s07" + đầu câu lời. `--stills` đặt tên ảnh kèm mã cảnh (`stills/08-s07-42.1s.jpg`). Studio báo "cần render lại" khi bất kỳ file `.js` nào của video (trừ `thumbs.js`) mới hơn bản render.
+
+**Các bước**
+1. Viết kịch bản đủ độ dài + Sổ dữ kiện (nếu kênh có) → soát giữ chân (§4.0b) + `soat-kich-ban.mjs` → **chốt lời**. Đặt sẵn `{cue}` trước mọi từ cần đổi hình: agent vẽ không được sửa lời. Thiếu cue thì agent dùng `k.cue('start', giây)` hoặc tỉ lệ `k.d`, rồi báo lại.
+2. Viết `chung.js` và khung `video.js` với `canh('sNN', {…})` cho mọi cảnh.
+3. Chạy nền `node scripts/build.mjs <slug> --stills --no-motion` để tạo giọng đọc + dòng thời gian trong lúc vẽ (cảnh còn là khung chờ cũng không sao).
+4. Gọi **cùng một lượt** (nhiều Agent trong một tin nhắn) các agent vẽ + thumbnail + Short, theo brief mẫu dưới.
+5. Khi tất cả xong: `node scripts/build.mjs <slug> --stills` (có dò đứng hình) → chia ảnh tĩnh + dòng `⚠ Đứng hình` theo chương → `SendMessage` cho đúng agent đã vẽ chương đó (còn nguyên ngữ cảnh) để nó tự xem ảnh và sửa, các chương sửa song song. Agent chính tự xem **chỗ nối giữa các chương** (nhân vật, màu, ánh sáng, đạo cụ có khớp không) và kiểm tra `canh.thua()`.
+   - Ảnh cuối cảnh dễ bỏ sót hình giữa cảnh → lấy khung ở **mỗi cue + 1,8 giây** (tính từ `output/<slug>/timing.json`) bằng `--stills <giây,...>`, rồi `node scripts/ghep-anh-tinh.mjs <slug> <từ> <đến> <tiền tố>` ghép mỗi hàng một cảnh (tập 154).
+   - Lúc sửa, cho phép agent vẽ tự chạy `--stills <giây của chương mình> --stills-dir stills-cN --no-motion` (thư mục riêng — `--stills` xoá thư mục ảnh mỗi lần chạy, dùng chung sẽ xoá ảnh của nhau) để tự xem và lặp, không chạy build đầy đủ.
+6. `--stills` sạch → render **một lần** như §4.3–5. Short: chạy `soat-kich-ban.mjs <dài> <short…>` để so dữ kiện trước khi render.
+
+**Brief mẫu cho agent vẽ.** Agent không biết gì ngoài brief, nên điền đủ phần riêng của tập:
+```
+Vẽ hình cho cảnh s12–s24 (chương 2 "…") của video <slug>, kênh <id>.
+Đọc: channel/<kênh>-so-tay-ve.md (API + luật hình của kênh — KHÔNG đọc cả bộ channel/<kênh>*.js; cần chi tiết
+một hàm thì grep đúng hàm đó), videos/<slug>/video.js (đọc HẾT lời để hiểu truyện, chỉ vẽ phạm vi của mình),
+videos/<slug>/chung.js. Xem mẫu bằng grep trong tập trước như sổ tay chỉ, không đọc cả file.
+Riêng tập này: <bối cảnh từng cảnh, ánh sáng ngày/đêm, nhân vật nào có mặt, đạo cụ/manh mối phải thấy rõ>.
+Viết DUY NHẤT videos/<slug>/hinh-2.js: export const s12 = { draw(k) {…}, sfx: [...] } cho mọi mã trong phạm vi.
+Quy tắc: dùng preset/hàm của chung.js, không tự định nghĩa lại nhân vật; mỗi 10–20 giây có hình mới; cue khớp chữ trong lời;
+theo luật hình của kênh. Thiếu hàm chung → viết trong file mình và ghi vào báo cáo.
+Không sửa file khác, không chạy build/upload, không sửa data/studio.json.
+Kiểm tra cú pháp: node --check videos/<slug>/hinh-2.js
+Báo cáo: các cảnh đã vẽ, cue muốn thêm vào lời (nếu có), hàm phụ tự viết.
+```
+**Brief agent Short:** viết trọn `videos/NNN-short-…/video.js` (lời + hình) theo §2 Shorts và skill kênh. Dữ kiện chỉ lấy từ lời tập dài + Sổ dữ kiện, không thêm chi tiết mới. `meta.related: '<slug dài>'`. Không render.

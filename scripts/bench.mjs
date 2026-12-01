@@ -2,9 +2,9 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { chromium } from 'playwright-core';
-import { serve, ROOT } from './lib.mjs';
+import { serve, ROOT, outDir } from './lib.mjs';
 const slug = process.argv[2], cpu = process.argv.includes('--cpu');
-const timing = JSON.parse(fs.readFileSync(path.join(ROOT, 'output', slug, 'timing.json'), 'utf8'));
+const timing = JSON.parse(fs.readFileSync(path.join(outDir(slug), 'timing.json'), 'utf8'));
 const { server, url } = await serve();
 const browser = await chromium.launch(cpu ? {} : { args: ['--use-angle=metal', '--enable-gpu', '--ignore-gpu-blocklist'] });
 const page = await browser.newPage({ viewport: { width: 640, height: 400 } });

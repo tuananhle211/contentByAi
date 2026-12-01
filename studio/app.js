@@ -351,9 +351,19 @@ function renderVideos() {
     <div class="row">
       ${[['all', 'Tất cả'], ['long', 'Video dài'], ['short', 'Shorts']].map(([k, l]) => `<button class="btn ${S.videoFilter === k ? 'primary' : ''}" data-vf="${k}">${l}</button>`).join('')}
       <span class="spacer"></span><span class="muted">${list.length} video · ${fmtSize(totalBytes) || '0 MB'} trên ổ đĩa</span>
-      <button class="btn ${S.selMode ? 'primary' : ''}" data-selmode>${S.selMode ? 'Xong' : '🗑 Dọn bộ nhớ'}</button>
+      ${S.selMode !== 'clean' ? `<button class="btn ${S.selMode === 'fb' ? 'primary' : ''}" data-selmode="fb">${S.selMode === 'fb' ? 'Xong' : '📘 Gói Facebook'}</button>` : ''}
+      ${S.selMode !== 'fb' ? `<button class="btn ${S.selMode === 'clean' ? 'primary' : ''}" data-selmode="clean">${S.selMode === 'clean' ? 'Xong' : '🗑 Dọn bộ nhớ'}</button>` : ''}
     </div>
-    ${S.selMode ? `<div class="row selbar">
+    ${S.selMode === 'fb' ? `<div class="row selbar">
+      <span>Đã chọn <b>${chosen.length}</b> video</span>
+      <button class="btn sm" data-selpub>Chọn video đã đăng YouTube</button>
+      <button class="btn sm" data-selall>Chọn tất cả</button>
+      <button class="btn sm" data-selnone>Bỏ chọn</button>
+      <span class="spacer"></span>
+      <button class="btn primary" data-fbexport ${chosen.length ? '' : 'disabled'}>Tạo gói Publer (${chosen.length})</button>
+    </div>
+    <p class="muted">Chọn video muốn đăng lên Facebook Page qua Publer. Studio tạo một file CSV cho mỗi kênh (caption, giờ đăng, dạng Reel) và một link tạm để Publer tải video về.</p>` : ''}
+    ${S.selMode === 'clean' ? `<div class="row selbar">
       <span>Đã chọn <b>${chosen.length}</b> video · <b>${fmtSize(selBytes) || '0 MB'}</b></span>
       <button class="btn sm" data-selpub>Chọn video đã đăng</button>
       <button class="btn sm" data-selall>Chọn tất cả</button>
@@ -362,7 +372,7 @@ function renderVideos() {
       <button class="btn danger" data-cleanup ${chosen.length ? '' : 'disabled'}>Xoá file render (${fmtSize(selBytes) || '0 MB'})</button>
     </div>
     <p class="muted">Chỉ xoá file nặng (video.mp4, âm thanh, ảnh tĩnh soát hình). Giữ nguyên kịch bản, thông tin đăng YouTube, mô tả, thumbnail, phụ đề — render lại được bất cứ lúc nào.</p>` : ''}
-    ${list.length ? `<div class="grid">${list.map((v) => {
+    ${list.length ? `<div class="grid ${S.selMode === 'fb' ? 'fb' : ''}">${list.map((v) => {
       const yv = v.uploaded && byId.get(v.uploaded.id);
       const on = S.sel.has(v.slug);
       return `<button class="vcard ${S.selMode && on ? 'sel' : ''}" ${S.selMode ? `data-sel="${esc(v.slug)}"` : `data-open="${esc(v.slug)}"`}>
@@ -393,7 +403,7 @@ function openVideo(slug) {
         ? `<video controls preload="metadata" src="/output/${esc(slug)}/video.mp4?v=${new Date(v.renderedAt).getTime()}" poster="${esc(v.thumb ?? '')}"></video>`
         : `<div class="empty">Chưa render.<br>Bấm "Render video" — video 3 phút mất khoảng 1 phút.</div>`}</div>
       <div style="display:flex;flex-direction:column;gap:12px">
-        <div class="row">${videoState(v)}<span class="badge">${v.format === 'short' ? 'Shorts 9:16' : 'Video dài 16:9'}</span></div>
+        <div class="row">${videoState(v)}<span class="badge">${v.format === 'short' ? 'Shorts 9:16' : v.vertical ? 'Video dài 9:16' : 'Video dài 16:9'}</span></div>
         <table><tbody>
           <tr><td class="muted">Thư mục</td><td><code>videos/${esc(slug)}</code></td></tr>
           <tr><td class="muted">Kênh</td><td>${esc(chanName(v.channel))}</td></tr>
@@ -507,7 +517,7 @@ function kitHtml(v, topic) {
     'YouTube Studio → Tạo → Tải video lên: chọn video.mp4 (nút "Tải video" bên dưới)',
     'Dán tiêu đề, mô tả, thẻ (nút Sao chép ở trên)',
     v.thumbs.length > 1 ? `Thumbnail → "Test & compare": tải lên cả ${v.thumbs.length} mẫu (${'ABC'.slice(0, v.thumbs.length).split('').join('/')}) ở trên — YouTube tự chọn mẫu nhiều người bấm nhất (để yên 1–2 tuần)` : 'Chọn thumbnail',
-    'Phụ đề: tải captions.srt lên, chọn đúng ngôn ngữ của video',
+    v.vertical ? 'Phụ đề đã in sẵn trong video (khung dọc) — không tải .srt, tránh hai lớp chữ khi người xem bật CC' : 'Phụ đề: tải captions.srt lên, chọn đúng ngôn ngữ của video',
     `Thêm vào danh sách phát: ${topic?.pillar || 'theo series'}`,
     'Khán giả: Không, video này không dành cho trẻ em',
     'Màn hình kết thúc: video tiếp theo của series + nút đăng ký',
@@ -631,6 +641,86 @@ function bindUnlink(v) {
     await api(`/api/videos/${v.slug}/unlink`, { method: 'POST' });
     await refresh(); openVideo(v.slug);
   };
+}
+// ---------- Gói Facebook (Publer) ----------
+// App Facebook của người dùng bị khoá → không dùng Graph API; đăng qua Publer: CSV mỗi kênh + link tạm (Cloudflare) cho Publer tải video.
+function openFbDialog(chosen) {
+  if (!chosen.length) return;
+  const notR = chosen.filter((v) => !v.rendered);
+  const per = [...new Set(chosen.map((v) => v.channel))].map((c) => [chanName(c), chosen.filter((v) => v.channel === c).length]);
+  const first = new Date(Date.now() + 864e5); first.setHours(20, 0, 0, 0);
+  const m = $('#modal');
+  m.innerHTML = `<div class="dialog narrow" role="dialog" aria-modal="true" aria-label="Gói Facebook">
+    <div class="row"><h2>📘 Gói Facebook cho Publer</h2><span class="spacer"></span><button class="btn" data-close>✕</button></div>
+    <div>${per.map(([n, k]) => `<span class="badge">${esc(n)}: ${k} video</span>`).join(' ')}</div>
+    ${per.some(([, k]) => k > 10) ? '<p class="small" style="color:var(--warn)">⚠️ Gói miễn phí Publer chỉ giữ tối đa 10 bài chờ đăng mỗi Page. Kênh nào quá 10 video thì nên tạo gói 10 video một lần.</p>' : ''}
+    ${notR.length ? `<p class="small" style="color:var(--warn)">Bỏ qua ${notR.length} video chưa render: ${notR.map((v) => esc(v.title)).join(', ')}</p>` : ''}
+    <label>Giờ đăng bài đầu tiên (mỗi kênh)<br><input type="datetime-local" id="fbStart" value="${toLocalInput(first)}"></label>
+    <label>Các bài cùng kênh cách nhau
+      <select id="fbGap"><option value="12">12 giờ</option><option value="24" selected>1 ngày</option><option value="48">2 ngày</option><option value="72">3 ngày</option></select></label>
+    <label class="check"><input type="checkbox" id="fbAuto"> Để trống giờ đăng, Publer tự xếp theo lịch đăng (Posting schedule) của Page</label>
+    <p class="muted small">"Tạo gói" sẽ mở một <b>link công khai tạm</b> qua Cloudflare, chỉ chứa đúng các video này (đường dẫn có mã ngẫu nhiên), để Publer tải video về. Link tự đóng sau 12 giờ.</p>
+    <div class="row"><span class="spacer"></span><button class="btn primary" id="fbGo">Tạo gói</button></div>
+  </div>`;
+  m.hidden = false;
+  $('#fbAuto').onchange = (e) => { $('#fbStart').disabled = $('#fbGap').disabled = e.target.checked; };
+  $('#fbGo').onclick = async () => {
+    const auto = $('#fbAuto').checked;
+    const start = auto ? null : new Date($('#fbStart').value);
+    if (!auto && !(start > new Date())) return toast('Chọn giờ đăng ở tương lai.');
+    const b = $('#fbGo'); b.disabled = true; b.textContent = 'Đang mở link tạm… (~10–30 giây)';
+    try {
+      const r = await api('/api/facebook/publer', { method: 'POST', body: { slugs: chosen.map((v) => v.slug), start: start?.toISOString() ?? null, gapHours: +$('#fbGap').value } });
+      renderFbResult(r);
+    } catch (e) { toast(e.message, 8000); b.disabled = false; b.textContent = 'Tạo gói'; }
+  };
+}
+function renderFbResult(r) {
+  const m = $('#modal');
+  m.innerHTML = `<div class="dialog" role="dialog" aria-modal="true" aria-label="Gói Facebook">
+    <div class="row"><h2>📘 Gói Facebook đã sẵn sàng</h2><span class="spacer"></span><button class="btn" data-close>✕</button></div>
+    <div class="row" id="fbShare"></div>
+    ${r.skipped.length ? `<p class="small" style="color:var(--warn)">Bỏ qua: ${r.skipped.map((x) => `${esc(x.title)} (${esc(x.reason)})`).join('; ')}</p>` : ''}
+    ${r.groups.map((g) => `<div class="kitf">
+      <div class="row"><b>${esc(g.name)}</b><span class="badge">${g.rows.length} video</span><span class="spacer"></span>
+        <a class="btn primary sm" href="${esc(g.csv)}" download="${esc(g.download)}">Tải CSV cho Page ${esc(g.name)}</a></div>
+      ${g.rows.length > 10 ? '<p class="small" style="color:var(--warn)">Hơn 10 bài: gói miễn phí Publer có thể không nhận hết.</p>' : ''}
+      <div class="table-wrap"><table class="plain"><thead><tr><th>Giờ (${esc(g.tz)})</th><th>Video</th><th>Caption</th><th>Publer đã tải</th></tr></thead><tbody>
+        ${g.rows.map((x) => `<tr><td class="num">${esc(x.atText || 'Publer tự xếp')}</td>
+          <td>${esc(x.title)}<br><span class="badge">${x.reel ? 'Reel' : 'Video'}</span></td>
+          <td><span title="${esc(x.caption)}">${esc(x.caption.length > 110 ? x.caption.slice(0, 110) + '…' : x.caption)}</span><br><span class="badge ${x.hand ? 'good' : ''}">${x.hand ? 'viết tay (facebook.txt)' : 'tự ghép từ mô tả'} · ${x.caption.length} ký tự</span></td>
+          <td data-fbdl="${esc(x.slug)}" class="muted">—</td></tr>`).join('')}
+      </tbody></table></div></div>`).join('')}
+    <div class="kitf"><b>Các bước trên Publer</b><ol>
+      <li>Lần đầu: Publer → Settings → Workspace → Time zone = <b>(GMT+07:00) Asia/Ho_Chi_Minh</b>, để giờ trong CSV khớp.</li>
+      <li>Tải CSV của từng kênh ở trên. Mỗi file chỉ dành cho <b>một Page</b>.</li>
+      <li>Publer → <b>Create</b> → <b>Bulk</b> → <b>CSV</b> → chọn file CSV → chọn đúng Page của kênh đó.</li>
+      <li>Publer tải video từ máy bạn qua link tạm. <b>Giữ Studio chạy và Mac không ngủ</b> cho tới khi cột "Publer đã tải" hiện ✓ hết.</li>
+      <li>Soát từng bài (caption, giờ, dạng Reel) rồi bấm <b>Schedule</b>. Nguồn ảnh (nếu có) nằm ở bình luận đầu tiên.</li>
+      <li>Xong thì bấm "Ngừng chia sẻ" (link tự đóng sau 12 giờ).</li>
+    </ol></div>
+  </div>`;
+  m.hidden = false;
+  pollFb();
+}
+let fbTimer = null;
+async function pollFb() {
+  clearTimeout(fbTimer);
+  const box = $('#fbShare');
+  if (!box) return;
+  let st;
+  try { st = await api('/api/facebook/share'); } catch { st = { active: false }; }
+  if (!$('#fbShare')) return;
+  box.innerHTML = st.active
+    ? `<span class="badge good">● Link tạm đang mở</span><span class="muted small">tự đóng lúc ${fmtTime(st.endsAt)}</span><span class="spacer"></span><button class="btn sm danger" data-fbstop>Ngừng chia sẻ</button>`
+    : '<span class="badge">Link tạm đã đóng</span><span class="muted small">Video nào Publer chưa tải xong sẽ lỗi. Muốn tải lại thì tạo gói mới.</span>';
+  const files = new Map((st.files ?? []).map((f) => [f.slug, f]));
+  document.querySelectorAll('[data-fbdl]').forEach((td) => {
+    const f = files.get(td.dataset.fbdl);
+    td.className = f?.done ? '' : 'muted';
+    td.innerHTML = f?.done ? '<span class="badge good">✓ Đã tải</span>' : f?.sent ? `Đang tải ${Math.min(99, Math.round((f.sent / f.size) * 100))}%` : st.active ? 'Chưa' : '—';
+  });
+  if (st.active) fbTimer = setTimeout(pollFb, 3000);
 }
 function closeModal() { hideTip(); $('#modal').hidden = true; $('#modal').innerHTML = ''; S.openSlug = null; }
 
@@ -759,7 +849,7 @@ function bindChannelForm(id) {
 
 // ---------- sự kiện ----------
 document.addEventListener('click', async (e) => {
-  const el = e.target.closest('[data-plan],[data-open],[data-close],[data-connect],[data-disconnect],[data-pick],[data-vf],[data-scaffold],[data-edit],[data-del],[data-editch],[data-delch],[data-selmode],[data-sel],[data-selall],[data-selpub],[data-selnone],[data-cleanup]');
+  const el = e.target.closest('[data-plan],[data-open],[data-close],[data-connect],[data-disconnect],[data-pick],[data-vf],[data-scaffold],[data-edit],[data-del],[data-editch],[data-delch],[data-selmode],[data-sel],[data-selall],[data-selpub],[data-selnone],[data-cleanup],[data-fbexport],[data-fbstop]');
   if (!el) { if (e.target.id === 'modal') closeModal(); return; }
   const d = el.dataset;
   try {
@@ -770,11 +860,11 @@ document.addEventListener('click', async (e) => {
     else if (d.disconnect) { if (!confirm('Ngắt kết nối kênh này khỏi Studio?')) return; await api(`/api/channels/${d.disconnect}/disconnect`, { method: 'POST' }); delete S.stats[d.disconnect]; await refresh(); render(); }
     else if (d.pick) { setChannel(d.pick); }
     else if (d.vf) { S.videoFilter = d.vf; renderVideos(); }
-    else if ('selmode' in d) { S.selMode = !S.selMode; S.sel.clear(); renderVideos(); }
+    else if ('selmode' in d) { S.selMode = S.selMode ? false : d.selmode; S.sel.clear(); renderVideos(); }
     else if (d.sel) { S.sel.has(d.sel) ? S.sel.delete(d.sel) : S.sel.add(d.sel); renderVideos(); }
     else if ('selall' in d || 'selpub' in d || 'selnone' in d) {
       const list = S.data.videos.filter(inChannel).filter((v) => S.videoFilter === 'all' || v.format === S.videoFilter);
-      S.sel = new Set('selnone' in d ? [] : list.filter((v) => (v.disk ?? 0) > 0 && ('selall' in d || v.uploaded)).map((v) => v.slug));
+      S.sel = new Set('selnone' in d ? [] : list.filter((v) => (S.selMode === 'fb' ? v.rendered : (v.disk ?? 0) > 0) && ('selall' in d || v.uploaded)).map((v) => v.slug));
       renderVideos();
     }
     else if ('cleanup' in d) {
@@ -788,6 +878,8 @@ document.addEventListener('click', async (e) => {
       S.sel.clear(); await refresh(); renderVideos();
       toast(`Đã giải phóng ${fmtSize(r.freed) || '0 MB'}${r.skipped.length ? ` · bỏ qua ${r.skipped.length} video đang render/upload` : ''}`, 6000);
     }
+    else if ('fbexport' in d) openFbDialog(S.data.videos.filter((v) => S.sel.has(v.slug)));
+    else if ('fbstop' in d) { if (!confirm('Đóng link tạm? Video Publer chưa tải xong sẽ bị lỗi.')) return; await api('/api/facebook/share/stop', { method: 'POST' }); pollFb(); }
     else if (d.scaffold) { const t = await api(`/api/topics/${d.scaffold}/scaffold`, { method: 'POST' }); await refresh(); render(); toast(`Đã tạo videos/${t.slug}/video.js — nhờ Claude viết kịch bản`, 6000); }
     else if (d.edit) editTopic(d.edit);
     else if (d.del) { if (!confirm('Xoá chủ đề này? (thư mục video, nếu có, vẫn giữ nguyên)')) return; await api(`/api/topics/${d.del}`, { method: 'DELETE' }); await refresh(); render(); }

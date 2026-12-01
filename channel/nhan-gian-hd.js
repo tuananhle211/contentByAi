@@ -262,7 +262,7 @@ export function wellHD(k, x, y, s = 1, time = 'dusk') {
 // Hạt phim + chỉnh màu toàn khung (gọi cuối cùng, trước chữ).
 let grainCanvas = null;
 export function filmGrade(k, time = 'dusk', a = 0.08) {
-  const { ctx, W, H } = k;
+  const { ctx } = k, W = ctx.canvas.width, H = ctx.canvas.height; // cả khung thật (đúng cả khi cảnh ngang chiếu trong khung dọc)
   ctx.save(); ctx.setTransform(1, 0, 0, 1, 0, 0);
   ctx.fillStyle = PAL[time].grade; ctx.fillRect(0, 0, W, H);
   if (!grainCanvas) { grainCanvas = document.createElement('canvas'); grainCanvas.width = 256; grainCanvas.height = 256; const g = grainCanvas.getContext('2d'), d = g.createImageData(256, 256); for (let i = 0; i < d.data.length; i += 4) { const v = Math.random() * 255; d.data[i] = d.data[i + 1] = d.data[i + 2] = v; d.data[i + 3] = 255; } g.putImageData(d, 0, 0); }

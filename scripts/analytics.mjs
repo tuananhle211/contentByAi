@@ -6,7 +6,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { ROOT } from './lib.mjs';
+import { ROOT, outDir } from './lib.mjs';
 import * as yt from './youtube.mjs';
 
 const A = 'https://youtubeanalytics.googleapis.com/v2/reports';
@@ -32,7 +32,7 @@ function lineAt(timing, t) {
 }
 const sceneAt = (timing, t) => Math.max(0, timing.scenes.findIndex((s) => t < s.start + s.dur));
 function chaptersOf(slug) {
-  const desc = readJson(path.join(ROOT, 'output', slug, 'youtube.json'))?.description ?? '';
+  const desc = readJson(path.join(outDir(slug), 'youtube.json'))?.description ?? '';
   return [...desc.matchAll(/^(\d+):(\d\d) (.+)$/gm)].map((m) => ({ t: +m[1] * 60 + +m[2], name: m[3] }));
 }
 // Nội suy tỉ lệ còn xem tại giây t.
@@ -44,11 +44,11 @@ function watchAt(points, t) {
 }
 
 export async function videoReport(channel, slug) {
-  const up = readJson(path.join(ROOT, 'output', slug, 'uploaded.json'));
+  const up = readJson(path.join(outDir(slug), 'uploaded.json'));
   if (!up) return { slug, error: 'Chưa đăng / chưa liên kết YouTube' };
   const token = await yt.accessToken(channel);
   const st = await yt.videoStatus(channel, up.id);
-  const timing = readJson(path.join(ROOT, 'output', slug, 'timing.json'));
+  const timing = readJson(path.join(outDir(slug), 'timing.json'));
   const v = `video==${up.id}`;
   const range = { startDate: ymd(st.publishedAt ?? Date.now() - 30 * 864e5), endDate: ymd(Date.now()) };
   const [basic, ret, traffic, search, related, device, demo] = await Promise.all([
@@ -137,7 +137,7 @@ function mdVideo(r) {
 }
 
 export async function channelReport(channel) {
-  const slugs = fs.readdirSync(path.join(ROOT, 'output')).filter((s) => readJson(path.join(ROOT, 'output', s, 'uploaded.json'))?.channel === channel).sort();
+  const slugs = fs.readdirSync(path.join(ROOT, 'videos')).filter((s) => readJson(path.join(outDir(s), 'uploaded.json'))?.channel === channel).sort();
   const videos = [];
   for (const s of slugs) videos.push(await videoReport(channel, s).catch((e) => ({ slug: s, error: e.message })));
   return { channel, at: new Date().toISOString(), videos };

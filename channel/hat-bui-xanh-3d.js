@@ -148,3 +148,122 @@ export const earthMoonUpdate = (o = {}) => (st, k) => {
   const c = v(o.cam) ?? [0, 0.4, 4.4], l = v(o.look) ?? [0, 0, 0];
   st.camera.position.set(...c); st.camera.lookAt(...l);
 };
+
+// ---------- Ngôi sao + hành tinh (tập 154: Mặt Trời chết) ----------
+// Một cảnh dùng cho: Mặt Trời hôm nay, sao khổng lồ đỏ phình to nuốt hành tinh, sao lùn trắng, ngôi sao nuốt hành tinh.
+//   const SYS = starSystemScene({ planets: SOLAR, T });          // T (tuỳ chọn) = earthTextures → Trái Đất có ảnh thật
+//   const st = three(k, 'sys', SYS, starSystemUpdate({ sunR, hot, cam, look, earthA, burn, shells, orbits }), 0, 0, W, H);
+//   const [x, y] = toScreen(st, st.planets.earth, 0, 0, W, H);  // đặt nhãn 2D
+// Đơn vị: 1 AU = 10 đơn vị cảnh. sunR tính bằng AU (Mặt Trời thật 0,00465 AU — quá nhỏ, cảnh hệ hành tinh nên phóng đại ~0,03–0,05).
+// hot: 0 = khổng lồ đỏ (ô đối lưu to, đỏ cam) · 1 = Mặt Trời hôm nay (hạt mịn, vàng trắng) · 2 = sao lùn trắng (trắng xanh, phẳng).
+export const AU = 10;
+export const SOLAR = [
+  { name: 'mercury', a: 0.39, r: 0.3, color: '#9C8F86', a0: 1.2 },
+  { name: 'venus', a: 0.72, r: 0.42, color: '#E3C38B', a0: 2.6 },
+  { name: 'earth', a: 1.0, r: 0.45, color: '#2E86DE', a0: 0.4 },
+  { name: 'mars', a: 1.52, r: 0.34, color: '#C1502E', a0: 4.0 },
+];
+const STAR_FS = `
+  uniform float time, hot, cells, seed; varying vec3 vP; varying vec3 vN; varying vec3 vW;
+  vec3 h33(vec3 p){ p = vec3(dot(p, vec3(127.1, 311.7, 74.7)), dot(p, vec3(269.5, 183.3, 246.1)), dot(p, vec3(113.5, 271.9, 124.6))); return fract(sin(p) * 43758.5453); }
+  vec2 cell(vec3 p, float t){ vec3 i = floor(p), f = fract(p); float d1 = 8.0, d2 = 8.0;
+    for (int x = -1; x <= 1; x++) for (int y = -1; y <= 1; y++) for (int z = -1; z <= 1; z++) {
+      vec3 g = vec3(float(x), float(y), float(z)); vec3 o = h33(i + g); o = 0.5 + 0.42 * sin(t + 6.2831 * o);
+      float d = length(g + o - f); if (d < d1) { d2 = d1; d1 = d; } else if (d < d2) { d2 = d; } }
+    return vec2(d1, d2); }
+  float n3(vec3 p){ vec3 i = floor(p), f = fract(p); f = f * f * (3.0 - 2.0 * f); float a = h33(i).x, b = h33(i + vec3(1,0,0)).x, c = h33(i + vec3(0,1,0)).x, d = h33(i + vec3(1,1,0)).x;
+    float e = h33(i + vec3(0,0,1)).x, g = h33(i + vec3(1,0,1)).x, h = h33(i + vec3(0,1,1)).x, j = h33(i + vec3(1,1,1)).x;
+    return mix(mix(mix(a, b, f.x), mix(c, d, f.x), f.y), mix(mix(e, g, f.x), mix(h, j, f.x), f.y), f.z); }
+  void main(){
+    vec3 N = normalize(vN); vec3 V = normalize(cameraPosition - vW); float mu = clamp(dot(N, V), 0.0, 1.0);
+    vec3 s = normalize(vP);
+    float hc = clamp(hot, 0.0, 1.0), dw = clamp(hot - 1.0, 0.0, 1.0);
+    vec3 warp = vec3(n3(s * 3.0 + 1.7), n3(s * 3.0 + 9.2), n3(s * 3.0 + 4.4)) - 0.5;
+    vec2 c = cell(s * cells + seed + warp * mix(1.6, 0.9, hc), time * 0.22);
+    float lane = smoothstep(0.0, mix(0.55, 0.28, hc), c.y - c.x);
+    float gran = mix(0.42, 1.0, lane) * (1.0 - mix(0.45, 0.25, hc) * smoothstep(0.1, 0.9, c.x));
+    float big = n3(s * 2.2 + vec3(time * 0.015)) * 0.6 + n3(s * 5.0 - vec3(time * 0.02)) * 0.4;
+    float I = mix(gran * (0.7 + 0.6 * big), 1.0, dw * 0.85);
+    float limb = 1.0 - mix(0.75, 0.6, hc) * (1.0 - pow(mu, 0.6));
+    vec3 giant = vec3(1.0, 0.26, 0.07), sun = vec3(1.0, 0.6, 0.24), dwarf = vec3(0.74, 0.84, 1.0);
+    vec3 col = hot < 1.0 ? mix(giant, sun, hot) : mix(sun, dwarf, dw);
+    float gain = hot < 1.0 ? mix(1.05, 1.35, hot) : mix(1.35, 2.4, dw);
+    gl_FragColor = vec4(col * I * limb * gain, 1.0);` + OUT;
+const GLOW_FS = `uniform vec3 col; uniform float gain, inner; varying vec2 vUv;
+  void main(){ float d = length(vUv - 0.5) * 2.0; float x = max(d - inner, 0.0) / (1.0 - inner);
+    float I = gain * (exp(-x * 5.0) * 0.55 + exp(-x * 16.0) * 0.9) * smoothstep(1.0, 0.8, d);
+    gl_FragColor = vec4(col * I, I);` + OUT;
+const PLANET_FS = NOISE + `
+  uniform vec3 color; uniform float burn, useMap, time; uniform sampler2D map; varying vec3 vN; varying vec3 vW; varying vec2 vUv;
+  void main(){
+    vec3 L = normalize(-vW); float ndl = max(dot(normalize(vN), L), 0.0);
+    vec3 base = useMap > 0.5 ? texture2D(map, vUv).rgb : color * (0.85 + 0.3 * fbm(vUv * vec2(10.0, 5.0)));
+    vec3 lit = base * (0.13 + 1.1 * ndl);
+    float cr = smoothstep(0.52, 0.7, fbm(vUv * vec2(14.0, 7.0) + vec2(time * 0.01, 0.0)));
+    vec3 lava = mix(vec3(0.07, 0.03, 0.02) * (0.3 + ndl), vec3(1.0, 0.32, 0.04) * 2.2, cr);
+    gl_FragColor = vec4(mix(lit, lava, burn), 1.0);` + OUT;
+const SHELL_FS = `uniform vec3 col; uniform float a; varying vec3 vNv;
+  void main(){ float f = 1.0 - abs(dot(normalize(vNv), vec3(0.0, 0.0, 1.0))); float I = a * (pow(f, 2.5) * 1.1 + 0.12);
+    gl_FragColor = vec4(col * I, I);` + OUT;
+const VS_W = 'varying vec3 vP; varying vec3 vN; varying vec3 vW; varying vec2 vUv; void main(){ vP = position; vUv = uv; vN = normalize(mat3(modelMatrix) * normal); vec4 w = modelMatrix * vec4(position,1.0); vW = w.xyz; gl_Position = projectionMatrix * viewMatrix * w; }';
+
+export const starSystemScene = (o = {}) => () => {
+  const scene = new THREE.Scene();
+  const camera = new THREE.PerspectiveCamera(o.fov ?? 34, 16 / 9, 0.05, 2000);
+  scene.add(starfield(8000, 900, o.seed ?? 5));
+  const smat = new THREE.ShaderMaterial({ uniforms: { time: { value: 0 }, hot: { value: 1 }, cells: { value: 30 }, seed: { value: 3.1 } }, vertexShader: VS_W, fragmentShader: STAR_FS });
+  const star = new THREE.Mesh(new THREE.SphereGeometry(1, 128, 64), smat);
+  const gmat = new THREE.ShaderMaterial({ uniforms: { col: { value: new THREE.Color(1, 0.7, 0.4) }, gain: { value: 1 }, inner: { value: 0.3 } },
+    vertexShader: 'varying vec2 vUv; void main(){ vUv = uv; gl_Position = projectionMatrix * modelViewMatrix * vec4(position,1.0); }',
+    fragmentShader: GLOW_FS, transparent: true, blending: THREE.AdditiveBlending, depthWrite: false });
+  const glow = new THREE.Mesh(new THREE.PlaneGeometry(1, 1), gmat); glow.renderOrder = 2;
+  scene.add(star, glow);
+  const planets = {}, orbits = {};
+  for (const p of o.planets ?? SOLAR) {
+    const useMap = p.name === 'earth' && o.T ? 1 : 0;
+    const m = new THREE.ShaderMaterial({ uniforms: { color: { value: new THREE.Color(p.color) }, burn: { value: 0 }, useMap: { value: useMap }, map: { value: useMap ? o.T.day : null }, time: { value: 0 } }, vertexShader: VS_W, fragmentShader: PLANET_FS });
+    const mesh = new THREE.Mesh(new THREE.SphereGeometry(p.r, 64, 32), m); mesh.userData = p; planets[p.name] = mesh;
+    const ring = new THREE.Mesh(new THREE.RingGeometry(1 - 0.0025, 1 + 0.0025, 360, 1), new THREE.MeshBasicMaterial({ color: 0xF5F1E6, transparent: true, opacity: 0.32, side: THREE.DoubleSide, depthWrite: false }));
+    ring.rotation.x = -Math.PI / 2; orbits[p.name] = ring;
+    scene.add(mesh, ring);
+  }
+  const shells = [0, 1, 2].map((i) => {
+    const m = new THREE.ShaderMaterial({ uniforms: { col: { value: new THREE.Color(['#7FD3C8', '#E5583B', '#6FA8FF'][i]) }, a: { value: 0 } },
+      vertexShader: 'varying vec3 vNv; void main(){ vNv = normalize(normalMatrix * normal); gl_Position = projectionMatrix * modelViewMatrix * vec4(position,1.0); }',
+      fragmentShader: SHELL_FS, transparent: true, blending: THREE.AdditiveBlending, depthWrite: false });
+    const s = new THREE.Mesh(new THREE.SphereGeometry(1, 96, 48), m); s.renderOrder = 3; s.visible = false; scene.add(s); return s;
+  });
+  return { scene, camera, star, smat, glow, gmat, planets, orbits, shells };
+};
+// Mọi tham số nhận số hoặc hàm (k) => số. o.sunR (AU) · o.hot (0..2) · o.glow (độ sáng quầng, mặc định 1)
+// o.cam [x,y,z] (đơn vị cảnh) hoặc o.camDist + o.camTilt (radian) + o.camOrbit (radian/giây) · o.look [x,y,z]
+// o.speed (tốc độ quay quanh, mặc định 1; 0 = đứng yên) · o.a { earth: 1.5 } đổi bán kính quỹ đạo (AU) từng hành tinh
+// o.show { mercury: 0 } ẩn hành tinh · o.burn { earth: 0..1 } bề mặt thành dung nham · o.orbits 0..1 độ rõ vòng quỹ đạo
+// o.shells 0..1 lớp vỏ khí (tinh vân) nở ra quanh sao · o.shellR bán kính tối đa (AU, mặc định 0,6)
+// Hành tinh tự biến mất khi bị sao nuốt (sunR ≥ quỹ đạo).
+export const starSystemUpdate = (o = {}) => (st, k) => {
+  const v = (x, d) => { const r = typeof x === 'function' ? x(k) : x; return r ?? d; };
+  const R = v(o.sunR, 0.04) * AU, hot = v(o.hot, 1);
+  st.smat.uniforms.time.value = k.gt; st.smat.uniforms.hot.value = hot;
+  st.smat.uniforms.cells.value = hot < 1 ? 4.5 + 30 * Math.pow(hot, 2) : 34.5 + 20 * (hot - 1);
+  st.star.scale.setScalar(R);
+  const gc = hot < 1 ? [1, 0.32 + 0.38 * hot, 0.12 + 0.26 * hot] : [1 - 0.3 * (hot - 1), 0.7 + 0.15 * (hot - 1), 0.38 + 0.62 * (hot - 1)];
+  st.gmat.uniforms.col.value.setRGB(...gc); st.gmat.uniforms.gain.value = v(o.glow, 1);
+  st.glow.scale.setScalar(2 * R / 0.3);
+  const sp = v(o.speed, 1), A = o.a ?? {}, S = o.show ?? {}, B = o.burn ?? {}, ob = v(o.orbits, 1);
+  for (const [n, m] of Object.entries(st.planets)) {
+    const p = m.userData, a = v(A[n], p.a), ang = p.a0 + k.gt * sp * 0.35 / Math.pow(Math.max(p.a, 0.05), 1.5);
+    m.position.set(Math.cos(ang) * a * AU, 0, -Math.sin(ang) * a * AU);
+    m.rotation.y = k.gt * 0.3;
+    m.material.uniforms.burn.value = v(B[n], 0); m.material.uniforms.time.value = k.gt;
+    const vis = v(S[n], 1); m.visible = vis > 0.01 && R < a * AU - p.r * 0.2;
+    const ring = st.orbits[n]; ring.scale.setScalar(a * AU); ring.material.opacity = 0.32 * ob * vis; ring.visible = ob * vis > 0.01;
+  }
+  const sh = v(o.shells, 0), sr = v(o.shellR, 0.6) * AU;
+  st.shells.forEach((s, i) => { const q = Math.max(0, Math.min(1, sh * 1.4 - i * 0.2)); s.visible = q > 0.001; s.scale.setScalar(R * 1.05 + (sr - R) * q * (0.55 + 0.22 * i)); s.material.uniforms.a.value = 0.7 * Math.sin(Math.PI * Math.min(q, 0.999)) ** 0.6; });
+  const cam = v(o.cam);
+  if (cam) st.camera.position.set(...cam);
+  else { const d = v(o.camDist, 30), el = v(o.camTilt, 0.35), az = 0.4 + k.t * v(o.camOrbit, 0.02); st.camera.position.set(Math.sin(az) * d * Math.cos(el), d * Math.sin(el), Math.cos(az) * d * Math.cos(el)); }
+  st.camera.lookAt(...(v(o.look) ?? [0, 0, 0]));
+  st.glow.quaternion.copy(st.camera.quaternion);
+};
