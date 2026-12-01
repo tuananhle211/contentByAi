@@ -39,3 +39,6 @@ node_modules/
 
 # Token YouTube — GitHub chặn (push protection), chờ người dùng cho phép
 .secrets/
+
+# Khoá & địa chỉ server — không đưa lên (người dùng 01/12/2026)
+.env
