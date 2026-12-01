@@ -1,0 +1,10 @@
+Demo nâng cấp hình
+
+Demo nội bộ — không đăng.
+
+🖼️ Nguồn hình ảnh
+• Land shallow topo 2048 — Reto Stöckli/NASA GSFC (land surface, shallow water, clouds); Robert Simmon (ocean color, compositing, 3D globes, animation); MODIS Land Group; MODIS Science Data Support Team; MODIS Atmosphere Group; MODIS Ocean Group; USGS EROS Data Center (topography); USGS Terrestrial Remote Sensing Flagstaff Field Center (Antarctica); Defense Meteorological Satellite Program (city lights). (Public domain, Wikimedia Commons)
+• Solarsystemscope texture 8k earth nightmap — Solar System Scope (CC BY 4.0, Wikimedia Commons)
+• Solarsystemscope texture 8k earth clouds — Solar System Scope (CC BY 4.0, Wikimedia Commons)
+
+Tags: 

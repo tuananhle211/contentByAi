@@ -1,0 +1,827 @@
+1
+00:00:00,504 --> 00:00:02,089
+You're out gathering food
+
+2
+00:00:02,119 --> 00:00:03,131
+and you slip
+
+3
+00:00:03,147 --> 00:00:03,964
+Snap
+
+4
+00:00:03,994 --> 00:00:05,956
+Your leg is broken
+
+5
+00:00:05,986 --> 00:00:07,180
+No hospital
+
+6
+00:00:07,197 --> 00:00:08,326
+No X-ray
+
+7
+00:00:08,330 --> 00:00:09,641
+No painkillers
+
+8
+00:00:09,723 --> 00:00:12,102
+For almost all of human history
+
+9
+00:00:12,145 --> 00:00:13,769
+this was the situation
+
+10
+00:00:13,811 --> 00:00:15,553
+So how did anyone survive
+
+11
+00:00:16,885 --> 00:00:20,453
+Last episode we left a child in a cave in Borneo
+
+12
+00:00:20,453 --> 00:00:21,768
+who lost a leg
+
+13
+00:00:21,768 --> 00:00:22,767
+and lived
+
+14
+00:00:22,797 --> 00:00:27,585
+This is episode six of a series on how your ancestors actually lived
+
+15
+00:00:27,588 --> 00:00:28,509
+If you're new
+
+16
+00:00:28,565 --> 00:00:29,642
+subscribe
+
+17
+00:00:29,659 --> 00:00:31,022
+No side effects
+
+18
+00:00:31,026 --> 00:00:33,838
+Today the oldest known surgery
+
+19
+00:00:33,838 --> 00:00:36,963
+a Neanderthal who survived everything
+
+20
+00:00:36,963 --> 00:00:38,617
+Stone Age dentists
+
+21
+00:00:38,617 --> 00:00:41,465
+and an orangutan who treated his own wound
+
+22
+00:00:42,807 --> 00:00:47,205
+In 2020 archaeologists digging in Liang Tebo
+
+23
+00:00:47,221 --> 00:00:50,004
+a limestone cave on the island of Borneo
+
+24
+00:00:50,021 --> 00:00:51,319
+found a burial
+
+25
+00:00:51,323 --> 00:00:54,027
+At least thirty-one thousand years old
+
+26
+00:00:54,044 --> 00:00:55,060
+A young adult
+
+27
+00:00:55,060 --> 00:00:56,970
+about nineteen or twenty
+
+28
+00:00:57,000 --> 00:01:00,304
+But the bottom third of the left leg was missing
+
+29
+00:01:01,638 --> 00:01:03,253
+It wasn't bitten off
+
+30
+00:01:03,253 --> 00:01:05,072
+or crushed in an accident
+
+31
+00:01:05,102 --> 00:01:07,181
+The bone had been cut cleanly
+
+32
+00:01:07,185 --> 00:01:09,069
+a deliberate amputation
+
+33
+00:01:09,073 --> 00:01:11,635
+And the cut end had healed over
+
+34
+00:01:11,651 --> 00:01:13,982
+This person lost the leg as a child
+
+35
+00:01:13,982 --> 00:01:16,426
+and lived another six to nine years
+
+36
+00:01:16,456 --> 00:01:17,615
+Before this find
+
+37
+00:01:17,615 --> 00:01:21,846
+the oldest known amputation was about seven thousand years old
+
+38
+00:01:21,846 --> 00:01:23,731
+from a farmer in France
+
+39
+00:01:25,051 --> 00:01:26,792
+Think about what that took
+
+40
+00:01:26,835 --> 00:01:29,917
+Whoever did it had to know where to cut
+
+41
+00:01:30,038 --> 00:01:31,701
+how to stop the bleeding
+
+42
+00:01:31,783 --> 00:01:34,423
+and how to keep the wound from getting infected
+
+43
+00:01:34,452 --> 00:01:36,337
+in a tropical rainforest
+
+44
+00:01:36,366 --> 00:01:40,842
+The researchers suggest Borneo's medicinal plants may have helped
+
+45
+00:01:40,845 --> 00:01:44,413
+And afterward someone had to look after that child for years
+
+46
+00:01:44,413 --> 00:01:46,167
+in steep mountain country
+
+47
+00:01:46,184 --> 00:01:48,980
+The Stone Age had no wheelchair ramps
+
+48
+00:01:50,301 --> 00:01:52,332
+Now go back even further
+
+49
+00:01:52,332 --> 00:01:53,969
+to Shanidar Cave
+
+50
+00:01:53,973 --> 00:01:55,545
+in the mountains of Iraq
+
+51
+00:01:55,549 --> 00:02:02,358
+In 1957 archaeologist Ralph Solecki found a Neanderthal man now known
+
+52
+00:02:02,358 --> 00:02:03,761
+as Shanidar 1
+
+53
+00:02:03,778 --> 00:02:06,378
+His injuries read like a hospital chart
+
+54
+00:02:06,551 --> 00:02:08,621
+a crushing blow to the side of the face
+
+55
+00:02:08,621 --> 00:02:10,988
+a right arm lost at the elbow
+
+56
+00:02:10,991 --> 00:02:12,150
+an injured leg
+
+57
+00:02:12,150 --> 00:02:13,227
+and a limp
+
+58
+00:02:14,543 --> 00:02:20,572
+In 2017 Erik Trinkaus and Sébastien Villotte added one more line
+
+59
+00:02:20,572 --> 00:02:22,912
+Bony growths in his ear canals
+
+60
+00:02:22,916 --> 00:02:24,748
+which probably left him deaf
+
+61
+00:02:24,778 --> 00:02:27,252
+And yet he lived into his forties
+
+62
+00:02:27,252 --> 00:02:28,528
+maybe longer
+
+63
+00:02:28,528 --> 00:02:30,907
+A man who couldn't hear danger coming
+
+64
+00:02:30,923 --> 00:02:33,237
+with one arm and a bad leg
+
+65
+00:02:33,254 --> 00:02:36,558
+He most likely survived because others looked after him
+
+66
+00:02:37,897 --> 00:02:40,488
+And Shanidar 1 wasn't unusual
+
+67
+00:02:40,488 --> 00:02:44,196
+Neanderthal skeletons are full of healed injuries
+
+68
+00:02:44,251 --> 00:02:46,569
+especially to the head and neck
+
+69
+00:02:46,569 --> 00:02:51,712
+In 1995 Thomas Berger and Erik Trinkaus compared their injury pattern
+
+70
+00:02:51,712 --> 00:02:53,145
+to modern groups
+
+71
+00:02:53,145 --> 00:02:55,810
+and the closest match was rodeo riders
+
+72
+00:02:55,827 --> 00:02:59,104
+A later study suggested an even better match
+
+73
+00:02:59,134 --> 00:03:02,259
+people who fall off inflatable river tubes
+
+74
+00:03:02,259 --> 00:03:03,952
+or walk into tables
+
+75
+00:03:03,952 --> 00:03:07,542
+Either way being a Neanderthal was a contact sport
+
+76
+00:03:08,896 --> 00:03:11,214
+Your ancestors also had medicine
+
+77
+00:03:11,214 --> 00:03:12,252
+of a kind
+
+78
+00:03:12,282 --> 00:03:18,479
+In 2017 Laura Weyrich's team read ancient DNA from the hardened plaque
+
+79
+00:03:18,479 --> 00:03:21,539
+on Neanderthal teeth from El Sidrón cave
+
+80
+00:03:21,539 --> 00:03:22,512
+in Spain
+
+81
+00:03:22,542 --> 00:03:25,468
+One young man had a painful dental abscess
+
+82
+00:03:25,511 --> 00:03:28,294
+and a gut parasite that causes diarrhea
+
+83
+00:03:28,297 --> 00:03:30,898
+His plaque held DNA from poplar
+
+84
+00:03:30,993 --> 00:03:33,697
+whose bark contains salicylic acid
+
+85
+00:03:33,740 --> 00:03:36,366
+a natural painkiller related to aspirin
+
+86
+00:03:36,396 --> 00:03:37,942
+And from Penicillium mold
+
+87
+00:03:37,972 --> 00:03:39,687
+Was he medicating himself
+
+88
+00:03:39,716 --> 00:03:42,005
+The researchers think it's possible
+
+89
+00:03:42,021 --> 00:03:43,255
+It's hard to prove
+
+90
+00:03:44,610 --> 00:03:46,485
+And it's not only humans
+
+91
+00:03:46,485 --> 00:03:50,258
+In 2022 in a rainforest in Sumatra
+
+92
+00:03:50,300 --> 00:03:55,297
+Indonesia researchers watched a wild orangutan named Rakus
+
+93
+00:03:55,300 --> 00:03:57,484
+who had a fresh wound on his face
+
+94
+00:03:57,501 --> 00:04:01,091
+He chewed the leaves of a climbing plant used in local medicine
+
+95
+00:04:01,121 --> 00:04:03,422
+dabbed the juice onto the wound
+
+96
+00:04:03,464 --> 00:04:05,765
+then covered it with the chewed leaves
+
+97
+00:04:05,769 --> 00:04:06,876
+Within about a month
+
+98
+00:04:06,876 --> 00:04:08,022
+it had healed
+
+99
+00:04:08,022 --> 00:04:09,320
+No medical degree
+
+100
+00:04:09,324 --> 00:04:10,700
+Just good instincts
+
+101
+00:04:12,044 --> 00:04:13,382
+Now the dentist
+
+102
+00:04:13,385 --> 00:04:15,573
+About fourteen thousand years ago
+
+103
+00:04:15,573 --> 00:04:18,863
+at Villabruna in what's now northern Italy
+
+104
+00:04:18,880 --> 00:04:21,533
+a man had a cavity in a back tooth
+
+105
+00:04:21,562 --> 00:04:23,642
+Someone scraped out the decay
+
+106
+00:04:23,685 --> 00:04:25,882
+with a tiny pointed stone tool
+
+107
+00:04:25,898 --> 00:04:27,474
+And at Riparo Fredian
+
+108
+00:04:27,474 --> 00:04:30,833
+near Lucca about thirteen thousand years ago
+
+109
+00:04:30,833 --> 00:04:33,698
+two front teeth were hollowed out and filled
+
+110
+00:04:33,698 --> 00:04:35,716
+with bitumen plant fibers
+
+111
+00:04:35,716 --> 00:04:37,132
+and what may be hair
+
+112
+00:04:37,161 --> 00:04:40,035
+It's among the oldest known fillings
+
+113
+00:04:40,117 --> 00:04:42,262
+Please don't ask about anesthesia
+
+114
+00:04:43,606 --> 00:04:47,183
+So your ancestors cared about their teeth more than you might think
+
+115
+00:04:47,187 --> 00:04:48,603
+And the rest of the body
+
+116
+00:04:48,619 --> 00:04:51,871
+Some ancient people got clean without any soap at all
+
+117
+00:04:51,874 --> 00:04:54,774
+with oil and a curved metal scraper
+
+118
+00:04:54,817 --> 00:04:56,259
+That's the next episode
+
+119
+00:04:57,600 --> 00:05:00,188
+Then there's the strangest operation of all
+
+120
+00:05:00,217 --> 00:05:04,276
+Trepanation cutting a hole into a living person's skull
+
+121
+00:05:04,306 --> 00:05:07,392
+At Ensisheim in eastern France
+
+122
+00:05:07,392 --> 00:05:11,389
+a man buried about seven thousand years ago had two large holes
+
+123
+00:05:11,389 --> 00:05:12,362
+in his skull
+
+124
+00:05:12,379 --> 00:05:14,289
+Both had healed completely
+
+125
+00:05:14,332 --> 00:05:15,647
+He survived not one
+
+126
+00:05:15,647 --> 00:05:17,753
+but two skull operations
+
+127
+00:05:19,082 --> 00:05:19,964
+Why do it
+
+128
+00:05:19,981 --> 00:05:21,774
+Nobody knows for sure
+
+129
+00:05:21,777 --> 00:05:23,744
+Maybe to treat head injuries
+
+130
+00:05:23,744 --> 00:05:25,862
+or terrible headaches
+
+131
+00:05:25,931 --> 00:05:28,414
+or for reasons we'll never recover
+
+132
+00:05:28,444 --> 00:05:30,237
+But across Neolithic Europe
+
+133
+00:05:30,280 --> 00:05:33,076
+many trepanned skulls show healing
+
+134
+00:05:33,093 --> 00:05:35,407
+A surprising number of patients survived
+
+135
+00:05:35,449 --> 00:05:36,777
+Which is more than you'd guess
+
+136
+00:05:36,777 --> 00:05:39,157
+for surgery done with stone tools
+
+137
+00:05:40,492 --> 00:05:42,194
+And then there's Ötzi
+
+138
+00:05:42,263 --> 00:05:47,129
+the Iceman who died high in the Alps about fifty-three hundred years ago
+
+139
+00:05:47,133 --> 00:05:49,945
+His body carries sixty-one tattoos
+
+140
+00:05:49,945 --> 00:05:52,220
+simple lines and crosses
+
+141
+00:05:52,224 --> 00:05:54,642
+Many sit over joints that show wear
+
+142
+00:05:54,763 --> 00:05:57,676
+knees ankles the lower back
+
+143
+00:05:57,706 --> 00:06:00,440
+Some researchers think they were a kind of treatment
+
+144
+00:06:00,440 --> 00:06:01,765
+though that's debated
+
+145
+00:06:01,781 --> 00:06:04,265
+He also carried birch polypore
+
+146
+00:06:04,294 --> 00:06:06,768
+a fungus with medicinal properties
+
+147
+00:06:06,768 --> 00:06:08,548
+threaded on a leather strap
+
+148
+00:06:08,578 --> 00:06:10,414
+A Copper Age first aid kit
+
+149
+00:06:10,414 --> 00:06:11,244
+maybe
+
+150
+00:06:12,582 --> 00:06:14,349
+And once writing arrived
+
+151
+00:06:14,353 --> 00:06:16,081
+medicine got written down
+
+152
+00:06:16,098 --> 00:06:18,246
+The Edwin Smith Papyrus
+
+153
+00:06:18,246 --> 00:06:23,099
+copied in Egypt around sixteen hundred BC from an even older text
+
+154
+00:06:23,103 --> 00:06:25,847
+describes forty-eight cases of injuries
+
+155
+00:06:25,850 --> 00:06:27,882
+head wounds broken bones
+
+156
+00:06:27,882 --> 00:06:29,349
+dislocations
+
+157
+00:06:29,379 --> 00:06:31,384
+Many wounds were dressed with linen
+
+158
+00:06:31,384 --> 00:06:33,256
+grease and honey
+
+159
+00:06:33,285 --> 00:06:35,873
+And honey really does fight bacteria
+
+160
+00:06:35,889 --> 00:06:38,763
+Hospitals still use medical-grade honey today
+
+161
+00:06:40,112 --> 00:06:44,292
+Now none of this means ancient medicine worked like yours
+
+162
+00:06:44,292 --> 00:06:48,025
+An infection that a pill fixes today could kill
+
+163
+00:06:48,055 --> 00:06:49,197
+As we saw
+
+164
+00:06:49,331 --> 00:06:53,624
+roughly four in ten hunter-gatherer children didn't reach fifteen
+
+165
+00:06:53,641 --> 00:06:55,959
+And in studies of hunter-gatherer groups
+
+166
+00:06:55,959 --> 00:06:58,393
+illness mostly infections
+
+167
+00:06:58,393 --> 00:07:00,291
+caused most deaths
+
+168
+00:07:00,307 --> 00:07:02,361
+Childbirth was dangerous too
+
+169
+00:07:02,378 --> 00:07:04,761
+Next time you sit in a waiting room for an hour
+
+170
+00:07:04,761 --> 00:07:05,981
+it might be worth it
+
+171
+00:07:07,354 --> 00:07:09,056
+But look at what keeps showing up
+
+172
+00:07:09,060 --> 00:07:10,714
+A child with one leg
+
+173
+00:07:10,714 --> 00:07:12,285
+in a rainforest
+
+174
+00:07:12,302 --> 00:07:14,581
+A deaf Neanderthal with one arm
+
+175
+00:07:14,581 --> 00:07:16,882
+A man with two holes in his skull
+
+176
+00:07:16,898 --> 00:07:19,160
+None of them could have survived alone
+
+177
+00:07:19,177 --> 00:07:23,409
+Archaeologist Lorna Tilley even has a name for studying this
+
+178
+00:07:23,409 --> 00:07:25,554
+the bioarchaeology of care
+
+179
+00:07:25,570 --> 00:07:27,897
+The oldest medicine wasn't a plant
+
+180
+00:07:27,940 --> 00:07:29,395
+or a stone knife
+
+181
+00:07:29,424 --> 00:07:30,866
+It was other people
+
+182
+00:07:30,883 --> 00:07:33,379
+who decided you were worth keeping alive
+
+183
+00:07:34,690 --> 00:07:36,522
+So back to that broken leg
+
+184
+00:07:36,552 --> 00:07:38,840
+Your ancestors couldn't X-ray it
+
+185
+00:07:38,844 --> 00:07:41,070
+But someone would probably carry you back to camp
+
+186
+00:07:41,070 --> 00:07:42,229
+bring you food
+
+187
+00:07:42,229 --> 00:07:43,879
+and wait while it healed
+
+188
+00:07:43,909 --> 00:07:45,038
+No hospital
+
+189
+00:07:45,055 --> 00:07:46,236
+But not alone
+
+190
+00:07:47,595 --> 00:07:48,907
+Before the recap
+
+191
+00:07:48,936 --> 00:07:52,058
+remember that oil and that curved metal scraper
+
+192
+00:07:52,074 --> 00:07:53,164
+That's next time
+
+193
+00:07:53,181 --> 00:07:54,275
+Quick recap
+
+194
+00:07:54,275 --> 00:07:57,608
+In Borneo thirty-one thousand years ago
+
+195
+00:07:57,608 --> 00:07:59,939
+a child survived an amputation
+
+196
+00:07:59,939 --> 00:08:03,829
+A deaf one-armed Neanderthal lived into his forties
+
+197
+00:08:03,845 --> 00:08:08,477
+Ice Age dentists scraped out decay and filled teeth with bitumen
+
+198
+00:08:08,494 --> 00:08:11,172
+Skull surgery patients often survived
+
+199
+00:08:11,189 --> 00:08:13,842
+And the oldest medicine of all was care
+
+200
+00:08:15,195 --> 00:08:18,642
+Next episode how did ancient humans stay clean
+
+201
+00:08:18,646 --> 00:08:20,764
+No soap no shampoo
+
+202
+00:08:20,859 --> 00:08:21,975
+no deodorant
+
+203
+00:08:22,005 --> 00:08:26,324
+Some people scraped themselves clean with oil and a curved piece of metal
+
+204
+00:08:26,354 --> 00:08:27,405
+Coming soon
+
+205
+00:08:28,746 --> 00:08:31,529
+Would you let a Stone Age dentist work on your teeth
+
+206
+00:08:31,546 --> 00:08:32,883
+Put it in the comments
+
+207
+00:08:32,913 --> 00:08:36,021
+And subscribe so you don't miss what happened next

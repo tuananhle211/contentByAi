@@ -1,0 +1,4758 @@
+{
+  "at": "2026-11-11T01:42:10.555Z",
+  "units": 1632,
+  "results": [
+    {
+      "id": "ca-voi-xanh-lon-nhu-the-nao",
+      "name": "cá voi xanh lớn như thế nào",
+      "seeds": [
+        "cá voi xanh lớn như thế nào"
+      ],
+      "suggestions": [
+        "cá voi xanh lớn nhất",
+        "cá voi xanh lớn cỡ nào",
+        "cá voi xanh lớn nhất thế giới"
+      ],
+      "queries": [
+        {
+          "q": "cá voi xanh lớn như thế nào",
+          "metrics": {
+            "n": 25,
+            "medianViews": 229892,
+            "medianViewsPerDay": 166.60845267689427,
+            "recentStrong": 4,
+            "smallWins": 10,
+            "outlier": 9.971832258064516,
+            "bigShare": 0.16,
+            "channels": 24,
+            "medianAgeDays": 806.549714861111,
+            "shortsShare": 0.68,
+            "medianDurationMin": 0.6666666666666666
+          },
+          "videos": [
+            {
+              "id": "BPPaQ6_mA_M",
+              "title": "Nếu không may bị cá voi xanh nuốt phải thì sẽ ntn?",
+              "channel": "KIẾN THỨC CÓ ÍCH",
+              "channelId": "UCgpr1a1iV-h_6Vk2Cibu6oQ",
+              "subs": 424000,
+              "views": 3827491,
+              "ageDays": 852.4449695023148,
+              "duration": 35
+            },
+            {
+              "id": "_e9EyxgPgA8",
+              "title": "Cá voi xanh thật kinh khủng #shorts",
+              "channel": "WhatData New",
+              "channelId": "UCHK0hEIJfHiz21Qk0LWRn9A",
+              "subs": 206000,
+              "views": 2937890,
+              "ageDays": 317.57010837962963,
+              "duration": 31
+            },
+            {
+              "id": "qR2IJejd3xE",
+              "title": "Vì Sao Cá Voi Không Bị Ung Thư",
+              "channel": "Khai Sáng Tri Thức",
+              "channelId": "UCtA-m2n-NpVNUsPKPJwedmg",
+              "subs": 290000,
+              "views": 2204937,
+              "ageDays": 641.9038236689814,
+              "duration": 60
+            },
+            {
+              "id": "EnQYWx63NI8",
+              "title": "CÁ VOI XANH LÀ LOẠI ĐỘNG VẬT LỚN NHẤT HÀNH TINH",
+              "channel": "Phạm Ký Nhất ",
+              "channelId": "UCViKpOTVwvKS3tiBqP4Pedw",
+              "subs": 155000,
+              "views": 1545634,
+              "ageDays": 536.1038468055556,
+              "duration": 25
+            },
+            {
+              "id": "OTWn8GGp2NM",
+              "title": "So sánh các loại cá voi #shorts",
+              "channel": "WhatData New",
+              "channelId": "UCHK0hEIJfHiz21Qk0LWRn9A",
+              "subs": 206000,
+              "views": 1356735,
+              "ageDays": 400.5703745833333,
+              "duration": 40
+            },
+            {
+              "id": "eZ92t7p5Rrw",
+              "title": "Cá Voi Xanh gã khổng lồ của đại dương 🐋",
+              "channel": "TÒ MÒ",
+              "channelId": "UCSnZbZqZ39Zhv7Jb3jwVDWw",
+              "subs": 111000,
+              "views": 1301519,
+              "ageDays": 429.86679819444447,
+              "duration": 71
+            },
+            {
+              "id": "d74GNspjqtA",
+              "title": "caocuongvu | Quá trình tiến hóa kỳ lạ của cá voi xanh| Sự Thật Lạ Lùng Bạn Chưa Bao Giờ Biết #shorts",
+              "channel": "caocuongvu",
+              "channelId": "UC_Dy8fg-yBhfxWYbTbz9eBg",
+              "subs": 1070000,
+              "views": 1110016,
+              "ageDays": 1284.5288815277777,
+              "duration": 56
+            },
+            {
+              "id": "zd2dxvjrM6A",
+              "title": "#1059 Cá Voi Xanh Quá VÔ LÝ - Tại Sao Chúng Vẫn Tồn Tại?",
+              "channel": "VFacts",
+              "channelId": "UCf6gW1swSLhhsSQaOGNcM5w",
+              "subs": 1560000,
+              "views": 947981,
+              "ageDays": 236.61259680555557,
+              "duration": 943
+            },
+            {
+              "id": "1yDOkUvsiys",
+              "title": "Giải mã bí mật tiến hoá khiến CÁ VOI XANH trở thành sinh vật KHỔNG LỒ NHẤT HÀNH TINH | Tin 3 Phút",
+              "channel": "TIN 3 PHÚT BÍ ẨN",
+              "channelId": "UCnMwTqsL8_vgOtWuGxOKMtQ",
+              "subs": 592000,
+              "views": 859711,
+              "ageDays": 125.59442550925925,
+              "duration": 276
+            },
+            {
+              "id": "afObhtnjNIo",
+              "title": "Cá voi xanh thú vị thật #CaVoiXanh #BlueWhale #OceanLife #MarineGiant #khampha",
+              "channel": "Akalai",
+              "channelId": "UC7F5LrtAQpKrg_rLYwzMZJw",
+              "subs": 99100,
+              "views": 589230,
+              "ageDays": 395.6230018981482,
+              "duration": 23
+            },
+            {
+              "id": "VoqsFV2ffX8",
+              "title": "Bí mật TUYỆT VỜI về NHỮNG CON CÁ VOI| Vương Quốc Kiến Thức Của Binocs",
+              "channel": "Hoạt Hình Khám Phá Khoa Học Cùng Dr.Binocs",
+              "channelId": "UCdOm44eWmGXr78d9i3X-PtA",
+              "subs": 131000,
+              "views": 307131,
+              "ageDays": 1900.6541708912036,
+              "duration": 273
+            },
+            {
+              "id": "19bDAWx9lbI",
+              "title": "Cá voi khổng lồ xuất hiện bất ngờ,thấy hay bấm đăng ký#Shorts",
+              "channel": "GenY Rivew",
+              "channelId": "UCdxaQv51E52XnzNllQsPBPg",
+              "subs": 26200,
+              "views": 270301,
+              "ageDays": 1914.068893113426,
+              "duration": 14
+            },
+            {
+              "id": "NMgpWFkfiDk",
+              "title": "Cá voi xanh| Loài cá lớn nhất đại dương #shorts #cavoixanh",
+              "channel": "Nguyễn Trực Cà Mau",
+              "channelId": "UC6s830YFDUcNP15S91kD4Vg",
+              "subs": 10500,
+              "views": 229892,
+              "ageDays": 1686.8480134722222,
+              "duration": 13
+            },
+            {
+              "id": "ndkIg5R5kZg",
+              "title": "Cá Voi Khổng Lồ Xuất Hiện | Giant Whale Appears #short #shorts | Út Hiền Short",
+              "channel": "Hoài Bến Tre",
+              "channelId": "UCoAoCgPBx8r3B84h40A5sjw",
+              "subs": 199,
+              "views": 176613,
+              "ageDays": 1846.6466361574073,
+              "duration": 10
+            },
+            {
+              "id": "8spdk5FRe4U",
+              "title": "cá voi xanh",
+              "channel": "GIÁP VŨ THẾ GIỚI ĐỘNG VẬT",
+              "channelId": "UCTA_ARiXYD0_PgThLO31z-w",
+              "subs": 482,
+              "views": 173693,
+              "ageDays": 1281.1455134722223,
+              "duration": 7
+            },
+            {
+              "id": "o5yyH-LRpqM",
+              "title": "siêu cá nhà táng loài vật lớn hơn cả cá voi xanh🐋",
+              "channel": "Night Mare ",
+              "channelId": "UCbuHjZc5YBr6lk9cOXDi0EA",
+              "subs": 594,
+              "views": 139011,
+              "ageDays": 1198.8993792245371,
+              "duration": 18
+            },
+            {
+              "id": "e1pFMirzG8g",
+              "title": "Khám Phá Bí Ẩn Về Cá Voi Xanh - Gã Khổng Lồ Của Đại Dương | KIẾN THỨC HÔM NAY",
+              "channel": "KIẾN THỨC HÔM NAY",
+              "channelId": "UC4_l162IDLKjkdzhwHCYXVA",
+              "subs": 2550,
+              "views": 134378,
+              "ageDays": 806.549714861111,
+              "duration": 437
+            },
+            {
+              "id": "hLZ4cNQrJgQ",
+              "title": "SỰ TIẾN HOÁ CỦA CÁ VOI XANH | 😨 (Bạn Biết Không) #fact #amazingfacts #thaukinhdongvat",
+              "channel": "Thấu Kính Động Vật",
+              "channelId": "UCY3orppsAM6yaKiAQEtyPKw",
+              "subs": 1810000,
+              "views": 132071,
+              "ageDays": 258.6535111574074,
+              "duration": 21
+            },
+            {
+              "id": "wVYxhfK1Whg",
+              "title": "ĐỘNG VẬT HOANG DÃ  ĐẠI DƯƠNG - CÁ VOI XANH -  GÃ KHỔNG LỒ HIỀN LÀNH NHẤT ĐẠI DƯƠNG!",
+              "channel": "THẾ GIỚI LẠ KỲ",
+              "channelId": "UCqjtAbGUlUuxVHBpzJkAXNQ",
+              "subs": 791,
+              "views": 116177,
+              "ageDays": 471.88336069444443,
+              "duration": 650
+            },
+            {
+              "id": "maN6Mm6Cts0",
+              "title": "CÁ VOI XANH: GÃ TO XÁC NHƯNG LÀNH TÍNH NHẤT THẾ GIỚI ĐỘNG VẬT",
+              "channel": "BLV Anh Quân Discovery",
+              "channelId": "UCvckir3Kq2WThY3k_34ZGNw",
+              "subs": 672000,
+              "views": 106560,
+              "ageDays": 1356.8519718171297,
+              "duration": 551
+            },
+            {
+              "id": "jLk5AzBwDaI",
+              "title": "Cá voi xanh dài gần 30 m áp sát thuyền | VTC1",
+              "channel": "VTC1 - TIN TỨC",
+              "channelId": "UCQcV5b61XvOIGm1m2OJBYPQ",
+              "subs": 1010000,
+              "views": 56211,
+              "ageDays": 1546.5499810648148,
+              "duration": 43
+            },
+            {
+              "id": "ndvvQTzJep8",
+              "title": "Trái tim CÁ VOI XANH lớn cỡ nào ? 😯",
+              "channel": "Nhìn Qua Lăng Kính",
+              "channelId": "UCiqJESbVeDBoJDFv57ifBHg",
+              "subs": 125000,
+              "views": 52244,
+              "ageDays": 794.6536847800926,
+              "duration": 9
+            },
+            {
+              "id": "OvEl4qLhnjw",
+              "title": "CÁ SIÊU TO KHỔNG LỒ - CÁ VOI XANH",
+              "channel": "Thế Giới Muôn Loài",
+              "channelId": "UCcI_xATmdZshgJkxxhChQSw",
+              "subs": 919,
+              "views": 47668,
+              "ageDays": 960.1334069907407,
+              "duration": 43
+            },
+            {
+              "id": "xWJK5pqQHb4",
+              "title": "cá voi xanh khổng lồ",
+              "channel": "Hồ Sơ Bí Ẩn",
+              "channelId": "UC-E_aIV0OtaKHzzZO-l9rrA",
+              "subs": 3740,
+              "views": 43260,
+              "ageDays": 1693.9147495949073,
+              "duration": 13
+            },
+            {
+              "id": "hoe3W5dEsJE",
+              "title": "TOP 5 Loài Cá Voi Lớn Nhất Thế Giới",
+              "channel": "WikiWorld - Khám phá",
+              "channelId": "UCwfNFD4UQuH3lrkGvaxvGgw",
+              "subs": 655,
+              "views": 39254,
+              "ageDays": 563.8620875462963,
+              "duration": 68
+            }
+          ]
+        }
+      ],
+      "metrics": {
+        "n": 25,
+        "medianViews": 229892,
+        "medianViewsPerDay": 166.60845267689427,
+        "recentStrong": 4,
+        "smallWins": 10,
+        "outlier": 9.971832258064516,
+        "bigShare": 0.16,
+        "channels": 24,
+        "medianAgeDays": 806.549714861111,
+        "shortsShare": 0.68,
+        "medianDurationMin": 0.6666666666666666
+      },
+      "score": 92
+    },
+    {
+      "id": "neu-ho-den-xuat-hien-gan-trai-dat",
+      "name": "nếu hố đen xuất hiện gần trái đất",
+      "seeds": [
+        "nếu hố đen xuất hiện gần trái đất"
+      ],
+      "suggestions": [
+        "điều gì xảy ra nếu hố đen xuất hiện gần trái đất",
+        "nếu rơi vào hố đen vũ trụ"
+      ],
+      "queries": [
+        {
+          "q": "nếu hố đen xuất hiện gần trái đất",
+          "metrics": {
+            "n": 25,
+            "medianViews": 133254,
+            "medianViewsPerDay": 591.9081583360829,
+            "recentStrong": 3,
+            "smallWins": 5,
+            "outlier": 2.265,
+            "bigShare": 0.16,
+            "channels": 25,
+            "medianAgeDays": 549.482205,
+            "shortsShare": 0.68,
+            "medianDurationMin": 0.7666666666666667
+          },
+          "videos": [
+            {
+              "id": "hRrMl7ZbcvU",
+              "title": "Hành Tinh Lạ Rơi Xuống đất 😲😲😲",
+              "channel": "Việt Phương Thoa",
+              "channelId": "UCg2Pq_61OYOUjbq8fTA1t3A",
+              "subs": 3140000,
+              "views": 49112620,
+              "ageDays": 1563.8842188888889,
+              "duration": 15
+            },
+            {
+              "id": "QLf5cs4nqHg",
+              "title": "Hãy cùng nhau du hành đến lỗ đen gần nhất!",
+              "channel": "Soi Sáng",
+              "channelId": "UChQtq0f3T1peK2w4olNyWYw",
+              "subs": 4140000,
+              "views": 5304765,
+              "ageDays": 2625.374230462963,
+              "duration": 622
+            },
+            {
+              "id": "jAj9D1sIeCA",
+              "title": "Thiết Bị Mô Phỏng Hố Đen Vũ Trụ",
+              "channel": "Vietnam Lens",
+              "channelId": "UCtN27hKbwajUhlV4kd_f96g",
+              "subs": 2320,
+              "views": 3866378,
+              "ageDays": 452.51521425925927,
+              "duration": 19
+            },
+            {
+              "id": "l_JQQ_kil0A",
+              "title": "caocuongvu | 2 hố đen sắp va chạm vào nhau | Sự Thật Lạ Lùng Mà Bạn Chưa Bao Giờ Biết #shorts",
+              "channel": "caocuongvu",
+              "channelId": "UC_Dy8fg-yBhfxWYbTbz9eBg",
+              "subs": 1070000,
+              "views": 2997692,
+              "ageDays": 1479.570503611111,
+              "duration": 39
+            },
+            {
+              "id": "Ihqk0O_W3EU",
+              "title": "Sẽ thế nào nếu có một hố đen bay ngang qua Trái đất? #khampha #khoahoc #space #universe #shorts",
+              "channel": "Master Explorer",
+              "channelId": "UCI6wH5NZVhRn2mteN3ucaXw",
+              "subs": 22300,
+              "views": 1771496,
+              "ageDays": 730.9031656481482,
+              "duration": 43
+            },
+            {
+              "id": "muUZOJ1N8ik",
+              "title": "Hố Đen Lớn Nhất Vũ Trụ 😮",
+              "channel": "Davo's Lingo",
+              "channelId": "UCnY3uM9n8R_4kQVfHXF83WQ",
+              "subs": 1340000,
+              "views": 1623405,
+              "ageDays": 889.6119619444445,
+              "duration": 39
+            },
+            {
+              "id": "RYGWy7EAL3s",
+              "title": "Nếu Mặt Trăng tiến gần Trái Đất#vutru #5phutmoingay  #bietthemchut #anime #traidat #edit",
+              "channel": "Biết một chút",
+              "channelId": "UC0sdync0POlFwxt7hxaxvrQ",
+              "subs": 23800,
+              "views": 1374882,
+              "ageDays": 486.77853601851854,
+              "duration": 17
+            },
+            {
+              "id": "IdoRD7VmZko",
+              "title": "Cái Nhìn SIÊU HÌNH ĐÁNG SỢ Bên Trong Hố Đen | Vũ Trụ Nguyên Thủy",
+              "channel": "CD Media - Khám Phá",
+              "channelId": "UCi_fjI2-_8eZ2XgSAU5gWXQ",
+              "subs": 675000,
+              "views": 1057006,
+              "ageDays": 983.5706656481482,
+              "duration": 1803
+            },
+            {
+              "id": "DEmbFqDKZeU",
+              "title": "Hố Đen QUAY QUANH Trái Đất 😱😱 #shorts",
+              "channel": "Vũ Trụ Bí Ẩn",
+              "channelId": "UCvlj0OTVYz-wdo5F8SIbjVQ",
+              "subs": 144000,
+              "views": 727285,
+              "ageDays": 728.9248901851852,
+              "duration": 59
+            },
+            {
+              "id": "GqQgAs-GWZs",
+              "title": "khi Trái Đất bị hố đen tàn sát 🌌💥",
+              "channel": "Nam nhị Ka",
+              "channelId": "UC82ZvN42XwuQuwaOk_qJ7DA",
+              "subs": 382000,
+              "views": 673577,
+              "ageDays": 107.98707768518518,
+              "duration": 18
+            },
+            {
+              "id": "APXQZw7nxx0",
+              "title": "Hố đen này rất gần với Trái Đất😱",
+              "channel": "5 Phút Biết Tuốt",
+              "channelId": "UC2No5mNzR-ec0UnIgSKthLA",
+              "subs": 172000,
+              "views": 430380,
+              "ageDays": 1150.5708276851851,
+              "duration": 33
+            },
+            {
+              "id": "SYT04ozdOrE",
+              "title": "Mặt trăng bị hố đen nuốt chửng sẽ trông như nào? #vutru #hanhtinh #vutruquanhta #mặttrang",
+              "channel": "Salena-Space ",
+              "channelId": "UCuCu7DLRay6HY8xyDQWNaGA",
+              "subs": 2090,
+              "views": 325243,
+              "ageDays": 549.482205,
+              "duration": 9
+            },
+            {
+              "id": "kMsgwxjJRxA",
+              "title": "Sẽ Ra Sao Khi Trái Đất Biến Thành Hố Đen TON 618?",
+              "channel": "Hành Tinh Lắm Chuyện",
+              "channelId": "UCT_hKXkT8wOLx0H8OCoOjcA",
+              "subs": 44100,
+              "views": 133254,
+              "ageDays": 90.80969342592593,
+              "duration": 148
+            },
+            {
+              "id": "KYN-3KgA3M0",
+              "title": "Khi lỗ đen lớn nhất vũ trụ xuất hiện bảo vệ Trái Đất.!",
+              "channel": "Đại Chiến Vũ Trụ",
+              "channelId": "UCh_k3g3Djsvkc5Fnu43H7Pg",
+              "subs": 81300,
+              "views": 58687,
+              "ageDays": 34.655607777777774,
+              "duration": 57
+            },
+            {
+              "id": "zjc2UooWPDc",
+              "title": "Thảm họa vũ trụ: Trái Đất sẽ ra sao nếu hố đen Nhân Mã A phát nổ?",
+              "channel": "Monseto",
+              "channelId": "UC2eOjc9URxSZ0kfhZ3tQwKA",
+              "subs": 25000,
+              "views": 39501,
+              "ageDays": 670.5280846296296,
+              "duration": 60
+            },
+            {
+              "id": "fjNbP4Q94bA",
+              "title": "Trái Đất Sẽ Ra Sao Nếu Hố Đen Gần Chúng Ta? #short",
+              "channel": "Bụi (Eric)",
+              "channelId": "UC3M-Z5Q3OLY2vjx1MQGdISA",
+              "subs": 830,
+              "views": 18275,
+              "ageDays": 499.8443809259259,
+              "duration": 15
+            },
+            {
+              "id": "FeWNe-C8yTM",
+              "title": "Điều Gì Xảy Ra Nếu Trái Đất Bị Hố Đen Nuốt Chửng? | Hố Đen Vũ Trụ  #space #solarsystem #planet #nasa",
+              "channel": "Một Phút Khám Phá",
+              "channelId": "UCLHa5IfmCJIH-dvGW5_T11g",
+              "subs": 1130,
+              "views": 5738,
+              "ageDays": 562.9037790740741,
+              "duration": 11
+            },
+            {
+              "id": "YOoceJ19voc",
+              "title": "nếu lỗ đen xuất hiện trên trái đất, điều gì sẽ xảy ra #kienthuc #shorts",
+              "channel": "KIẾN THỨC HAY",
+              "channelId": "UCtDs1JWfWdJD8CWhlBmqTug",
+              "subs": 366,
+              "views": 4789,
+              "ageDays": 1574.0026216666668,
+              "duration": 60
+            },
+            {
+              "id": "slDvLPgCqok",
+              "title": "Điều gì xảy ra nếu hố đen xuất hiện gần Trái Đất",
+              "channel": "Van Hoang KTTV Vlogs",
+              "channelId": "UCxe6F9ZDYaZAeYId3LKkhUA",
+              "subs": 24500,
+              "views": 2492,
+              "ageDays": 441.90405685185186,
+              "duration": 542
+            },
+            {
+              "id": "MFAp-gE7Kcw",
+              "title": "Nếu một hố đen xuất hiện gần Trái Đất, liệu nhân loại có thể sống sót?",
+              "channel": "Kỳ Thú Mỗi Ngày",
+              "channelId": "UC71Z7B18qqnJAD1wNagt2kQ",
+              "subs": 377,
+              "views": 2265,
+              "ageDays": 157.5320313888889,
+              "duration": 38
+            },
+            {
+              "id": "jXs6ZGZBweQ",
+              "title": "Liệu Trái Đất có thể bị hố đen nuốt chửng? | Kiến Thức Thú Vị",
+              "channel": "Bách Khoa Cuộc Sống",
+              "channelId": "UCmPpL2yHjVcYkiUEDTZNRTg",
+              "subs": 3790,
+              "views": 1538,
+              "ageDays": 614.5000406481481,
+              "duration": 67
+            },
+            {
+              "id": "EkQQ7wB8Bls",
+              "title": "Điều Gì Xảy Ra Nếu Hố Đen Xuất Hiện Gần Trái Đất?! 😱 #shorts #whatif",
+              "channel": "Não Bộ 360",
+              "channelId": "UCb5aoGz3INkqEn60FNnJmCQ",
+              "subs": 152,
+              "views": 904,
+              "ageDays": 99.5843462037037,
+              "duration": 46
+            },
+            {
+              "id": "P3c9RMyqo-g",
+              "title": "Nếu Hố Đen TON 618 Xuất Hiện Gần Trái Đất",
+              "channel": "Radio Vũ Trụ 2.0™",
+              "channelId": "UCN3MPG6tdsGdBZo0t8jQYUw",
+              "subs": 1340,
+              "views": 308,
+              "ageDays": 319.5701100925926,
+              "duration": 79
+            },
+            {
+              "id": "PmLrFKmVX1Y",
+              "title": "Kích thước nào của Hố Đen gần Trái Đất thì gây nguy hiểm ??",
+              "channel": "Hỏi Cùng Quiz",
+              "channelId": "UCXk6sNUZ_EXC8C_nz00PXdw",
+              "subs": 41,
+              "views": 104,
+              "ageDays": 7.376661018518519,
+              "duration": 575
+            },
+            {
+              "id": "JkEcDHcOcXU",
+              "title": "TRÁI ĐẤT BỊ HÚT VÀO MỘT HỐ ĐEN – ĐIỀU GÌ SẼ XẢY RA VỚI 8 TỶ CON NGƯỜI?",
+              "channel": "Thế Giới 6.0",
+              "channelId": "UCeiFbOht2bFxLecWaI-Vg_A",
+              "subs": 4,
+              "views": 3,
+              "ageDays": 10.029091574074075,
+              "duration": 1159
+            }
+          ]
+        }
+      ],
+      "metrics": {
+        "n": 25,
+        "medianViews": 133254,
+        "medianViewsPerDay": 591.9081583360829,
+        "recentStrong": 3,
+        "smallWins": 5,
+        "outlier": 2.265,
+        "bigShare": 0.16,
+        "channels": 25,
+        "medianAgeDays": 549.482205,
+        "shortsShare": 0.68,
+        "medianDurationMin": 0.7666666666666667
+      },
+      "score": 74
+    },
+    {
+      "id": "megalodon-con-song-khong",
+      "name": "megalodon còn sống không",
+      "seeds": [
+        "megalodon còn sống không"
+      ],
+      "suggestions": [
+        "megalodon còn sống không",
+        "cá mập megalodon còn sống không",
+        "megalodon còn sống"
+      ],
+      "queries": [
+        {
+          "q": "megalodon còn sống không",
+          "metrics": {
+            "n": 25,
+            "medianViews": 561952,
+            "medianViewsPerDay": 1305.8408319799237,
+            "recentStrong": 6,
+            "smallWins": 3,
+            "outlier": 1.9646311594202899,
+            "bigShare": 0.28,
+            "channels": 22,
+            "medianAgeDays": 520.610389849537,
+            "shortsShare": 0.48,
+            "medianDurationMin": 1.5333333333333334
+          },
+          "videos": [
+            {
+              "id": "_dRHkCHjYw0",
+              "title": "Cá Mập Trắng Đã Khiến Megalodon Biến Mất Như Thế Nào?",
+              "channel": "Soi Sáng",
+              "channelId": "UChQtq0f3T1peK2w4olNyWYw",
+              "subs": 4140000,
+              "views": 11297119,
+              "ageDays": 2271.445725497685,
+              "duration": 485
+            },
+            {
+              "id": "GDJcQUxXqcQ",
+              "title": "Sẽ Ra Sao Nếu Megalodon Chạm Trán Với Loài Trăn Lớn Nhất",
+              "channel": "Soi Sáng",
+              "channelId": "UChQtq0f3T1peK2w4olNyWYw",
+              "subs": 4140000,
+              "views": 8133573,
+              "ageDays": 2228.4457602199072,
+              "duration": 488
+            },
+            {
+              "id": "pc1rkSJtVaM",
+              "title": "Đây là lý do cá mập bị cấm ở sở thú 😲",
+              "channel": "Biển Tri Thức",
+              "channelId": "UCLyLJBEQuMpoSvOR-RDGL1Q",
+              "subs": 1270000,
+              "views": 6003983,
+              "ageDays": 407.90345697916666,
+              "duration": 19
+            },
+            {
+              "id": "zCFG97C5S0Q",
+              "title": "Đối thủ của Megalodon đây sao 🫣  #Dukie #matnahuyenbi #Chuyenma #kinhdi #shorts",
+              "channel": "Mặt Nạ Huyền Bí",
+              "channelId": "UCf3oqmI6OTU2_OsB6R-_7NA",
+              "subs": 562000,
+              "views": 4493337,
+              "ageDays": 1012.6021722569444,
+              "duration": 34
+            },
+            {
+              "id": "GL5CmOKB3fk",
+              "title": "Bí ẩn lớn nhất của siêu cá mập Megalodon sáng tỏ",
+              "channel": "KENH14 NEWS",
+              "channelId": "UC6v6mGkA7SGds5YAa_5q-ZA",
+              "subs": 918000,
+              "views": 2965554,
+              "ageDays": 1224.0290819791667,
+              "duration": 44
+            },
+            {
+              "id": "GfZGVzKiyHk",
+              "title": "Sẽ Ra Sao Nếu Megalodon Gặp Thằn Lằn Biển Khổng Lồ Mosasaurus",
+              "channel": "Soi Sáng",
+              "channelId": "UChQtq0f3T1peK2w4olNyWYw",
+              "subs": 4140000,
+              "views": 2869535,
+              "ageDays": 2197.4615356828704,
+              "duration": 517
+            },
+            {
+              "id": "YftKsdZgKts",
+              "title": "[Review Phim] Khi Cá Mập Khổng Lồ Biết Độn Thổ Và Xâm Chiếm Cả Thành Phố Đông Dân",
+              "channel": "Não Động Review",
+              "channelId": "UC4jkhtubsn53MMA3NTDT0YQ",
+              "subs": 119000,
+              "views": 1401866,
+              "ageDays": 520.610389849537,
+              "duration": 1129
+            },
+            {
+              "id": "ux7vFenuaIA",
+              "title": "Bạn nên vui mừng vì Megalodon đã tuyệt chủng! 😱  #Dukie #matnahuyenbi #Chuyenma #kinhdi #shorts",
+              "channel": "Mặt Nạ Huyền Bí",
+              "channelId": "UCf3oqmI6OTU2_OsB6R-_7NA",
+              "subs": 562000,
+              "views": 1322634,
+              "ageDays": 1014.6293481828703,
+              "duration": 32
+            },
+            {
+              "id": "zQspDyrEbFo",
+              "title": "Cá mập Megalodon đã hồi sinh ? #shorts",
+              "channel": "Andrew 09",
+              "channelId": "UCjAm_haff5RrBa0s8UCmxHQ",
+              "subs": 261000,
+              "views": 1137335,
+              "ageDays": 7.9039778125,
+              "duration": 56
+            },
+            {
+              "id": "lyrxjqBQ6Z8",
+              "title": "Liệu siêu cá mập MEGALODON đã thực sự BIẾN MẤT khỏi thế giới này chưa | Tin 3 Phút Bí Ẩn",
+              "channel": "TIN 3 PHÚT BÍ ẨN",
+              "channelId": "UCnMwTqsL8_vgOtWuGxOKMtQ",
+              "subs": 592000,
+              "views": 990569,
+              "ageDays": 279.55809818287037,
+              "duration": 303
+            },
+            {
+              "id": "dMB3k2JYJj4",
+              "title": "Cá mập Megalodon cổ đại vẫn còn sống? 🌊🚫",
+              "channel": "Mộng Tỉnh",
+              "channelId": "UCcXJQjjTClhyiL_Ls-C40uA",
+              "subs": 779000,
+              "views": 898685,
+              "ageDays": 180.8829477199074,
+              "duration": 98
+            },
+            {
+              "id": "2QjzuHhSjj0",
+              "title": "CÁ MẬP Megalodon",
+              "channel": "pro Max",
+              "channelId": "UCukYOkDqKajybyC2MiOxgSA",
+              "subs": 1640000,
+              "views": 749287,
+              "ageDays": 394.9336305902778,
+              "duration": 50
+            },
+            {
+              "id": "m3BUV_KjsAM",
+              "title": "Cá mập Megalodon to lớn như thế nào",
+              "channel": "Mạnh Hiểu Biết",
+              "channelId": "UCryssyei0c0nkZClPR6r4pg",
+              "subs": 7020,
+              "views": 561952,
+              "ageDays": 618.6117324421297,
+              "duration": 35
+            },
+            {
+              "id": "O9KYMEp_Ia8",
+              "title": "BÍ ẨN CÁ MẬP TIỀN SỬ MEGALODON",
+              "channel": "BLV Anh Quân Discovery",
+              "channelId": "UCvckir3Kq2WThY3k_34ZGNw",
+              "subs": 672000,
+              "views": 393957,
+              "ageDays": 1484.9629129976852,
+              "duration": 575
+            },
+            {
+              "id": "mPj4EGY6OpI",
+              "title": "Điều gì đã xảy ra với Megalodon",
+              "channel": "Z Guy Lab",
+              "channelId": "UCWRKv0u1LUV6g-AIq1Or6IA",
+              "subs": 65300,
+              "views": 385528,
+              "ageDays": 129.9037116087963,
+              "duration": 43
+            },
+            {
+              "id": "MCvjm3uW12k",
+              "title": "Sẽ Thế Nào Nếu Cá Mập Bạo Chúa Megalodon Vẫn Còn Sống???",
+              "channel": "VFacts",
+              "channelId": "UCf6gW1swSLhhsSQaOGNcM5w",
+              "subs": 1560000,
+              "views": 286294,
+              "ageDays": 550.8520217939815,
+              "duration": 954
+            },
+            {
+              "id": "Zf6ewZfWGso",
+              "title": "Cá voi Leviathan và Cá mập Megalodon: Ai mạnh hơn? #thaukinhcuocsong #amazingfacts #cavoi #camap",
+              "channel": "Thấu Kính Cuộc Sống",
+              "channelId": "UCy-kh83aYrB6V8krEXUdj7A",
+              "subs": 187000,
+              "views": 113461,
+              "ageDays": 733.5060495717593,
+              "duration": 92
+            },
+            {
+              "id": "xGwzWLtBKio",
+              "title": "NẾU CÁ MẬP MEGALODON CÒN SỐNG | 😨 (Biết Tuốt) #dongvat #fact #kinhluptv #megalodon",
+              "channel": "Thấu Kính Động Vật",
+              "channelId": "UCY3orppsAM6yaKiAQEtyPKw",
+              "subs": 1810000,
+              "views": 90542,
+              "ageDays": 1036.8520449421296,
+              "duration": 38
+            },
+            {
+              "id": "nw_czcEgl1g",
+              "title": "Megalodon Có Còn Sống Không? Sự Thật Khiến Bạn Lạnh Sống Lưng",
+              "channel": "Hành Trình Giả Thuyết",
+              "channelId": "UCXLS35fZ3y8tf-cWdXMZOOg",
+              "subs": 11100,
+              "views": 85951,
+              "ageDays": 220.72290142361112,
+              "duration": 1546
+            },
+            {
+              "id": "UJrH8ihPvBM",
+              "title": "Nếu Megalodon vẫn còn sống…bạn có dám xuống biển không? #kienthuc #khampha #facts #animals #dongvat",
+              "channel": "Bạn đã biết chưa?",
+              "channelId": "UCWSooARCtGlxAuGin-e9sjg",
+              "subs": 15700,
+              "views": 30926,
+              "ageDays": 113.57052873842592,
+              "duration": 47
+            },
+            {
+              "id": "DIYtBJTEZmA",
+              "title": "Tại sao có người vẫn tin Megalodon còn tồn tại?",
+              "channel": "Mê Khủng Long TV",
+              "channelId": "UCsBAcsQkeiRhLetUNJxUsow",
+              "subs": 38700,
+              "views": 23021,
+              "ageDays": 957.9040472569444,
+              "duration": 60
+            },
+            {
+              "id": "1_7iHcufhGU",
+              "title": "Ác Mộng Mariana: Megalodon Vẫn Còn Sống?",
+              "channel": "Khai Sáng Tri Thức",
+              "channelId": "UCtA-m2n-NpVNUsPKPJwedmg",
+              "subs": 290000,
+              "views": 19654,
+              "ageDays": 184.86239216435186,
+              "duration": 122
+            },
+            {
+              "id": "7xLYJtyKBeQ",
+              "title": "POV Tập 17: Megalodon còn sống không? 😱 #shorts",
+              "channel": "Hồ Sơ Quái Vật",
+              "channelId": "UCf4xqxUtwUMBEOkAe4k3IoA",
+              "subs": 514,
+              "views": 8479,
+              "ageDays": 3.6259685532407406,
+              "duration": 25
+            },
+            {
+              "id": "jALLQWb_BVk",
+              "title": "Nếu Megalodon Còn Sống Ngày Nay Sẽ Ra Sao ? 🦈",
+              "channel": "Bí Ẩn Động Vật",
+              "channelId": "UC0NProc2reHNQH414qGTYNA",
+              "subs": 25800,
+              "views": 2843,
+              "ageDays": 219.90360744212964,
+              "duration": 516
+            },
+            {
+              "id": "OLKYkkWrcv0",
+              "title": "What if Megalodon Still EXISTS in 2025 ? Liệu Megalodon có thật sự còn tồn tại ?",
+              "channel": "Siêu khám phá ",
+              "channelId": "UC1NcVm1xv1TEI-6sH5vjmuQ",
+              "subs": 236,
+              "views": 1067,
+              "ageDays": 381.9743713310185,
+              "duration": 291
+            }
+          ]
+        }
+      ],
+      "metrics": {
+        "n": 25,
+        "medianViews": 561952,
+        "medianViewsPerDay": 1305.8408319799237,
+        "recentStrong": 6,
+        "smallWins": 3,
+        "outlier": 1.9646311594202899,
+        "bigShare": 0.28,
+        "channels": 22,
+        "medianAgeDays": 520.610389849537,
+        "shortsShare": 0.48,
+        "medianDurationMin": 1.5333333333333334
+      },
+      "score": 72
+    },
+    {
+      "id": "tieu-hanh-tinh-giet-khung-long",
+      "name": "tiểu hành tinh giết khủng long",
+      "seeds": [
+        "tiểu hành tinh giết khủng long"
+      ],
+      "suggestions": [
+        "tại sao khủng long lại bị tuyệt chủng",
+        "tại sao khủng long lại tuyệt chủng",
+        "tiểu hành tinh khổng lồ",
+        "sự tiến hóa của khủng long"
+      ],
+      "queries": [
+        {
+          "q": "tiểu hành tinh giết khủng long",
+          "metrics": {
+            "n": 25,
+            "medianViews": 369583,
+            "medianViewsPerDay": 764.1490135021068,
+            "recentStrong": 3,
+            "smallWins": 4,
+            "outlier": 2.0249593023255814,
+            "bigShare": 0.28,
+            "channels": 25,
+            "medianAgeDays": 733.6124120717593,
+            "shortsShare": 0.56,
+            "medianDurationMin": 0.9166666666666666
+          },
+          "videos": [
+            {
+              "id": "hRrMl7ZbcvU",
+              "title": "Hành Tinh Lạ Rơi Xuống đất 😲😲😲",
+              "channel": "Việt Phương Thoa",
+              "channelId": "UCg2Pq_61OYOUjbq8fTA1t3A",
+              "subs": 3140000,
+              "views": 49112620,
+              "ageDays": 1563.8843217939814,
+              "duration": 15
+            },
+            {
+              "id": "NMamsFlEPjI",
+              "title": "Tại sao mặt trăng có những hố kỳ lạ? #shorts",
+              "channel": "Hiểu biết mỗi ngày",
+              "channelId": "UCfHf3Nkw3PlSRI66yDChAwQ",
+              "subs": 2010000,
+              "views": 6940229,
+              "ageDays": 574.6538009606481,
+              "duration": 24
+            },
+            {
+              "id": "MfPWl3pDBi0",
+              "title": "10 Phút Sau Khi Khủng Long Biến Mất - Điều Gì Đã Xảy Ra?",
+              "channel": "Soi Sáng",
+              "channelId": "UChQtq0f3T1peK2w4olNyWYw",
+              "subs": 4140000,
+              "views": 5246268,
+              "ageDays": 2230.5291829050925,
+              "duration": 553
+            },
+            {
+              "id": "CJS80FSTxH8",
+              "title": "Vị Trí Thiên Thạch Làm Khủng Long Tuyệt Chủng ☄️🦖",
+              "channel": "Davo's Lingo",
+              "channelId": "UCnY3uM9n8R_4kQVfHXF83WQ",
+              "subs": 1340000,
+              "views": 3655824,
+              "ageDays": 733.6124120717593,
+              "duration": 57
+            },
+            {
+              "id": "IlNaXb7eqkc",
+              "title": "Không dám nhìn về Trái Đất- Bạn có biết? #shorts",
+              "channel": "BOOM- Reaction",
+              "channelId": "UC5LOBrCoBBqd1ajvv3h1JxQ",
+              "subs": 17000,
+              "views": 3574318,
+              "ageDays": 1272.9041366087963,
+              "duration": 20
+            },
+            {
+              "id": "cu44uuI0G9Y",
+              "title": "90% Loài Khủng Long Đã Bị Tiêu Diệt Ngay Sau Va Chạm | Thế Giới Cổ Đại",
+              "channel": "Thế Giới Cổ Đại",
+              "channelId": "UCu35GwnNTL4GWrOslV3EIUg",
+              "subs": 436000,
+              "views": 2691610,
+              "ageDays": 976.5289282754629,
+              "duration": 1135
+            },
+            {
+              "id": "HBRvqfT7RH4",
+              "title": "Liệu Đây Có Phải Người Ngoài Hành Tinh",
+              "channel": "AnhPT Vlog Shorts",
+              "channelId": "UCgVZ17RsL45F1NOImleYDdQ",
+              "subs": 115000,
+              "views": 1524837,
+              "ageDays": 442.62296762731484,
+              "duration": 32
+            },
+            {
+              "id": "y1HC54b4-T8",
+              "title": "Khủng long vào đầu kỷ Jura",
+              "channel": "Tri Thức Việt",
+              "channelId": "UC9C33MzaZMF1tadF4zTXliQ",
+              "subs": 69300,
+              "views": 1255529,
+              "ageDays": 620.6541597569444,
+              "duration": 1546
+            },
+            {
+              "id": "VDaCNGyjZGU",
+              "title": "Vẽ chú khủng long. #🦕 #nghienvetv #drawing #xh #art #vetranh",
+              "channel": "Trang Nghiện Vẽ TV",
+              "channelId": "UC52iNmputU13vbi40xucS9A",
+              "subs": 185000,
+              "views": 926750,
+              "ageDays": 77.48740049768519,
+              "duration": 29
+            },
+            {
+              "id": "g9QZyJQciGM",
+              "title": "Các thiên thạch có kích thước khác nhau khi rơi vào trái đất sẽ như thế nào #shorts",
+              "channel": "Koha Discovery",
+              "channelId": "UCtnIG6vdEJv5nzvr4cWzUaQ",
+              "subs": 1040000,
+              "views": 888359,
+              "ageDays": 1492.0396458680555,
+              "duration": 55
+            },
+            {
+              "id": "RQec58HSeNQ",
+              "title": "NẾU TIỂU HÀNH TINH LAO VÀO TRÁI ĐẤT NĂM 2032 | 😰 (Bạn Biết Không) #facts",
+              "channel": "Thấu Kính Tri Thức",
+              "channelId": "UCWFzs2dVv0VhFys8DDOvtkQ",
+              "subs": 3010000,
+              "views": 616145,
+              "ageDays": 627.5986736458333,
+              "duration": 46
+            },
+            {
+              "id": "h4mYuF6F1q4",
+              "title": "Điều gì xẩy ra khi thiên thạch rơi vào mặt trăng #shorts",
+              "channel": "Trích Đoạn Tổng Hợp",
+              "channelId": "UCBPyNpRByszUkREOeGatveA",
+              "subs": 1250,
+              "views": 471380,
+              "ageDays": 1258.547504664352,
+              "duration": 14
+            },
+            {
+              "id": "ynMtYyhQ6Zk",
+              "title": "Top 10 hiện tượng có thể huỷ diệt trái đất.#top10 #shorts #earth",
+              "channel": "T1000 wiki",
+              "channelId": "UCe43UwyffEIWKu0_JmVg5tg",
+              "subs": 1020000,
+              "views": 369583,
+              "ageDays": 483.65304864583334,
+              "duration": 39
+            },
+            {
+              "id": "WLJKhn0wHJc",
+              "title": "Người ngoài hành tinh lần đầu đến trái đất trông thật kì lạ 2 #shortsvideo #reviewphim #reels",
+              "channel": "Giải Trí-NTV",
+              "channelId": "UCblip1SuTqRBkINlssl_7sA",
+              "subs": 808000,
+              "views": 364317,
+              "ageDays": 775.1121690162037,
+              "duration": 27
+            },
+            {
+              "id": "WucnFDU1CTU",
+              "title": "Thiên thạch tiêu diệt khủng long",
+              "channel": "5 Phút Biết Tuốt",
+              "channelId": "UC2No5mNzR-ec0UnIgSKthLA",
+              "subs": 172000,
+              "views": 348293,
+              "ageDays": 1012.6138704050926,
+              "duration": 39
+            },
+            {
+              "id": "jBrSjc1pWLs",
+              "title": "Quái vật người ngoài hành tinh",
+              "channel": "Tiểu Mãn",
+              "channelId": "UCWP0b2M3DnkoLLXnKu51FcA",
+              "subs": 179000,
+              "views": 249226,
+              "ageDays": 523.0750625347222,
+              "duration": 12
+            },
+            {
+              "id": "qNC4oi9gUc4",
+              "title": "300 Độ C Xóa Sổ Sự Sống: khủng long đau đớn thế nào khi thiên thạch CHICXULUB tạo địa chấn toàn cầu",
+              "channel": "Bật Đèn",
+              "channelId": "UCu4Dh9ZyxCHY3CQazgtiV7w",
+              "subs": 22900,
+              "views": 98903,
+              "ageDays": 1979.685641238426,
+              "duration": 306
+            },
+            {
+              "id": "rlNGKHsLNl0",
+              "title": "Full Tập 01~174 | Xuyên Ko Thức Tỉnh Khống Chế Tối Thượng, Được Soái Ca Siêu Mạnh Làm Vệ Sĩ Riêng",
+              "channel": "Tiểu Muội Ngôn Tình",
+              "channelId": "UCS06BV2A7a_75mmB-KMjAiw",
+              "subs": 39000,
+              "views": 61609,
+              "ageDays": 1.9318449421296295,
+              "duration": 11286
+            },
+            {
+              "id": "zMG9TVFgWWQ",
+              "title": "TOÀN DÂN SINH TỒN SA MẠC: Người Khác Chật Vật Cầu Sinh, Ta Sở Hữu Cả Khu Rừng! | Tập 1-5",
+              "channel": "Kẻ Kể Mộng",
+              "channelId": "UCmtOgelDjdN3GkpxU1dRuZg",
+              "subs": 2840,
+              "views": 39071,
+              "ageDays": 1,
+              "duration": 18397
+            },
+            {
+              "id": "whWwzrfCZqU",
+              "title": "10 hố Thiên thạch lớn nhất trên Trái đất | Khoa học vũ trụ - Khoa học và Khám phá",
+              "channel": "Khoa Học và Khám Phá",
+              "channelId": "UCD3eFIEcYHbthb1p0WCkqBQ",
+              "subs": 129000,
+              "views": 25930,
+              "ageDays": 1725.570490775463,
+              "duration": 541
+            },
+            {
+              "id": "hNo7uCfTN9Q",
+              "title": "Thiên thạch có phải lý do khủng long tuyệt chủng? (P.1) | Geo Medic  #thegeomedic",
+              "channel": "The Geo Medic",
+              "channelId": "UCTp7UZpSQ-M19ZiRizg8mLA",
+              "subs": 16700,
+              "views": 17717,
+              "ageDays": 734.6119491087964,
+              "duration": 61
+            },
+            {
+              "id": "7gqDCOzu9-c",
+              "title": "Nguồn gốc tiểu hành tinh giết chết khủng long.  #kienthucthuvi #khủnglong#shortvideo",
+              "channel": "TOP - SAURUS",
+              "channelId": "UCND2O90ilEu9JTx7ro9DfpA",
+              "subs": 6210,
+              "views": 4286,
+              "ageDays": 614.5291250347223,
+              "duration": 46
+            },
+            {
+              "id": "ZRVhrvFvNDM",
+              "title": "Màn Đêm Tối Giết Chết Khủng Long",
+              "channel": "Kỳ Thú Vũ Trụ",
+              "channelId": "UCRWz_tnNuPPkCl9ERSdsorA",
+              "subs": 489,
+              "views": 2057,
+              "ageDays": 76.52902086805555,
+              "duration": 71
+            },
+            {
+              "id": "PG6a5NEaWyA",
+              "title": "Hố Thiên Thạch Giết Khủng Long Đang Ở Đâu?",
+              "channel": "Mr.A Piew - Bí Ẩn Thế Giới",
+              "channelId": "UChN5NDkhMJPewzC_gmzaPcA",
+              "subs": 145,
+              "views": 388,
+              "ageDays": 65.76299077546297,
+              "duration": 171
+            },
+            {
+              "id": "LfPygn48eTo",
+              "title": "tiểu hành tinh chicxulub gây ra tuyệt chủng Khủng Long #khủnglong, #chicxulub",
+              "channel": "Thế Giới Động Vật",
+              "channelId": "UCWVjhWuawDg8IUb_TU-9qtg",
+              "subs": 4,
+              "views": 135,
+              "ageDays": 1847.2922153125,
+              "duration": 66
+            }
+          ]
+        }
+      ],
+      "metrics": {
+        "n": 25,
+        "medianViews": 369583,
+        "medianViewsPerDay": 764.1490135021068,
+        "recentStrong": 3,
+        "smallWins": 4,
+        "outlier": 2.0249593023255814,
+        "bigShare": 0.28,
+        "channels": 25,
+        "medianAgeDays": 733.6124120717593,
+        "shortsShare": 0.56,
+        "medianDurationMin": 0.9166666666666666
+      },
+      "score": 72
+    },
+    {
+      "id": "dong-vat-nguy-hiem-nhat-the-gioi",
+      "name": "động vật nguy hiểm nhất thế giới",
+      "seeds": [
+        "động vật nguy hiểm nhất thế giới"
+      ],
+      "suggestions": [
+        "động vật nguy hiểm nhất thế giới",
+        "những động vật nguy hiểm nhất thế giới",
+        "loài động vật nguy hiểm nhất thế giới",
+        "động vật nào nguy hiểm nhất thế giới",
+        "những loài động vật nguy hiểm nhất thế giới",
+        "top 10 động vật nguy hiểm nhất thế giới",
+        "các loài động vật nguy hiểm nhất thế giới",
+        "10 loài động vật nguy hiểm nhất thế giới",
+        "những con động vật nguy hiểm nhất thế giới",
+        "top những loài động vật nguy hiểm nhất thế giới"
+      ],
+      "queries": [
+        {
+          "q": "động vật nguy hiểm nhất thế giới",
+          "metrics": {
+            "n": 25,
+            "medianViews": 75126,
+            "medianViewsPerDay": 366.26438171554923,
+            "recentStrong": 6,
+            "smallWins": 3,
+            "outlier": 2.2571238348868174,
+            "bigShare": 0.12,
+            "channels": 20,
+            "medianAgeDays": 462.92151335648146,
+            "shortsShare": 0.28,
+            "medianDurationMin": 11.266666666666667
+          },
+          "videos": [
+            {
+              "id": "mTi04DyNuJE",
+              "title": "Vì Sao Rắn Con Nguy Hiểm Hơn Rắn Trưởng Thành 😱",
+              "channel": "Hổ Ham Học",
+              "channelId": "UCTSOFdWU9_65Oal9_HfB0sA",
+              "subs": 2470000,
+              "views": 32460584,
+              "ageDays": 462.92151335648146,
+              "duration": 15
+            },
+            {
+              "id": "ZZvst4Q1FB0",
+              "title": "Đại Chiến Các Loài Vật Nguy Hiểm Chỉ Những Nhà Thám Hiểm Thế Giới Động Vật Mới Vượt Qua | Nhanh Trí",
+              "channel": "Nhanh Trí",
+              "channelId": "UCMZkL76BkntapEIs4MotDqg",
+              "subs": 1820000,
+              "views": 8942054,
+              "ageDays": 1673.9249508564815,
+              "duration": 535
+            },
+            {
+              "id": "RWx3vmiafiA",
+              "title": "10 loài rắn biển nguy hiểm nhất Thế Giới #shotrs #snake",
+              "channel": "Top 10 Vô Đối",
+              "channelId": "UCspwgPR7Z7LV9_E6u8Loj8A",
+              "subs": 184000,
+              "views": 4528770,
+              "ageDays": 447.61197631944447,
+              "duration": 40
+            },
+            {
+              "id": "lkDsf8Oloio",
+              "title": "Học và Hỏi - Top 6 loài động vật nguy hiểm nhất đối với con người #dongvat #thegioidongvat #khampha",
+              "channel": "Học và Hỏi",
+              "channelId": "UC-vzBwUWYZn30CUpLNrSs-A",
+              "subs": 1050000,
+              "views": 2290972,
+              "ageDays": 780.6535735416667,
+              "duration": 38
+            },
+            {
+              "id": "9fa97S00jEI",
+              "title": "NHỮNG KẺ THỐNG TRỊ AMAZON - WILD BRAZIL VIDEO 4K #thegioidongvathoangda",
+              "channel": "Thế Giới Hoang Dã",
+              "channelId": "UCbdLBHtCp-Vz08uM2dAxUSw",
+              "subs": 49700,
+              "views": 2154705,
+              "ageDays": 560.5175550231481,
+              "duration": 2285
+            },
+            {
+              "id": "AQvsPZZ8AEM",
+              "title": "Tôi mua những con vật nguy hiểm nhất về nuôi làm thú cưng",
+              "channel": "Bass Fishing Productions bằng tiếng Việt",
+              "channelId": "UCSbGvgiACZOjlhFgDUOviKQ",
+              "subs": 33500,
+              "views": 2050999,
+              "ageDays": 167.40374715277778,
+              "duration": 5321
+            },
+            {
+              "id": "hfUNzm8gEaA",
+              "title": "⚠️10 loài chim nguy hiểm và đáng sợ nhất trong thế giới động vật| Khám Phá Lạ Kỳ",
+              "channel": "Khám Phá Lạ Kỳ",
+              "channelId": "UC04CQEDpCX0d7lOz-VJ6OGA",
+              "subs": 123000,
+              "views": 973761,
+              "ageDays": 1583.985517986111,
+              "duration": 627
+            },
+            {
+              "id": "6AVWhdeb51E",
+              "title": "Top 5 loài động vật ngụy trang đỉnh nhất hành tinh, ẩn mình ngay trước mắt mà 0 ai thấy #animals",
+              "channel": "SpeedRicon",
+              "channelId": "UCV5Cs-dB95lHqecLon0psDA",
+              "subs": 701000,
+              "views": 650781,
+              "ageDays": 409.9457610416667,
+              "duration": 40
+            },
+            {
+              "id": "s62uBxfY_N4",
+              "title": "Top 30 Loài Động Vật Hung Dữ Nguy Hiểm Đến Mức Không Ai Dám Tiếp Cận | Thiên Hà TV",
+              "channel": "THIÊN HÀ TV",
+              "channelId": "UCTniCbwkP-Hc3lSPiI9tU6Q",
+              "subs": 415000,
+              "views": 251819,
+              "ageDays": 181.33679113425927,
+              "duration": 3893
+            },
+            {
+              "id": "-H4Z2KEIETE",
+              "title": "15 Loài Động Vật Nguy Hiểm Đến Mức Không Sở Thú Nào Dám Nuôi Chúng | Thiên Hà TV",
+              "channel": "THIÊN HÀ TV",
+              "channelId": "UCTniCbwkP-Hc3lSPiI9tU6Q",
+              "subs": 415000,
+              "views": 232179,
+              "ageDays": 257.6541753935185,
+              "duration": 1270
+            },
+            {
+              "id": "S9oNiWk9NUo",
+              "title": "Những Loài Cá Nguy Hiểm Nhất Thế Giới",
+              "channel": "Dưới Tán Lá",
+              "channelId": "UCQ1tCmF0ZXw1QsU6RuggJbA",
+              "subs": 52200,
+              "views": 201288,
+              "ageDays": 549.5702286342593,
+              "duration": 998
+            },
+            {
+              "id": "MkD0kn2_XBg",
+              "title": "10 loài động vật cổ đại nguy hiểm nhất #top10 #animals #jurassicworld",
+              "channel": "Top 10 Vô Đối",
+              "channelId": "UCspwgPR7Z7LV9_E6u8Loj8A",
+              "subs": 184000,
+              "views": 130975,
+              "ageDays": 654.5705179861111,
+              "duration": 37
+            },
+            {
+              "id": "vzoRw6m-DDs",
+              "title": "Top 10 Loài Sinh Vật Nguy Hiểm Nhất Cho Loài Người – Tốt Nhất Nên Tránh Xa! #top10 #shorts",
+              "channel": "Top 10 Độc Lạ",
+              "channelId": "UCdi9Zx4hJ00u2tXQKbPxKRw",
+              "subs": 23400,
+              "views": 75126,
+              "ageDays": 455.84602724537035,
+              "duration": 39
+            },
+            {
+              "id": "3iT637mX9T4",
+              "title": "13 Loài Rắn Nguy Hiểm Nhất Trong Thế Giới",
+              "channel": "Hành Tinh Cực Đoan",
+              "channelId": "UCoFU5nzyW_bFj_SYfemT0ZQ",
+              "subs": 2160,
+              "views": 65117,
+              "ageDays": 191.43415224537037,
+              "duration": 1581
+            },
+            {
+              "id": "nltK164mx18",
+              "title": "Những Gã Khổng Lồ Hoang Dã: Khi Các Loài Mạnh Nhất Chạm Trán | POW - Thế Giới Động Vật",
+              "channel": "POW – Thế Giới Động Vật",
+              "channelId": "UCxCoy51SzKKmqRU6B1nNBug",
+              "subs": 40100,
+              "views": 47782,
+              "ageDays": 7.6541290972222225,
+              "duration": 7715
+            },
+            {
+              "id": "iO5zPpngcv8",
+              "title": "TOP 10 ĐỘNG VẬT NGUY HIỂM NHẤT VIỆT NAM | Số 1 Cực Kỳ Nguy Hiểm",
+              "channel": "Khám Phá Thiên Nhiên",
+              "channelId": "UCHVvjaBbYGIPZTK2lmfFYeQ",
+              "subs": 7510,
+              "views": 47304,
+              "ageDays": 35.570448541666664,
+              "duration": 1465
+            },
+            {
+              "id": "vUk1XK7nF6k",
+              "title": "20 Loài Động Vật Nguy Hiểm Nhất Ở Rừng AMAZON!",
+              "channel": "Dưới Tán Lá",
+              "channelId": "UCQ1tCmF0ZXw1QsU6RuggJbA",
+              "subs": 52200,
+              "views": 44123,
+              "ageDays": 752.5699624305555,
+              "duration": 890
+            },
+            {
+              "id": "aLzp8ofjH_w",
+              "title": "TOP 10 ĐỘNG VẬT NGUY HIỂM NHẤT RỪNG AMAZON – Số 1 Có Thể Khiến Bạn Bất Ngờ",
+              "channel": "Khám Phá Thiên Nhiên",
+              "channelId": "UCHVvjaBbYGIPZTK2lmfFYeQ",
+              "subs": 7510,
+              "views": 16951,
+              "ageDays": 47.57073789351852,
+              "duration": 1276
+            },
+            {
+              "id": "pdKdRdEZG6k",
+              "title": "TOP 10 Loài Động Vật Nguy Hiểm Nhất Thế Giới / The Most Dangerous Animals",
+              "channel": "Hóng Khám Phá",
+              "channelId": "UCmYIfBIYAyB7l7WVAdBKJYw",
+              "subs": 202000,
+              "views": 12097,
+              "ageDays": 1604.9346846527778,
+              "duration": 590
+            },
+            {
+              "id": "-Dt5GDbGVLQ",
+              "title": "CÔN TRÙNG CHẾT CHÓC | Những Sinh Vật Nguy Hiểm Nhất của Thế Giới Tự Nhiên – Phim Tài Liệu Động Vật",
+              "channel": "Nature Empire Việt",
+              "channelId": "UCXly-s1GOd066l_vpO64CPA",
+              "subs": 4100,
+              "views": 11040,
+              "ageDays": 319.3107610416667,
+              "duration": 4432
+            },
+            {
+              "id": "5Q6Is6Jdh8A",
+              "title": "6 Loài Động Vật Nguy Hiểm Nhất Rừng Amazon – Kẻ Sát Thủ Ẩn Mình!",
+              "channel": "Khám Phá Thế Giới Động Vật",
+              "channelId": "UCrliL-NUIK9bDTT-4CLlRNw",
+              "subs": 7560,
+              "views": 8510,
+              "ageDays": 462.9388744675926,
+              "duration": 1628
+            },
+            {
+              "id": "HQhr4ntvPtw",
+              "title": "NHỮNG LOÀI ĐỘNG VẬT NGUY HIỂM NHẤT THẾ GIỚI – P1",
+              "channel": "Mystic Regions",
+              "channelId": "UC8WftmGiQNSNy_trNRW7jlw",
+              "subs": 288,
+              "views": 3131,
+              "ageDays": 438.52702261574075,
+              "duration": 676
+            },
+            {
+              "id": "pvhR6kqO5yg",
+              "title": "Top 10 Loài Động Vật Nguy Hiểm Nhất Trái Đất | Khám Phá Thiên Nhiên",
+              "channel": "Khám Phá Thiên Nhiên",
+              "channelId": "UCHVvjaBbYGIPZTK2lmfFYeQ",
+              "subs": 7510,
+              "views": 1999,
+              "ageDays": 880.570193912037,
+              "duration": 419
+            },
+            {
+              "id": "LK_oGGfd6IQ",
+              "title": "Top 10 loài động vật nguy hiểm nhất thế giới",
+              "channel": "Mỗi ngày bình thường ",
+              "channelId": "UCIMSO3tURCvux7FpbdT4h5A",
+              "subs": 290,
+              "views": 982,
+              "ageDays": 780.9935388194444,
+              "duration": 51
+            },
+            {
+              "id": "DmOsNKXrZZQ",
+              "title": "TOP 100 LOÀI ĐỘNG VẬT NGUY HIỂM NHẤT THỂ GIỚI-PHẦN 1",
+              "channel": "5 Phút Khám Phá",
+              "channelId": "UCXfILSOGJXnnOdoEEUeiEvw",
+              "subs": 7,
+              "views": 202,
+              "ageDays": 494.9126707638889,
+              "duration": 381
+            }
+          ]
+        }
+      ],
+      "metrics": {
+        "n": 25,
+        "medianViews": 75126,
+        "medianViewsPerDay": 366.26438171554923,
+        "recentStrong": 6,
+        "smallWins": 3,
+        "outlier": 2.2571238348868174,
+        "bigShare": 0.12,
+        "channels": 20,
+        "medianAgeDays": 462.92151335648146,
+        "shortsShare": 0.28,
+        "medianDurationMin": 11.266666666666667
+      },
+      "score": 64
+    },
+    {
+      "id": "khi-mat-troi-chet",
+      "name": "khi mặt trời chết",
+      "seeds": [
+        "khi mặt trời chết"
+      ],
+      "suggestions": [
+        "khi mặt trời biến mất",
+        "khi mặt trời xuống"
+      ],
+      "queries": [
+        {
+          "q": "khi mặt trời chết",
+          "metrics": {
+            "n": 25,
+            "medianViews": 20256,
+            "medianViewsPerDay": 50.27591134486504,
+            "recentStrong": 5,
+            "smallWins": 7,
+            "outlier": 1.795575221238938,
+            "bigShare": 0,
+            "channels": 23,
+            "medianAgeDays": 220.07024769675925,
+            "shortsShare": 0.16,
+            "medianDurationMin": 4.883333333333334
+          },
+          "videos": [
+            {
+              "id": "N_aFHvVIW1M",
+              "title": "Bất Kỳ Ai Rời Khỏi Nhà Sau Khi Mặt Trời Lặn Đều Sẽ Chít | Review Phim",
+              "channel": "Chén Phim Review",
+              "channelId": "UClcmYZkvFzQyFwIapsvGJew",
+              "subs": 62400,
+              "views": 1375241,
+              "ageDays": 423.6121111226852,
+              "duration": 813
+            },
+            {
+              "id": "PSwOEb8GQ4E",
+              "title": "Trái đất và các hành tinh sẽ ra sao khi Mặt trời tắt? | Khoa học vũ trụ - Top thú vị |",
+              "channel": "Top Thú vị",
+              "channelId": "UCJKgnlsVNeor0CEHvjpjiLg",
+              "subs": 387000,
+              "views": 1331432,
+              "ageDays": 2195.5706412152776,
+              "duration": 633
+            },
+            {
+              "id": "N-IJyEDLLz8",
+              "title": "KHI MẶT TRỜI XUỐNG - TheNormalBoys x Pank (Audio Lyric)",
+              "channel": "TheNormalBoys",
+              "channelId": "UCy5F18YPqwQcYBNsKGYxNwA",
+              "subs": 1690,
+              "views": 425064,
+              "ageDays": 2547.86729630787,
+              "duration": 260
+            },
+            {
+              "id": "kJCaGQ7jJps",
+              "title": "Trọng Sinh Ngày Ở Rể, Bỏ Cô Em Xinh Đẹp Để Chọn Chị Cả Bị Khinh Thường - Khi Mặt Trời Biến Mất",
+              "channel": "639 Review",
+              "channelId": "UCjOofzx1f_uBEo-5jmx2IJA",
+              "subs": 27200,
+              "views": 331791,
+              "ageDays": 49.86237732638889,
+              "duration": 5468
+            },
+            {
+              "id": "_Nv00aRi_Wc",
+              "title": "Khi Mặt Trời Xuống (feat. PANK)",
+              "channel": "TheNormalBoys - Topic",
+              "channelId": "UC-ooEKsMGleWuXV_4uNPj4Q",
+              "subs": 101,
+              "views": 196511,
+              "ageDays": 1561.5092176041667,
+              "duration": 260
+            },
+            {
+              "id": "c8-iftBCGWU",
+              "title": "Trái Đất Sẽ Tồn Tại Bao Lâu Nữa? Điều Gì Sẽ Xảy Ra Với Trái Đất Sau Khi Mặt Trời Biến Mất?",
+              "channel": "Kiến Thức Khoa Học",
+              "channelId": "UCZe3ENWy3lYHKSKcti2Reiw",
+              "subs": 25700,
+              "views": 188058,
+              "ageDays": 432.56995834490743,
+              "duration": 569
+            },
+            {
+              "id": "kQVuQ5AfesA",
+              "title": "Khi Mặt Trời Chết Hành Tinh Nào Sẽ Sống Sót Cuối Cùng",
+              "channel": "Vũ Trụ Quanh Ta",
+              "channelId": "UCviG5rDQR99XHfpkIhJet6A",
+              "subs": 14900,
+              "views": 125087,
+              "ageDays": 48.987250011574076,
+              "duration": 70
+            },
+            {
+              "id": "-2X-4Kqbh3Q",
+              "title": "Điều gì xảy ra với Trái đất nếu như Mặt trời biến mất? | Khoa học vũ trụ - Top thú vị |",
+              "channel": "Top Thú vị",
+              "channelId": "UCJKgnlsVNeor0CEHvjpjiLg",
+              "subs": 387000,
+              "views": 94097,
+              "ageDays": 2338.5706296412036,
+              "duration": 640
+            },
+            {
+              "id": "44Wq3jpXoDk",
+              "title": "Khi Mặt Trời Chết, Trái Đất Sẽ Ra Sao? | Cái Chết Của Các Vì Sao",
+              "channel": "Giải Mã Vũ Trụ",
+              "channelId": "UC_iIbkS6odinRAqj_4GCS6Q",
+              "subs": 202,
+              "views": 40176,
+              "ageDays": 116.57037501157407,
+              "duration": 1801
+            },
+            {
+              "id": "zMG9TVFgWWQ",
+              "title": "TOÀN DÂN SINH TỒN SA MẠC: Người Khác Chật Vật Cầu Sinh, Ta Sở Hữu Cả Khu Rừng! | Tập 1-5",
+              "channel": "Kẻ Kể Mộng",
+              "channelId": "UCmtOgelDjdN3GkpxU1dRuZg",
+              "subs": 2840,
+              "views": 39071,
+              "ageDays": 1,
+              "duration": 18397
+            },
+            {
+              "id": "fOdlVZwjAPs",
+              "title": "5 Tỷ Năm Nữa, Điều Gì Sẽ Xảy Ra Khi Mặt Trời \"Chết\"? | Kiến Thức Trước Khi Ngủ",
+              "channel": "Kiến Thức Trước Khi Ngủ",
+              "channelId": "UCXNQiHvll6djtOiU28lEMHA",
+              "subs": 11900,
+              "views": 24347,
+              "ageDays": 251.48744677083334,
+              "duration": 5307
+            },
+            {
+              "id": "gfQNVUa720o",
+              "title": "100 Phút Điều Gì Xảy Ra Với Trái Đất Khi Mặt Trời Lụi Tàn",
+              "channel": "Ngủ Cùng Tri Thức",
+              "channelId": "UCYhsPa3j5sHM-3IJZPvK_BQ",
+              "subs": 28000,
+              "views": 21795,
+              "ageDays": 433.50780556712965,
+              "duration": 5877
+            },
+            {
+              "id": "nrH3qvxVVBk",
+              "title": "Mặt trời sẽ CHẾT khi nào? | Điều Xảy Ra Khi Mặt Trời Cạn Kiệt Nhiên Liệu | Ngày Tận Thế | Mặt Trời",
+              "channel": "Một Phút Khám Phá",
+              "channelId": "UCLHa5IfmCJIH-dvGW5_T11g",
+              "subs": 1130,
+              "views": 20256,
+              "ageDays": 1717.660212974537,
+              "duration": 78
+            },
+            {
+              "id": "s4WxpQJhohY",
+              "title": "⭐Tù nhân sắp bị xử tử dùng trí tuệ đạp đổ gia đình bắt nạt mình, vị hôn thê khóc xin tha!",
+              "channel": "Ngân Hà Studio",
+              "channelId": "UCU-JKrTmIoAPHEE47ayiSaA",
+              "subs": 8930,
+              "views": 7639,
+              "ageDays": 1,
+              "duration": 9361
+            },
+            {
+              "id": "NiYUEZ_d6IM",
+              "title": "Điều gì xảy ra khi Mặt Trời chết?",
+              "channel": "Thế Giới 1 Phút",
+              "channelId": "UCWUWbb4cDzks1U7piEW5_kQ",
+              "subs": 1720,
+              "views": 2727,
+              "ageDays": 69.60405556712963,
+              "duration": 42
+            },
+            {
+              "id": "xVC2jupEWEA",
+              "title": "​Điều gì sẽ xảy ra khi Mặt Trời \"chết\" đi? 😱 #vutru #khampha #mặttrời #kienthuc #viral #shorts",
+              "channel": "CosmicMind",
+              "channelId": "UC_BO7zTWNTmO6ngNFjxA0VQ",
+              "subs": 502,
+              "views": 2365,
+              "ageDays": 88.63215741898148,
+              "duration": 71
+            },
+            {
+              "id": "ArhZ92LfvDo",
+              "title": "Mặt Trời sẽ chết khi nào? | Ngày Tận Thế | Mặt Trời sẽ cạn năng lượng khi nào?   #science #kienthuc",
+              "channel": "Một Phút Khám Phá",
+              "channelId": "UCLHa5IfmCJIH-dvGW5_T11g",
+              "subs": 1130,
+              "views": 2029,
+              "ageDays": 574.4514861226852,
+              "duration": 60
+            },
+            {
+              "id": "Ko2ejL9sYqA",
+              "title": "Khi Mặt Trời Chết Trái Đất Sẽ Ra Sao",
+              "channel": "Tầng Vũ Trụ",
+              "channelId": "UCe2E6K98QBoQ_KyMXU4Yn3g",
+              "subs": 126,
+              "views": 1750,
+              "ageDays": 18.41639353009259,
+              "duration": 60
+            },
+            {
+              "id": "KyCcYf5YNQc",
+              "title": "Điều gì sẽ xảy ra khi Mặt Trời chết?",
+              "channel": "BÊN NGOÀI QUỸ ĐẠO",
+              "channelId": "UCnG7K8deF7oUHhLzYruOUJQ",
+              "subs": 31,
+              "views": 1030,
+              "ageDays": 61.88294445601852,
+              "duration": 58
+            },
+            {
+              "id": "mEqgew7yGcY",
+              "title": "KHI MẶT TRỜI CHẾT ĐI 1",
+              "channel": "Góc vui vẻ",
+              "channelId": "UC5HrpS3WzSB39ZMuFk8ePDw",
+              "subs": 78,
+              "views": 457,
+              "ageDays": 102.42377778935185,
+              "duration": 109
+            },
+            {
+              "id": "dsTjHNWOfu8",
+              "title": "Khi Mặt Trời chết, Trái Đất và con người sẽ ra sao?",
+              "channel": "HoangAnhLife",
+              "channelId": "UCLeb0srb8IJT7s8JA-8aYRA",
+              "subs": 6990,
+              "views": 380,
+              "ageDays": 136.54966899305555,
+              "duration": 1653
+            },
+            {
+              "id": "Tiv8ZbFAsAY",
+              "title": "Điều gì xảy ra khi Mặt Trời chết?",
+              "channel": "ATM H",
+              "channelId": "UCGaHgPd3xXcmPSII05gV9CQ",
+              "subs": 36,
+              "views": 358,
+              "ageDays": 231.95703010416668,
+              "duration": 119
+            },
+            {
+              "id": "lGM0gYRhIzQ",
+              "title": "5 Tỷ Năm Nữa Mặt Trời Sẽ Chết – Điều Gì Sẽ Xảy Ra Với Trái Đất? | Bí Ẩn Vũ Trụ",
+              "channel": "Bí Ẩn Vũ Trụ",
+              "channelId": "UCziC6U164QpKmUy5rLCA2dQ",
+              "subs": 10,
+              "views": 149,
+              "ageDays": 220.07024769675925,
+              "duration": 387
+            },
+            {
+              "id": "OcnxOl3UwHc",
+              "title": "#2 Mặt Trời Sẽ Chết Như Thế Nào? | Sự Kết Thúc Của Ngôi Sao Mang Lại Sự Sống",
+              "channel": "Facts Khám Phá",
+              "channelId": "UCxTAsbCqyxZ3-EJEuLWuMQw",
+              "subs": 117,
+              "views": 146,
+              "ageDays": 543.6119375115741,
+              "duration": 293
+            },
+            {
+              "id": "GlCkF5lyD9E",
+              "title": "KHI MẶT TRỜI CHẾT ĐI 1",
+              "channel": "@ Vinh-Hành trình tri thức 2025",
+              "channelId": "UCptxzKbav8InFU4PhM74N1g",
+              "subs": 20,
+              "views": 98,
+              "ageDays": 102.43720371527778,
+              "duration": 109
+            }
+          ]
+        }
+      ],
+      "metrics": {
+        "n": 25,
+        "medianViews": 20256,
+        "medianViewsPerDay": 50.27591134486504,
+        "recentStrong": 5,
+        "smallWins": 7,
+        "outlier": 1.795575221238938,
+        "bigShare": 0,
+        "channels": 23,
+        "medianAgeDays": 220.07024769675925,
+        "shortsShare": 0.16,
+        "medianDurationMin": 4.883333333333334
+      },
+      "score": 60
+    },
+    {
+      "id": "neu-dao-xuyen-qua-trai-dat",
+      "name": "nếu đào xuyên qua trái đất",
+      "seeds": [
+        "nếu đào xuyên qua trái đất"
+      ],
+      "suggestions": [
+        "đào xuyên qua trái đất",
+        "đào xuyên trái đất"
+      ],
+      "queries": [
+        {
+          "q": "nếu đào xuyên qua trái đất",
+          "metrics": {
+            "n": 25,
+            "medianViews": 29415,
+            "medianViewsPerDay": 210.3765996048903,
+            "recentStrong": 9,
+            "smallWins": 2,
+            "outlier": 0.775,
+            "bigShare": 0.16,
+            "channels": 23,
+            "medianAgeDays": 256.90421827546294,
+            "shortsShare": 0.52,
+            "medianDurationMin": 1
+          },
+          "videos": [
+            {
+              "id": "k_WgtpMK91I",
+              "title": "Liệu chúng ta có thể đào xuyên qua được trái đất ? #shorts",
+              "channel": "Koha Discovery",
+              "channelId": "UCtnIG6vdEJv5nzvr4cWzUaQ",
+              "subs": 1040000,
+              "views": 5211914,
+              "ageDays": 1392.4341372569445,
+              "duration": 60
+            },
+            {
+              "id": "vyqQtmp0H3I",
+              "title": "Đào hầm xuyên Trái Đất và cái kết kinh hoàng khi ném bom nguyên tử",
+              "channel": "Vùng Xám",
+              "channelId": "UCB1SglahU0Llm9aFbmdFPjw",
+              "subs": 4860,
+              "views": 3069768,
+              "ageDays": 256.90421827546294,
+              "duration": 76
+            },
+            {
+              "id": "Ihqk0O_W3EU",
+              "title": "Sẽ thế nào nếu có một hố đen bay ngang qua Trái đất? #khampha #khoahoc #space #universe #shorts",
+              "channel": "Master Explorer",
+              "channelId": "UCI6wH5NZVhRn2mteN3ucaXw",
+              "subs": 22300,
+              "views": 1771496,
+              "ageDays": 730.9032576273148,
+              "duration": 43
+            },
+            {
+              "id": "dCNhdPG06Xk",
+              "title": "NẾU BẠN NHẢY XUỐNG HỐ XUYÊN QUA TRÁI ĐẤT | 😨 (Bạn Biết Không) #facts #amzingfacts #thaukinhtrithuc",
+              "channel": "Thấu Kính Tri Thức",
+              "channelId": "UCWFzs2dVv0VhFys8DDOvtkQ",
+              "subs": 3010000,
+              "views": 1348024,
+              "ageDays": 671.6090793865741,
+              "duration": 43
+            },
+            {
+              "id": "hH_OWZ1iK-o",
+              "title": "Điều Gì Sẽ Xảy Ra Nếu Bạn Rơi Xuyên Qua Trái Đất Và Xuất Hiện Ở Phía Bên Kia",
+              "channel": "Soi Sáng",
+              "channelId": "UChQtq0f3T1peK2w4olNyWYw",
+              "subs": 4140000,
+              "views": 660881,
+              "ageDays": 2176.4874127199073,
+              "duration": 577
+            },
+            {
+              "id": "S88tyv0ERis",
+              "title": "Nếu Đào Xuyên Qua Trái Đất Và Nhảy Xuống, Bạn Sẽ Rơi Đến Đâu? 🌍😱",
+              "channel": "DU Facts",
+              "channelId": "UCV7b4iJ9uCgt4yQ5MEOfyKg",
+              "subs": 468000,
+              "views": 313624,
+              "ageDays": 90.59126688657408,
+              "duration": 40
+            },
+            {
+              "id": "RawhUFAkSsY",
+              "title": "Chuyện Gì Sẽ Xảy Ra Nếu Bạn Đào Xuyên Qua Trái Đất?#youtubeshorts",
+              "channel": "Chuột Tri Thức",
+              "channelId": "UCLgr1mbJO5Y4cDaxYyw9iaQ",
+              "subs": 88700,
+              "views": 160649,
+              "ageDays": 763.6258039236111,
+              "duration": 41
+            },
+            {
+              "id": "0SRljIQXZcc",
+              "title": "Chuyện gì xảy ra nếu bạn đào xuyên qua trái đất và nhảy xuống? #shorts",
+              "channel": "Chuột Tri Thức",
+              "channelId": "UCLgr1mbJO5Y4cDaxYyw9iaQ",
+              "subs": 88700,
+              "views": 141272,
+              "ageDays": 461.96807244212965,
+              "duration": 47
+            },
+            {
+              "id": "dxTII86C9U8",
+              "title": "TÔI BẮT GẶP SIÊU QUÁI VẬT KHI KHOAN SÂU 9999M VÀO LÕI TRÁI ĐẤT 2 | DRILL TO THE EARTH'S CORE ROBLOX",
+              "channel": "BEDY BÁO ",
+              "channelId": "UCEABC-f8BYqeMoOS0gWqZPg",
+              "subs": 144000,
+              "views": 62649,
+              "ageDays": 171.63248216435184,
+              "duration": 1722
+            },
+            {
+              "id": "KRyeIXQXAwM",
+              "title": "Thử Thách Đào 100Km Xuống Lòng Đất | Drill to Earth's Core Roblox",
+              "channel": "Hana",
+              "channelId": "UCK4VQ3flvxp7G8LPX8mOhtA",
+              "subs": 101000,
+              "views": 62635,
+              "ageDays": 45.65384790509259,
+              "duration": 966
+            },
+            {
+              "id": "SlV-H9flaG4",
+              "title": "Liệu chúng ta có thể đào xuyên qua trái đất ? #smileybiettuot #shorts",
+              "channel": "Anh Tinh Tường",
+              "channelId": "UCZ592juxdsuBFzRGlYJJBqA",
+              "subs": 140000,
+              "views": 49588,
+              "ageDays": 862.8848085532408,
+              "duration": 61
+            },
+            {
+              "id": "0LlfDilvKNk",
+              "title": "Bạn có thể đào xuyên qua trái đất không?",
+              "channel": "Kính Lúp Kỹ Thuật ",
+              "channelId": "UCLqOK-JouutxVSYvDmHCHzg",
+              "subs": 24000,
+              "views": 29625,
+              "ageDays": 92.59527151620371,
+              "duration": 91
+            },
+            {
+              "id": "Q5cpDwyXkf0",
+              "title": "NẾU ĐÀO MỘT CÁI LỖ XUYÊN QUA TRÁI ĐẤT | 😨 (Bạn Biết Không) #facfs #amazingfacts #thaukinhtrithuc",
+              "channel": "Thấu Kính Tri Thức",
+              "channelId": "UCWFzs2dVv0VhFys8DDOvtkQ",
+              "subs": 3010000,
+              "views": 29415,
+              "ageDays": 278.6537668865741,
+              "duration": 37
+            },
+            {
+              "id": "JGjsVxEgBps",
+              "title": "VÌ SAO KHÔNG THỂ ĐÀO XUYÊN TÂM TRÁI ĐẤT?",
+              "channel": "BLV Hải Thanh Podcast",
+              "channelId": "UCzL7U9Vfv7kPl6FlojZthlg",
+              "subs": 19200,
+              "views": 26497,
+              "ageDays": 203.73131318287037,
+              "duration": 523
+            },
+            {
+              "id": "dVunH7pEPUI",
+              "title": "Nếu đào một cái hố xuyên qua Trái Đất rồi nhảy xuống sẽ thế nào ?",
+              "channel": "Bên ngoài Trái Đất",
+              "channelId": "UCj1uvRrEds0HqT80w1hh8uw",
+              "subs": 1530,
+              "views": 25253,
+              "ageDays": 9.52912568287037,
+              "duration": 56
+            },
+            {
+              "id": "tTbGZB9vcG0",
+              "title": "Nếu bạn đào xuyên qua Trái Đất",
+              "channel": "Bác sĩ NOS",
+              "channelId": "UCvQADjIlelQLgV4wB26Lb9A",
+              "subs": 10800,
+              "views": 21262,
+              "ageDays": 1,
+              "duration": 75
+            },
+            {
+              "id": "rK_wTx3PpJ8",
+              "title": "Bạn có thể đào xuyên qua trái đất hay không ? #kienthuc  #kienthucthuvi  #khoahoc  #doisong",
+              "channel": "Thế Giới Quanh Ta",
+              "channelId": "UC9U9BXdwppPsB5oyLCMzmIg",
+              "subs": 3750,
+              "views": 20739,
+              "ageDays": 637.4978641087963,
+              "duration": 40
+            },
+            {
+              "id": "BI0mPBB7sak",
+              "title": "ĐIỀU GÌ SẼ XẢY RA NẾU BẠN ĐÀO XUYÊN QUA TRÁI ĐẤT?",
+              "channel": "Giải Mã Khoa Học",
+              "channelId": "UCGnjYhXcQQa8bQpyd7-s59w",
+              "subs": 84400,
+              "views": 18944,
+              "ageDays": 113.51015577546296,
+              "duration": 29
+            },
+            {
+              "id": "9I_xeIw5Lvs",
+              "title": "Liệu chúng ta có thể đào xuyên qua trái đất | Thông Não",
+              "channel": "Thông Não",
+              "channelId": "UC-bgn5-zHwqSiMWp_6z0oxQ",
+              "subs": 842,
+              "views": 8868,
+              "ageDays": 1233.957343275463,
+              "duration": 50
+            },
+            {
+              "id": "DCRx00ev8Cg",
+              "title": "Nếu Đào Một Cái Hố Xuyên Qua Trái Đất Rồi Nhảy Xuống? #reviewphim #tintuc #phimhay",
+              "channel": "Ồ! RA LÀ VẬY",
+              "channelId": "UCJlcE0JDOf9eyVg3awR_FtA",
+              "subs": 425,
+              "views": 1308,
+              "ageDays": 47.5705840162037,
+              "duration": 104
+            },
+            {
+              "id": "r67LCS_0syo",
+              "title": "Nếu bạn đào một cái hố xuyên thẳng qua Trái Đất và nhảy xuống?",
+              "channel": "Mình Biết, Bạn Biết",
+              "channelId": "UCtm9KWJCgHK5MytNLyPS3rQ",
+              "subs": 24,
+              "views": 775,
+              "ageDays": 70.86252846064815,
+              "duration": 47
+            },
+            {
+              "id": "Ff3RacpU6YY",
+              "title": "Nếu đào một cái hố xuyên qua Trái Đất thì chuyện gì xảy ra?#Giaima60S",
+              "channel": "WADCAME - GIẢI MÃ 60S",
+              "channelId": "UCfKb-sGfecOeofMN1DDs71Q",
+              "subs": 56,
+              "views": 546,
+              "ageDays": 83.56032938657407,
+              "duration": 58
+            },
+            {
+              "id": "GibAvwmTWVg",
+              "title": "Điều Gì Xảy Ra Nếu Bạn Rơi Thẳng Xuyên Qua Tâm Trái Đất?",
+              "channel": "Nếu Điều Đó Xảy Ra?",
+              "channelId": "UCpxVKxf9d9iKVA8gXHR4BBA",
+              "subs": 6,
+              "views": 433,
+              "ageDays": 42.528940497685184,
+              "duration": 686
+            },
+            {
+              "id": "tsP2_HGQplA",
+              "title": "Tôi Đã Đào Xuyên Qua Trái Đất Trong Minecraft | Tí Channel",
+              "channel": "Tí Channel",
+              "channelId": "UCU44iSYP5gRCxaaRPmP7Elg",
+              "subs": 4,
+              "views": 98,
+              "ageDays": 302.6741141087963,
+              "duration": 937
+            },
+            {
+              "id": "PwXdDwEe8dY",
+              "title": "Nếu bạn đào xuyên qua trái đất và nhảy vào nó sẽ ra sao | Bí Ẩn Quanh Ta",
+              "channel": "Bí Ẩn Quanh Ta",
+              "channelId": "UCvi6sILXYbh7tLO5R0wsHuw",
+              "subs": 1570,
+              "views": 75,
+              "ageDays": 1043.909195127315,
+              "duration": 113
+            }
+          ]
+        }
+      ],
+      "metrics": {
+        "n": 25,
+        "medianViews": 29415,
+        "medianViewsPerDay": 210.3765996048903,
+        "recentStrong": 9,
+        "smallWins": 2,
+        "outlier": 0.775,
+        "bigShare": 0.16,
+        "channels": 23,
+        "medianAgeDays": 256.90421827546294,
+        "shortsShare": 0.52,
+        "medianDurationMin": 1
+      },
+      "score": 52
+    },
+    {
+      "id": "neu-con-nguoi-bien-mat",
+      "name": "nếu con người biến mất",
+      "seeds": [
+        "nếu con người biến mất"
+      ],
+      "suggestions": [
+        "nếu con người biến mất khỏi trái đất",
+        "nếu con người biến mất",
+        "sẽ ra sao nếu con người biến mất",
+        "điều gì sẽ xảy ra nếu con người biến mất"
+      ],
+      "queries": [
+        {
+          "q": "nếu con người biến mất",
+          "metrics": {
+            "n": 25,
+            "medianViews": 28397,
+            "medianViewsPerDay": 253.382682016462,
+            "recentStrong": 2,
+            "smallWins": 1,
+            "outlier": 1.0141785714285714,
+            "bigShare": 0.24,
+            "channels": 21,
+            "medianAgeDays": 574.5688593634259,
+            "shortsShare": 0.16,
+            "medianDurationMin": 9.383333333333333
+          },
+          "videos": [
+            {
+              "id": "XfM8VMpZ3Vk",
+              "title": "Điều Gì Sẽ Xảy Ra Nếu Con Người Ngủ Trong 1.000 Năm Rồi Thức Dậy",
+              "channel": "Soi Sáng",
+              "channelId": "UChQtq0f3T1peK2w4olNyWYw",
+              "subs": 4140000,
+              "views": 6726751,
+              "ageDays": 2263.445560752315,
+              "duration": 509
+            },
+            {
+              "id": "MfPWl3pDBi0",
+              "title": "10 Phút Sau Khi Khủng Long Biến Mất - Điều Gì Đã Xảy Ra?",
+              "channel": "Soi Sáng",
+              "channelId": "UChQtq0f3T1peK2w4olNyWYw",
+              "subs": 4140000,
+              "views": 5246268,
+              "ageDays": 2230.5291602893517,
+              "duration": 553
+            },
+            {
+              "id": "tG4OlU-OsWQ",
+              "title": "Giả thuyết nếu con người biến mất khỏi Trái Đất trong 100 năm #vutru #hanhtinh #khonggian",
+              "channel": "Mình Là Nguyên ",
+              "channelId": "UConzHPIPedm-FhL8rlCHQoQ",
+              "subs": 342000,
+              "views": 2183516,
+              "ageDays": 954.8472737152778,
+              "duration": 37
+            },
+            {
+              "id": "Cm9UMzAZt5Y",
+              "title": "Số Phận Của Trái Đất Sẽ Ra Sao Khi Con Người Đột Nhiên Biến Mất",
+              "channel": "Khám Phá TV",
+              "channelId": "UC-ip3BC1bL16VCXE2T-1tqw",
+              "subs": 798000,
+              "views": 2064436,
+              "ageDays": 3447.709993622685,
+              "duration": 625
+            },
+            {
+              "id": "SyJNy4nEVg8",
+              "title": "NẾU CON NGƯỜI BIẾN MẤT | 😨 (Bạn Biết Không) #facts #amzingfacts #thaukinhtrithuc",
+              "channel": "Thấu Kính Tri Thức",
+              "channelId": "UCWFzs2dVv0VhFys8DDOvtkQ",
+              "subs": 3010000,
+              "views": 1111408,
+              "ageDays": 637.862296863426,
+              "duration": 49
+            },
+            {
+              "id": "I5DSsVKl8rw",
+              "title": "Điều gì sẽ xảy ra nếu loài người biến mất khỏi Trái Đất? | Góc Kỳ Lạ.#animation #hoathinh",
+              "channel": "Vũ Shorts",
+              "channelId": "UClV65OGv4F2LPr3Oep2mlkw",
+              "subs": 24200,
+              "views": 885281,
+              "ageDays": 386.90397510416665,
+              "duration": 82
+            },
+            {
+              "id": "R0UE11KkuwE",
+              "title": "Nếu tuyệt chủng: Dấu vết hàng tỷ năm sau của con người sẽ còn lại gì? | Khoa Học và Khám Phá",
+              "channel": "Khoa Học và Khám Phá",
+              "channelId": "UCD3eFIEcYHbthb1p0WCkqBQ",
+              "subs": 129000,
+              "views": 287025,
+              "ageDays": 1132.772759826389,
+              "duration": 12809
+            },
+            {
+              "id": "Y5-cFiWCrYc",
+              "title": "Nếu tuyệt chủng: Dấu vết sau hàng tỷ năm của con người sẽ còn lại gì? |  Khoa học và Khám phá",
+              "channel": "Khoa Học và Khám Phá",
+              "channelId": "UCD3eFIEcYHbthb1p0WCkqBQ",
+              "subs": 129000,
+              "views": 200360,
+              "ageDays": 1697.5706880555556,
+              "duration": 729
+            },
+            {
+              "id": "aUTK3NHCyoA",
+              "title": "Điều Gì Sẽ Xảy Ra Nếu Lực Hấp Dẫn Biến Mất Trong 1 Giây",
+              "channel": "Soi Sáng",
+              "channelId": "UChQtq0f3T1peK2w4olNyWYw",
+              "subs": 4140000,
+              "views": 186622,
+              "ageDays": 2224.445861678241,
+              "duration": 425
+            },
+            {
+              "id": "fTZvAQt1alE",
+              "title": "Nếu 1 ngày con người biến mất khỏi trái đất, điều gì sẽ xảy ra? #69news #xuhuong #shorts",
+              "channel": "69 News",
+              "channelId": "UC8eX1kl1uU7Z4yp-noGRMFw",
+              "subs": 55300,
+              "views": 182161,
+              "ageDays": 574.5688593634259,
+              "duration": 29
+            },
+            {
+              "id": "LRSIhHIiVTk",
+              "title": "Ước Cả Thế Giới Biến Mất... Và Đây Là CÁI NGU!",
+              "channel": "VFacts",
+              "channelId": "UCf6gW1swSLhhsSQaOGNcM5w",
+              "subs": 1560000,
+              "views": 165533,
+              "ageDays": 330.6125399189815,
+              "duration": 925
+            },
+            {
+              "id": "_t8b58JMODo",
+              "title": "Siêu Tổng Hợp Kịch Bản Tận Thế #2: Con Người Biến Mất!",
+              "channel": "VFacts",
+              "channelId": "UCf6gW1swSLhhsSQaOGNcM5w",
+              "subs": 1560000,
+              "views": 124630,
+              "ageDays": 89.60255149305556,
+              "duration": 3514
+            },
+            {
+              "id": "wvzp11lm6Nw",
+              "title": "Trái Đất Sẽ Ra Sao Khi Loài Người Biến Mất?",
+              "channel": "Ngủ Cùng Tri Thức",
+              "channelId": "UCYhsPa3j5sHM-3IJZPvK_BQ",
+              "subs": 28000,
+              "views": 28397,
+              "ageDays": 427.5076903819444,
+              "duration": 5381
+            },
+            {
+              "id": "Ea0jGqOQEw8",
+              "title": "Nếu Con Người Đột Nhiên Biến Mất, Trái Đất Sẽ Ra Sao?",
+              "channel": "Ant New",
+              "channelId": "UCBczEKUpvCTFN_j6OQC-wtg",
+              "subs": 202000,
+              "views": 25149,
+              "ageDays": 1055.8624820486111,
+              "duration": 58
+            },
+            {
+              "id": "wp3S7w1EZDA",
+              "title": "Nếu Con Người Đột Nhiên Biến Mất Thì Trái Đất Sẽ Ra Sao? | Củ Đậu Story",
+              "channel": "Củ Đậu Story",
+              "channelId": "UCsS1Al-e2iducgGv6MjpsNA",
+              "subs": 767000,
+              "views": 15535,
+              "ageDays": 1259.8696926967593,
+              "duration": 563
+            },
+            {
+              "id": "LVKB2uFDlV8",
+              "title": "Chuyện Gì Sẽ Xảy Ra Nếu Loài Người Biến Mất Trên Trái Đất?",
+              "channel": "CD Media - Khám Phá",
+              "channelId": "UCi_fjI2-_8eZ2XgSAU5gWXQ",
+              "subs": 675000,
+              "views": 10745,
+              "ageDays": 1992.9414056597222,
+              "duration": 593
+            },
+            {
+              "id": "nuluQuNADYg",
+              "title": "NẾU CON NGƯỜI BIẾN MẤT … CON GÌ SẼ THỐNG TRỊ TRÁI ĐẤT?",
+              "channel": "BLV Hải Thanh Plus",
+              "channelId": "UCSXcwF2nkoZZv7NU7Mc4UCQ",
+              "subs": 113000,
+              "views": 9785,
+              "ageDays": 719.5682575115741,
+              "duration": 558
+            },
+            {
+              "id": "BNE3YkFvU8o",
+              "title": "Nếu Tất Cả Đàn Ông Biến Mất, Chỉ Còn Bạn?",
+              "channel": "Giáo Sư Bút",
+              "channelId": "UCwQATWlHZfbVVrmjlTPb5Og",
+              "subs": 7860,
+              "views": 9390,
+              "ageDays": 8.595931122685185,
+              "duration": 861
+            },
+            {
+              "id": "VNJZe2pZwYQ",
+              "title": "Nếu loài người biến mất, thứ gì trên Trái Đất TỒN TẠI VĨNH VIỄN?",
+              "channel": "So Tất Tần Tật",
+              "channelId": "UC5eRFAOt-Dftkh_SkJbcHjQ",
+              "subs": 51,
+              "views": 7571,
+              "ageDays": 66.94541028935186,
+              "duration": 74
+            },
+            {
+              "id": "lLtArclCH7A",
+              "title": "Rượu Độc Với Con Vật - Sao Con Người Lại Uống Được?",
+              "channel": "Vẽ Vời",
+              "channelId": "UCj72LlYCh88PdkFs3p5PMeg",
+              "subs": 15500,
+              "views": 7132,
+              "ageDays": 1,
+              "duration": 1586
+            },
+            {
+              "id": "b36C4gvUZgA",
+              "title": "Nếu TIẾN HÓA Là Thật, Sao KHỈ Vẫn Còn Là KHỈ?",
+              "channel": "Nguệch Ngoạc",
+              "channelId": "UCZ9se6MSYm9z93kW0Fl0bJA",
+              "subs": 6480,
+              "views": 5090,
+              "ageDays": 1,
+              "duration": 1233
+            },
+            {
+              "id": "Ck5AUkEQDU0",
+              "title": "Nếu Loài Người Biến Mất Ngay Ngày Mai, Trái Đất Sẽ Ra Sao?",
+              "channel": "Đen Bí Ẩn ",
+              "channelId": "UCinwyiimNWxnKq-EkodPrIg",
+              "subs": 27,
+              "views": 3105,
+              "ageDays": 87.90383621527778,
+              "duration": 1341
+            },
+            {
+              "id": "29Uieebzvkg",
+              "title": "10.000 Năm Sau Khi Loài Người Biến Mất Trái Đất Trong Như Thế Nào | Vũ Trụ Thú Vị",
+              "channel": "Vũ Trụ Thú Vị",
+              "channelId": "UC8d6oWSpIE2FLj7ie7XOPzA",
+              "subs": 1720,
+              "views": 2735,
+              "ageDays": 546.4352019560185,
+              "duration": 445
+            },
+            {
+              "id": "MHkPyWvJ53E",
+              "title": "Nếu Con Người Biến Mất, Trái Đất Sẽ Thay Đổi Thế Nào?",
+              "channel": "Mê Khoa Học",
+              "channelId": "UCoEuW9Z7wr-A81BWSWDmaWQ",
+              "subs": 112,
+              "views": 323,
+              "ageDays": 30.048326956018517,
+              "duration": 1530
+            },
+            {
+              "id": "OySl0N2enM4",
+              "title": "Nếu con người biến mất Trái Đất sẽ như nào?",
+              "channel": "Khám Phá Cùng Dinh",
+              "channelId": "UCfy0YHv3UeXrTm2ur3CQ0aA",
+              "subs": 46,
+              "views": 31,
+              "ageDays": 82.47674130787037,
+              "duration": 292
+            }
+          ]
+        }
+      ],
+      "metrics": {
+        "n": 25,
+        "medianViews": 28397,
+        "medianViewsPerDay": 253.382682016462,
+        "recentStrong": 2,
+        "smallWins": 1,
+        "outlier": 1.0141785714285714,
+        "bigShare": 0.24,
+        "channels": 21,
+        "medianAgeDays": 574.5688593634259,
+        "shortsShare": 0.16,
+        "medianDurationMin": 9.383333333333333
+      },
+      "score": 51
+    },
+    {
+      "id": "ngoi-sao-lon-nhat-vu-tru",
+      "name": "ngôi sao lớn nhất vũ trụ",
+      "seeds": [
+        "ngôi sao lớn nhất vũ trụ"
+      ],
+      "suggestions": [
+        "ngôi sao lớn nhất vũ trụ",
+        "ngôi sao lớn nhất vũ trụ là ngôi sao nào",
+        "ngôi sao lớn nhất trong vũ trụ",
+        "những ngôi sao lớn nhất vũ trụ",
+        "top 10 ngôi sao lớn nhất vũ trụ",
+        "các ngôi sao lớn nhất trong vũ trụ",
+        "ngôi sao nào lớn nhất trong vũ trụ"
+      ],
+      "queries": [
+        {
+          "q": "ngôi sao lớn nhất vũ trụ",
+          "metrics": {
+            "n": 25,
+            "medianViews": 109195,
+            "medianViewsPerDay": 124.99305059417507,
+            "recentStrong": 3,
+            "smallWins": 2,
+            "outlier": 0.9101801801801802,
+            "bigShare": 0.16,
+            "channels": 17,
+            "medianAgeDays": 733.9249920949075,
+            "shortsShare": 0.24,
+            "medianDurationMin": 9.5
+          },
+          "videos": [
+            {
+              "id": "c1Y_i9IJFbo",
+              "title": "Kích Thước Dao Động Của Các Hành Tinh, Ngôi Sao Và Thiên Hà",
+              "channel": "Soi Sáng",
+              "channelId": "UChQtq0f3T1peK2w4olNyWYw",
+              "subs": 4140000,
+              "views": 3830306,
+              "ageDays": 2369.445721261574,
+              "duration": 694
+            },
+            {
+              "id": "H-SJrUuLm0k",
+              "title": "Có Một Ngôi Sao Nặng Hơn Cả Hệ Mặt Trời",
+              "channel": "Soi Sáng",
+              "channelId": "UChQtq0f3T1peK2w4olNyWYw",
+              "subs": 4140000,
+              "views": 2123017,
+              "ageDays": 2170.5291934837965,
+              "duration": 535
+            },
+            {
+              "id": "fCzfg2tHgss",
+              "title": "Ngôi sao khổng lồ nhất vũ trụ😱",
+              "channel": "5 Phút Biết Tuốt",
+              "channelId": "UC2No5mNzR-ec0UnIgSKthLA",
+              "subs": 172000,
+              "views": 2036336,
+              "ageDays": 1101.643846261574,
+              "duration": 37
+            },
+            {
+              "id": "r_4amG0aN70",
+              "title": "Hành tinh LỚN NHẤT Vũ trụ 🤯🤯 #vutru #space #cothebanchuabiet #khampha #vutrubian #planet",
+              "channel": "Vũ Trụ Bí Ẩn",
+              "channelId": "UCvlj0OTVYz-wdo5F8SIbjVQ",
+              "subs": 144000,
+              "views": 1644378,
+              "ageDays": 675.9247143171297,
+              "duration": 39
+            },
+            {
+              "id": "4N6d-8OMDpA",
+              "title": "Đâu mới thực sự là ngôi sao lớn nhất vũ trụ? - Thư Viện Thiên Văn",
+              "channel": "Thư Viện Thiên Văn",
+              "channelId": "UCGgHGWc9DKERMs3TeUH8Rmw",
+              "subs": 265000,
+              "views": 736145,
+              "ageDays": 3580.177399502315,
+              "duration": 661
+            },
+            {
+              "id": "EkvtPD4NoW0",
+              "title": "Ngôi Sao Này To Gấp 2000 Lần Mặt Trời | Những Ngôi Sao To Nhất Vũ Trụ",
+              "channel": "Vũ Trụ Bí Ẩn",
+              "channelId": "UCvlj0OTVYz-wdo5F8SIbjVQ",
+              "subs": 144000,
+              "views": 463832,
+              "ageDays": 733.9249920949075,
+              "duration": 668
+            },
+            {
+              "id": "-eyAfrnAgP4",
+              "title": "Những ngôi sao bí ẩn bậc nhất của Vũ trụ [Replay] | Khoa học vũ trụ - Top thú vị |",
+              "channel": "Top Thú vị",
+              "channelId": "UCJKgnlsVNeor0CEHvjpjiLg",
+              "subs": 387000,
+              "views": 283906,
+              "ageDays": 2241.5707675578706,
+              "duration": 2218
+            },
+            {
+              "id": "sEHJ5bTaNVQ",
+              "title": "Các Nhà Khoa Học Tìm Thấy Hành Tinh Lớn Nhất Trong Vũ Trụ",
+              "channel": "Soi Sáng",
+              "channelId": "UChQtq0f3T1peK2w4olNyWYw",
+              "subs": 4140000,
+              "views": 223913,
+              "ageDays": 1484.9040314467593,
+              "duration": 527
+            },
+            {
+              "id": "a6Osq5guvuk",
+              "title": "Các Thiên Thể Trong Vũ Trụ Lớn Đến Mức Nào?",
+              "channel": "Top Thú vị",
+              "channelId": "UCJKgnlsVNeor0CEHvjpjiLg",
+              "subs": 387000,
+              "views": 199740,
+              "ageDays": 98.49773515046296,
+              "duration": 716
+            },
+            {
+              "id": "7Jopbr2cveo",
+              "title": "Hành trình khám phá những Siêu Sao khổng lồ trong Vũ trụ | Top thú vị |",
+              "channel": "Top Thú vị",
+              "channelId": "UCJKgnlsVNeor0CEHvjpjiLg",
+              "subs": 387000,
+              "views": 124362,
+              "ageDays": 1480.5500499652778,
+              "duration": 736
+            },
+            {
+              "id": "fdY31IflaoU",
+              "title": "Ngôi sao lớn nhất 💀🔥 - Phát hiện năm 1860 #vutru #5phutmoingay  #bietthemchut #anime #traidat #edit",
+              "channel": "Biết một chút",
+              "channelId": "UC0sdync0POlFwxt7hxaxvrQ",
+              "subs": 23800,
+              "views": 117213,
+              "ageDays": 523.5069712615741,
+              "duration": 23
+            },
+            {
+              "id": "omvNb8A1Kgw",
+              "title": "Ngôi sao R136A1 sáng nhất và nặng nhất vũ trụ | Khoa học vũ trụ - Top thú vị |",
+              "channel": "Top Thú vị",
+              "channelId": "UCJKgnlsVNeor0CEHvjpjiLg",
+              "subs": 387000,
+              "views": 114576,
+              "ageDays": 2380.5707559837965,
+              "duration": 706
+            },
+            {
+              "id": "7s2TOFWjNJo",
+              "title": "NGÔI SAO LỚN NHẤT VŨ TRỤ !!!",
+              "channel": "Hà Chưa Biết",
+              "channelId": "UC3IxZEcdgsakWz2W5BCHqoA",
+              "subs": 2110,
+              "views": 109195,
+              "ageDays": 873.6085684837963,
+              "duration": 45
+            },
+            {
+              "id": "IUwarIU4fDU",
+              "title": "Ngôi Sao Hố Đen: Thứ Mạnh Nhất Vũ Trụ",
+              "channel": "Soi Sáng",
+              "channelId": "UChQtq0f3T1peK2w4olNyWYw",
+              "subs": 4140000,
+              "views": 90321,
+              "ageDays": 1234.5290314467593,
+              "duration": 491
+            },
+            {
+              "id": "thxn-aGvu7U",
+              "title": "Ngôi Sao già nhất Vũ Trụ từng được phát hiện ? | Top thú vị |",
+              "channel": "Top Thú vị",
+              "channelId": "UCJKgnlsVNeor0CEHvjpjiLg",
+              "subs": 387000,
+              "views": 34929,
+              "ageDays": 1479.5499689467592,
+              "duration": 570
+            },
+            {
+              "id": "reSu-aVLLrM",
+              "title": "Ngôi sao nào lớn nhất vũ trụ!",
+              "channel": "Đại Chiến Vũ Trụ",
+              "channelId": "UCh_k3g3Djsvkc5Fnu43H7Pg",
+              "subs": 81300,
+              "views": 29228,
+              "ageDays": 11.901149502314814,
+              "duration": 21
+            },
+            {
+              "id": "ZlvGhU53buM",
+              "title": "Những Ngôi Sao Lớn Nhất Đã Được Biết Đến",
+              "channel": "Vũ Trụ Kiến Thức",
+              "channelId": "UC0zld1f8gPnicI21M5_T35Q",
+              "subs": 1360,
+              "views": 24532,
+              "ageDays": 353.5708370023148,
+              "duration": 1031
+            },
+            {
+              "id": "KzNljJdsk1g",
+              "title": "10 ngôi sao lớn nhất vũ trụ (p.3) #vutru #space",
+              "channel": "Bí ẩn Vũ Trụ ",
+              "channelId": "UCGEVOmRo4Zqs1NbMHmarkig",
+              "subs": 1590,
+              "views": 16389,
+              "ageDays": 160.01272357638888,
+              "duration": 17
+            },
+            {
+              "id": "WqcXXXmO8Mo",
+              "title": "Đâu là ngôi sao lớn nhất trong Vũ Trụ | Kiến Thức Khoa Học |",
+              "channel": "Kiến Thức Khoa Học",
+              "channelId": "UCZe3ENWy3lYHKSKcti2Reiw",
+              "subs": 25700,
+              "views": 13861,
+              "ageDays": 554.5702698726852,
+              "duration": 493
+            },
+            {
+              "id": "hx6tU7pOSo0",
+              "title": "Hành Tinh Lớn Nhất Từng Được Phát Hiện Có Kích Thước Đáng Sợ Đến Mức Nào?",
+              "channel": "Thư Viện Vũ Trụ",
+              "channelId": "UC9dxdhuurDx9Qychs9i2ITQ",
+              "subs": 5160,
+              "views": 11464,
+              "ageDays": 115.44583700231482,
+              "duration": 3169
+            },
+            {
+              "id": "qk74RoYcMDw",
+              "title": "Ngôi Sao Lớn Nhất Vũ Trụ Lớn Đến Mức Nào?",
+              "channel": "Hành Trình Giả Thuyết",
+              "channelId": "UCXLS35fZ3y8tf-cWdXMZOOg",
+              "subs": 11100,
+              "views": 10103,
+              "ageDays": 58.77592959490741,
+              "duration": 1417
+            },
+            {
+              "id": "QBBmmnY53Gk",
+              "title": "Kích Thước Đáng Sợ Của Ngôi Sao Lớn Nhất Trong Vũ Trụ",
+              "channel": "Vũ Trụ Tĩnh Lặng",
+              "channelId": "UCpRjpA9t5GYvpw9Orl6K9dg",
+              "subs": 3850,
+              "views": 6590,
+              "ageDays": 63.497908761574074,
+              "duration": 6589
+            },
+            {
+              "id": "NVwmNMSmt4I",
+              "title": "TOP 10 NGÔI SAO LỚN NHẤT VŨ TRỤ (2022 UPDATE) | TOP CHANNEL",
+              "channel": "T.O.P CHANNEL",
+              "channelId": "UCP5XxTdSu6yhDtf5B9bFzZQ",
+              "subs": 1380,
+              "views": 2780,
+              "ageDays": 1760.5534411689814,
+              "duration": 421
+            },
+            {
+              "id": "mJz-f4M45yc",
+              "title": "Ngôi Sao Lớn Nhất Vũ Trụ To Đến Mức Nào?",
+              "channel": "Khoa Học Kể Chuyện",
+              "channelId": "UCGM_FuMoBpcv1S6c0qSKKgA",
+              "subs": 216,
+              "views": 345,
+              "ageDays": 12.570790706018519,
+              "duration": 344
+            },
+            {
+              "id": "MUS7YoxElKE",
+              "title": "Top 10 ngôi sao lớn nhất vũ trụ: Trái Đất nhỏ bé đến mức nào?",
+              "channel": "Bách Khoa Cuộc Sống",
+              "channelId": "UCmPpL2yHjVcYkiUEDTZNRTg",
+              "subs": 3790,
+              "views": 142,
+              "ageDays": 368.4989735763889,
+              "duration": 773
+            }
+          ]
+        }
+      ],
+      "metrics": {
+        "n": 25,
+        "medianViews": 109195,
+        "medianViewsPerDay": 124.99305059417507,
+        "recentStrong": 3,
+        "smallWins": 2,
+        "outlier": 0.9101801801801802,
+        "bigShare": 0.16,
+        "channels": 17,
+        "medianAgeDays": 733.9249920949075,
+        "shortsShare": 0.24,
+        "medianDurationMin": 9.5
+      },
+      "score": 51
+    },
+    {
+      "id": "sinh-vat-dau-tien-tren-trai-dat",
+      "name": "sinh vật đầu tiên trên trái đất",
+      "seeds": [
+        "sinh vật đầu tiên trên trái đất"
+      ],
+      "suggestions": [
+        "sinh vật đầu tiên trên trái đất",
+        "những sinh vật đầu tiên trên trái đất"
+      ],
+      "queries": [
+        {
+          "q": "sinh vật đầu tiên trên trái đất",
+          "metrics": {
+            "n": 25,
+            "medianViews": 11022,
+            "medianViewsPerDay": 81.80217702200062,
+            "recentStrong": 1,
+            "smallWins": 3,
+            "outlier": 0.7117955223880597,
+            "bigShare": 0.16,
+            "channels": 23,
+            "medianAgeDays": 321.7373998148148,
+            "shortsShare": 0.24,
+            "medianDurationMin": 14.483333333333333
+          },
+          "videos": [
+            {
+              "id": "mpMZe0AX6UA",
+              "title": "Tóm tắt 12 Kỷ Địa Chất trong 145 PHÚT - Liên Đại Hiển Sinh Phanerozoic | MÁY THỜI GIAN",
+              "channel": "Máy Thời Gian",
+              "channelId": "UCfUNtprzTMzILVkch-qtjLw",
+              "subs": 41000,
+              "views": 2632970,
+              "ageDays": 817.6041127777778,
+              "duration": 8752
+            },
+            {
+              "id": "nla_S6k23os",
+              "title": "caocuongvu | Loài vật đầu tiên có mặt trên Trái Đất | Sự Thật Lạ Lùng Bạn Chưa Bao Giờ Biết #shorts",
+              "channel": "caocuongvu",
+              "channelId": "UC_Dy8fg-yBhfxWYbTbz9eBg",
+              "subs": 1070000,
+              "views": 2034178,
+              "ageDays": 1392.5704437962963,
+              "duration": 59
+            },
+            {
+              "id": "8zkPMSwHOQ4",
+              "title": "Lịch sử Trái đất qua cuộc sống của sinh vật lâu đời nhất của nó",
+              "channel": "Soi Sáng",
+              "channelId": "UChQtq0f3T1peK2w4olNyWYw",
+              "subs": 4140000,
+              "views": 1505342,
+              "ageDays": 2596.5292169444447,
+              "duration": 747
+            },
+            {
+              "id": "pjPiI4RoeAk",
+              "title": "Tổ Tiên Của Tất Cả Sinh Vật Trên Trái Đất 🌎",
+              "channel": "Davo's Lingo",
+              "channelId": "UCnY3uM9n8R_4kQVfHXF83WQ",
+              "subs": 1340000,
+              "views": 953806,
+              "ageDays": 894.6120641666666,
+              "duration": 43
+            },
+            {
+              "id": "_l4Q1zEb1dM",
+              "title": "Loài người tiến hóa từ cá ? Sự thực đằng sau làm bạn bất ngờ !",
+              "channel": "Ngọc Vy - Khám Phá",
+              "channelId": "UC36UZZch5gduJSOM73HVwvw",
+              "subs": 1370,
+              "views": 237764,
+              "ageDays": 721.6788118518518,
+              "duration": 198
+            },
+            {
+              "id": "OXsu47oPflQ",
+              "title": "Nguồn gốc của sự sống trên Trái đất đến từ đâu? | Khoa học vũ trụ - Top thú vị |",
+              "channel": "Top Thú vị",
+              "channelId": "UCJKgnlsVNeor0CEHvjpjiLg",
+              "subs": 387000,
+              "views": 185480,
+              "ageDays": 897.5705711111111,
+              "duration": 920
+            },
+            {
+              "id": "ulLHt5F6TxQ",
+              "title": "Loài Người Đầu Tiên Trên Trái Đất Đã Bị Người Ngoài Hành Tinh Điều Khiển Suốt Hàng Trăm Nghìn Năm",
+              "channel": "CD Media - Khám Phá",
+              "channelId": "UCi_fjI2-_8eZ2XgSAU5gWXQ",
+              "subs": 675000,
+              "views": 118437,
+              "ageDays": 1703.945547962963,
+              "duration": 869
+            },
+            {
+              "id": "3-5n2Y2uO9I",
+              "title": "100 Phút Giải Thích Về Nguồn Gốc Sự Sống Trên Trái Đất",
+              "channel": "Ngủ Cùng Tri Thức",
+              "channelId": "UCYhsPa3j5sHM-3IJZPvK_BQ",
+              "subs": 28000,
+              "views": 100395,
+              "ageDays": 425.508372037037,
+              "duration": 5720
+            },
+            {
+              "id": "zMG9TVFgWWQ",
+              "title": "TOÀN DÂN SINH TỒN SA MẠC: Người Khác Chật Vật Cầu Sinh, Ta Sở Hữu Cả Khu Rừng! | Tập 1-5",
+              "channel": "Kẻ Kể Mộng",
+              "channelId": "UCmtOgelDjdN3GkpxU1dRuZg",
+              "subs": 2840,
+              "views": 39071,
+              "ageDays": 1,
+              "duration": 18397
+            },
+            {
+              "id": "jWv4x3iiBFw",
+              "title": "Kỷ Trias - Những con khủng long đầu tiên trên Trái Đất",
+              "channel": "Tri Thức Việt",
+              "channelId": "UC9C33MzaZMF1tadF4zTXliQ",
+              "subs": 69300,
+              "views": 14280,
+              "ageDays": 438.57084888888886,
+              "duration": 879
+            },
+            {
+              "id": "6SA8g0XFEnU",
+              "title": "Loài động vật đầu tiên trên Trái Đất cuối cùng đã được tìm thấy",
+              "channel": "Soi Sáng",
+              "channelId": "UChQtq0f3T1peK2w4olNyWYw",
+              "subs": 4140000,
+              "views": 13568,
+              "ageDays": 409.9041706481481,
+              "duration": 548
+            },
+            {
+              "id": "2oTf6FKNOeM",
+              "title": "Sự Sống Đầu Tiên Trên Trái Đất Đã Xuất Hiện Như Thế Nào?| Khám Phá Khoa Học Vũ Trụ. #khamphavutru",
+              "channel": "HÓA RA LÀ VẬY",
+              "channelId": "UCGGYlyrxZlPb0cKeVqrWiJA",
+              "subs": 921,
+              "views": 12714,
+              "ageDays": 185.52199472222222,
+              "duration": 1317
+            },
+            {
+              "id": "jBr0CgStb1I",
+              "title": "Xuyên không vào thế giới sương mù Từ tay trắng thành đại lão top 1 thế giới | Full",
+              "channel": "vivi review",
+              "channelId": "UCHYO_JPJAfE4zgFzTastr6Q",
+              "subs": 480,
+              "views": 11022,
+              "ageDays": 1,
+              "duration": 13141
+            },
+            {
+              "id": "b36C4gvUZgA",
+              "title": "Nếu TIẾN HÓA Là Thật, Sao KHỈ Vẫn Còn Là KHỈ?",
+              "channel": "Nguệch Ngoạc",
+              "channelId": "UCZ9se6MSYm9z93kW0Fl0bJA",
+              "subs": 6480,
+              "views": 5090,
+              "ageDays": 1,
+              "duration": 1233
+            },
+            {
+              "id": "KKYa3w81tgk",
+              "title": "Sự Sống Đầu Tiên Trên Trái Đất Xuất Hiện Như Thế Nào?",
+              "channel": "Kênh Khám Phá",
+              "channelId": "UCiSwnW7jMYiwIdOs1sqchnQ",
+              "subs": 207,
+              "views": 4310,
+              "ageDays": 14.782434537037037,
+              "duration": 795
+            },
+            {
+              "id": "eNlyNYlLDvo",
+              "title": "AI LÀ NGƯỜI ĐẦU TIÊN TRÊN TRÁI ĐẤT?",
+              "channel": "BLV Hải Thanh Podcast",
+              "channelId": "UCzL7U9Vfv7kPl6FlojZthlg",
+              "subs": 19200,
+              "views": 3679,
+              "ageDays": 321.7373998148148,
+              "duration": 507
+            },
+            {
+              "id": "n82RiDc4YjU",
+              "title": "Sự Sống Đầu Tiên Trên Trái Đất Đến Từ Đâu?",
+              "channel": "Hành Trình Giả Thuyết",
+              "channelId": "UCXLS35fZ3y8tf-cWdXMZOOg",
+              "subs": 11100,
+              "views": 3021,
+              "ageDays": 128.73014287037037,
+              "duration": 1914
+            },
+            {
+              "id": "6jyM9v8rjhI",
+              "title": "Loài vật đầu tiên xuất hiện trên Trái Đất",
+              "channel": "Khoa Học và Khám Phá",
+              "channelId": "UCD3eFIEcYHbthb1p0WCkqBQ",
+              "subs": 129000,
+              "views": 2733,
+              "ageDays": 139.35037435185185,
+              "duration": 2168
+            },
+            {
+              "id": "03CTiwr00Nk",
+              "title": "Quá trình hình thành sự sống trên Trái Đất qua các thời kỳ 🌍",
+              "channel": "Khám Phá Tri Thức Mỗi Ngày",
+              "channelId": "UCDI5w9YGEBUBjRUFnrNwknQ",
+              "subs": 257,
+              "views": 2530,
+              "ageDays": 614.681346574074,
+              "duration": 1239
+            },
+            {
+              "id": "Kn1r8ZtVpec",
+              "title": "    Sinh Vật Đầu Tiên Trên Trái Đất Là Gì? @Khoahọcviễntưởng-v6r ",
+              "channel": "Khoa học viễn tưởng",
+              "channelId": "UCgF58tb18WpUPo9WJR-XXvQ",
+              "subs": 80,
+              "views": 1765,
+              "ageDays": 14.692226203703704,
+              "duration": 43
+            },
+            {
+              "id": "-IF5bwILvNo",
+              "title": "Sinh Vật Đầu Tiên Trên Trái Đất Là Gì? 3 Manh Mối #shorts",
+              "channel": "Kênh Khám Phá",
+              "channelId": "UCiSwnW7jMYiwIdOs1sqchnQ",
+              "subs": 207,
+              "views": 1202,
+              "ageDays": 14.693985462962964,
+              "duration": 55
+            },
+            {
+              "id": "hUS81M1aBbw",
+              "title": "Sự sống trên Trái Đất bắt đầu được hình thành và tiến hóa như thế nào",
+              "channel": "Trái Đất Tiền Sử",
+              "channelId": "UCnVN6qxBfDCJ3RDeBiimb8A",
+              "subs": 1680,
+              "views": 562,
+              "ageDays": 251.90425166666665,
+              "duration": 1099
+            },
+            {
+              "id": "4PZdAvaQseI",
+              "title": "Sinh vật đầu tiên trên trái đất 🌍",
+              "channel": "Top huế",
+              "channelId": "UCQk6Hy9bwaHY9Ll8yZGX65g",
+              "subs": 76,
+              "views": 241,
+              "ageDays": 133.50236509259258,
+              "duration": 32
+            },
+            {
+              "id": "G5ug2R4_VHU",
+              "title": "Sinh vật đầu tiên trên Trái Đất vốn bất tử - Vậy tại sao chúng ta phải chết?",
+              "channel": "Quyền Nói Khoa Học",
+              "channelId": "UCoOGsiH30e5MMy9maJzd83A",
+              "subs": 152,
+              "views": 96,
+              "ageDays": 127.57671694444444,
+              "duration": 206
+            },
+            {
+              "id": "Zu6fmOTdte8",
+              "title": "Sinh vật đầu tiên xuất hiện trên trái đất",
+              "channel": "Thế Giới Mới",
+              "channelId": "UCYF4taRX-yjgAV1RM_g5KVg",
+              "subs": 0,
+              "views": 71,
+              "ageDays": 1236.9362655555556,
+              "duration": 56
+            }
+          ]
+        }
+      ],
+      "metrics": {
+        "n": 25,
+        "medianViews": 11022,
+        "medianViewsPerDay": 81.80217702200062,
+        "recentStrong": 1,
+        "smallWins": 3,
+        "outlier": 0.7117955223880597,
+        "bigShare": 0.16,
+        "channels": 23,
+        "medianAgeDays": 321.7373998148148,
+        "shortsShare": 0.24,
+        "medianDurationMin": 14.483333333333333
+      },
+      "score": 47
+    },
+    {
+      "id": "neu-trai-dat-khong-co-mat-trang",
+      "name": "nếu trái đất không có mặt trăng",
+      "seeds": [
+        "nếu trái đất không có mặt trăng"
+      ],
+      "suggestions": [
+        "nếu trái đất không có mặt trăng",
+        "nếu không có mặt trăng trái đất sẽ ra sao",
+        "nếu trái đất không có mặt trời"
+      ],
+      "queries": [
+        {
+          "q": "nếu trái đất không có mặt trăng",
+          "metrics": {
+            "n": 25,
+            "medianViews": 13165,
+            "medianViewsPerDay": 102.36354127169155,
+            "recentStrong": 2,
+            "smallWins": 2,
+            "outlier": 0.58,
+            "bigShare": 0.16,
+            "channels": 23,
+            "medianAgeDays": 448.67163891203705,
+            "shortsShare": 0.44,
+            "medianDurationMin": 4.7
+          },
+          "videos": [
+            {
+              "id": "Orf8T76HQXQ",
+              "title": "Khi AI mô phỏng khoảnh khắc mặt trời nổ tung 🤣",
+              "channel": "Lươn Lém Lỉnh",
+              "channelId": "UCg7vW915SwkaP_Krv_qFpJg",
+              "subs": 450000,
+              "views": 7684787,
+              "ageDays": 448.67163891203705,
+              "duration": 20
+            },
+            {
+              "id": "9ZPSPxH1o-c",
+              "title": "Nếu Trái Đất to bằng Mặt Trời thì chuyện gì sẽ xảy ra? #vutru #hanhtinh #khonggian",
+              "channel": "Mình Là Nguyên ",
+              "channelId": "UConzHPIPedm-FhL8rlCHQoQ",
+              "subs": 342000,
+              "views": 1777140,
+              "ageDays": 953.7982361342592,
+              "duration": 37
+            },
+            {
+              "id": "RYGWy7EAL3s",
+              "title": "Nếu Mặt Trăng tiến gần Trái Đất#vutru #5phutmoingay  #bietthemchut #anime #traidat #edit",
+              "channel": "Biết một chút",
+              "channelId": "UC0sdync0POlFwxt7hxaxvrQ",
+              "subs": 23800,
+              "views": 1374882,
+              "ageDays": 486.77868752314816,
+              "duration": 17
+            },
+            {
+              "id": "mx9w7JYL4Us",
+              "title": "Mặt Trăng chê Trái Đất nghèo, đòi bỏ đi và cái kết khiến Trái Đất mất hết niềm tin 💔🥺",
+              "channel": "Chibi Chikawa",
+              "channelId": "UC00mMEqXWXfrXGB_b06BNqA",
+              "subs": 246000,
+              "views": 817317,
+              "ageDays": 106.6538842824074,
+              "duration": 23
+            },
+            {
+              "id": "9ObjTyq5I3E",
+              "title": "Chúng ta có Ch ết nếu Mặt trăng biến mất không #shorts",
+              "channel": "WhatData New",
+              "channelId": "UCHK0hEIJfHiz21Qk0LWRn9A",
+              "subs": 206000,
+              "views": 628689,
+              "ageDays": 414.69578243055554,
+              "duration": 45
+            },
+            {
+              "id": "Gv0lcJMV5Pg",
+              "title": "Nếu mặt trăng biến mất trái đất sẽ như thế nào? #vutru #hanhtinh #khonggian",
+              "channel": "Mình Là Nguyên ",
+              "channelId": "UConzHPIPedm-FhL8rlCHQoQ",
+              "subs": 342000,
+              "views": 613754,
+              "ageDays": 958.4396713194444,
+              "duration": 30
+            },
+            {
+              "id": "LkPU5Ug6zDM",
+              "title": "Nếu Mặt Trăng không còn Trái Đất sẽ ra sao? #vutru #hanhtinh #khonggian",
+              "channel": "Đây Là Nguyên",
+              "channelId": "UCYwoRBQLBNdaL9LS5CgiI8Q",
+              "subs": 296000,
+              "views": 477438,
+              "ageDays": 956.3890810416667,
+              "duration": 32
+            },
+            {
+              "id": "Uhiwm99ufnc",
+              "title": "Hỏi đáp nhanh: Nếu trái đất không còn mặt trăng #shorts",
+              "channel": "Dương Dê",
+              "channelId": "UCvJ8leyn7YWgqmbmw1R5ZVg",
+              "subs": 2940000,
+              "views": 303044,
+              "ageDays": 1174.9105162268518,
+              "duration": 60
+            },
+            {
+              "id": "VkmUlxwzexA",
+              "title": "Điều gì sẽ xảy ra nếu trái đất không còn mặt trăng | Khoa học vũ trụ - Top thú vị |",
+              "channel": "Top Thú vị",
+              "channelId": "UCJKgnlsVNeor0CEHvjpjiLg",
+              "subs": 387000,
+              "views": 247939,
+              "ageDays": 2560.5708287268517,
+              "duration": 631
+            },
+            {
+              "id": "UvZ5fKew8eI",
+              "title": "Điều Gì Sẽ Xảy Ra Với Thủy Triều Khi Mặt Trăng Di Chuyển Ra Xa Trái Đất?",
+              "channel": "Soi Sáng",
+              "channelId": "UChQtq0f3T1peK2w4olNyWYw",
+              "subs": 4140000,
+              "views": 170289,
+              "ageDays": 1663.5708171527779,
+              "duration": 495
+            },
+            {
+              "id": "-AipbdIBKs4",
+              "title": "Mặt trăng biến mất và đây là những gì sẽ xảy ra!!",
+              "channel": "KIẾN THỨC THÚ VỊ Official",
+              "channelId": "UCfUbRhr13XdumUFsFg9iMfA",
+              "subs": 2730000,
+              "views": 142930,
+              "ageDays": 1785.591627337963,
+              "duration": 362
+            },
+            {
+              "id": "XgomK_RHXkM",
+              "title": "Nếu Trái Đất Không Có Mặt Trăng, Sự Sống Có Tồn Tại Không? 🌕",
+              "channel": "Hành Trình Giả Thuyết",
+              "channelId": "UCXLS35fZ3y8tf-cWdXMZOOg",
+              "subs": 11100,
+              "views": 34909,
+              "ageDays": 75.77891900462963,
+              "duration": 1250
+            },
+            {
+              "id": "sgWQhiI6xS0",
+              "title": "Nếu không có Mặt Trăng, Trái Đất sẽ như thế nào? #vutru #khampha",
+              "channel": "Ngó Lên Trời • Chuyện Vũ Trụ",
+              "channelId": "UCQndr8lAn1ZiELW0s42iXWQ",
+              "subs": 4480,
+              "views": 13165,
+              "ageDays": 68.38818983796297,
+              "duration": 20
+            },
+            {
+              "id": "ObWmSGPv8N0",
+              "title": "🌑 Nếu Mặt Trăng Biến Mất, Trái Đất Sẽ Ra Sao 😱",
+              "channel": "Thế Giới 1 Phút",
+              "channelId": "UCWKAxc_mIz5wTumaZeEb0xg",
+              "subs": 554,
+              "views": 13145,
+              "ageDays": 90.07057409722222,
+              "duration": 47
+            },
+            {
+              "id": "w1kKNX3AjL0",
+              "title": "Nếu Trái Đất không có Mặt Trăng? 🌑 #shorts",
+              "channel": "Điều Gì Xảy Ra Nếu",
+              "channelId": "UCKUeGEnW8gkgfHZQD5xsX8A",
+              "subs": 153,
+              "views": 3181,
+              "ageDays": 4.070724560185186,
+              "duration": 20
+            },
+            {
+              "id": "XDJFVH_S5_E",
+              "title": "Trái Đất Sẽ Như Thế Nào Khi Không Có Mặt Trăng?",
+              "channel": "Soi Sáng",
+              "channelId": "UChQtq0f3T1peK2w4olNyWYw",
+              "subs": 4140000,
+              "views": 3105,
+              "ageDays": 893.7790000231481,
+              "duration": 421
+            },
+            {
+              "id": "LHaAx1opmuc",
+              "title": "Trái đất sẽ ra sao nếu mặt trăng biến mất? Liệu con người có thể sống sót hay không?",
+              "channel": "Z News",
+              "channelId": "UCCpp2V3AJVLCQjts9TsexjQ",
+              "subs": 20500,
+              "views": 741,
+              "ageDays": 2420.612425949074,
+              "duration": 613
+            },
+            {
+              "id": "3Tp04dB1nvw",
+              "title": "Điều Gì Sẽ Xảy Ra Nếu Trái Đất Không Có Mặt Trăng?",
+              "channel": "Bảy Triệu Vì Sao ?",
+              "channelId": "UCExTqPkoDU6M8TjKDLudT_w",
+              "subs": 358,
+              "views": 580,
+              "ageDays": 554.9042315046296,
+              "duration": 340
+            },
+            {
+              "id": "e_lkUoMxOyA",
+              "title": "Nếu Trái Đất không có Mặt Trăng sẽ ra sao?",
+              "channel": "Tống Sang TV",
+              "channelId": "UC4mvucz55PhYyqyoh1rGmAA",
+              "subs": 4120,
+              "views": 279,
+              "ageDays": 189.45310881944445,
+              "duration": 583
+            },
+            {
+              "id": "rlR2hranTXo",
+              "title": "Điều gì xảy ra nếu Trái Đất không có Mặt trăng",
+              "channel": "VXD Channel",
+              "channelId": "UC0vn13s6IhnR5CAMSZtfxzg",
+              "subs": 7610,
+              "views": 164,
+              "ageDays": 865.9280740972222,
+              "duration": 89
+            },
+            {
+              "id": "Kk9rYiO2gaM",
+              "title": "Nếu Trái Đất Có Hai Mặt Trăng, Nhân Loại Sẽ Không Giống Hôm Nay",
+              "channel": "Ngàn Năm Sử Việt",
+              "channelId": "UCrhRtxLIHvZkCxAP3BK5bCA",
+              "subs": 1350,
+              "views": 147,
+              "ageDays": 141.61249539351851,
+              "duration": 606
+            },
+            {
+              "id": "4A1HAjaHtWI",
+              "title": "ĐIỀU GÌ XẢY RA NẾU TRÁI ĐẤT KHÔNG CÓ MẶT TRĂNG?  🔴 | GIẢI MÃ 365.7",
+              "channel": "Giải Mã 365.7",
+              "channelId": "UC0hkQRDDbwR8ts3UxQOU5hw",
+              "subs": 191,
+              "views": 138,
+              "ageDays": 27.029023171296295,
+              "duration": 408
+            },
+            {
+              "id": "0gLo6CoKq-8",
+              "title": "Nếu Trái Đất Không Có Mặt Trăng",
+              "channel": "LKN Study",
+              "channelId": "UCvKWuKdXl6PUT3Dk4SMb05w",
+              "subs": 456,
+              "views": 50,
+              "ageDays": 92.94975233796296,
+              "duration": 375
+            },
+            {
+              "id": "KLH2GFYDpe4",
+              "title": "Nếu trái đất không còn mặt trăng, điều gì xảy ra ?",
+              "channel": "Vũ trụ chấm hỏi",
+              "channelId": "UCNLZtREV1up5N384s5wABIA",
+              "subs": 4,
+              "views": 11,
+              "ageDays": 10.574243078703704,
+              "duration": 282
+            },
+            {
+              "id": "GbdiLNRaGGc",
+              "title": "Nếu Trái Đất Chưa Từng Có Mặt Trăng, Một Ngày Của Bạn Chỉ Còn 6 Giờ?",
+              "channel": "Hố Thỏ",
+              "channelId": "UCHN9XXsiIWnnCmhcnBpLgrQ",
+              "subs": 0,
+              "views": 1,
+              "ageDays": 122.50836344907407,
+              "duration": 438
+            }
+          ]
+        }
+      ],
+      "metrics": {
+        "n": 25,
+        "medianViews": 13165,
+        "medianViewsPerDay": 102.36354127169155,
+        "recentStrong": 2,
+        "smallWins": 2,
+        "outlier": 0.58,
+        "bigShare": 0.16,
+        "channels": 23,
+        "medianAgeDays": 448.67163891203705,
+        "shortsShare": 0.44,
+        "medianDurationMin": 4.7
+      },
+      "score": 47
+    },
+    {
+      "id": "gau-nuoc-tardigrade",
+      "name": "gấu nước tardigrade",
+      "seeds": [
+        "gấu nước tardigrade"
+      ],
+      "suggestions": [
+        "gấu nước",
+        "bọ gấu nước"
+      ],
+      "queries": [
+        {
+          "q": "gấu nước tardigrade",
+          "metrics": {
+            "n": 25,
+            "medianViews": 4960,
+            "medianViewsPerDay": 37.20711765779298,
+            "recentStrong": 1,
+            "smallWins": 3,
+            "outlier": 1.223,
+            "bigShare": 0.12,
+            "channels": 25,
+            "medianAgeDays": 434.60196384259257,
+            "shortsShare": 0.44,
+            "medianDurationMin": 1.2333333333333334
+          },
+          "videos": [
+            {
+              "id": "IH3ABle9k7A",
+              "title": "Tardigrades Are the Toughest Animal on Earth that can Survive Space and Volcanoes | The Dodo",
+              "channel": "The Dodo",
+              "channelId": "UCINb0wqPz-A0dV9nARjJlOQ",
+              "subs": 18800000,
+              "views": 6226131,
+              "ageDays": 2802.5291281944446,
+              "duration": 191
+            },
+            {
+              "id": "dWzONiyXxFo",
+              "title": "What Are Tardigrades? | The Strongest Creature Ever | The Dr Binocs Show | Peekaboo Kidz",
+              "channel": "Peekaboo Kidz",
+              "channelId": "UCxlJ45KjG4XVcQ_hd8j227A",
+              "subs": 7920000,
+              "views": 2949993,
+              "ageDays": 1915.5499268055555,
+              "duration": 340
+            },
+            {
+              "id": "m5qCM5aE3CQ",
+              "title": "Soi Gấu Nước - Vua Lì Đòn, Sinh Vật Ngoài Hành Lang!",
+              "channel": "VFacts",
+              "channelId": "UCf6gW1swSLhhsSQaOGNcM5w",
+              "subs": 1560000,
+              "views": 97708,
+              "ageDays": 284.61180180555556,
+              "duration": 974
+            },
+            {
+              "id": "day4H5NnhyY",
+              "title": "Sinh vật bất tử - Gấu nước #khoahoc #kienthuc",
+              "channel": "Hành Trình Huyền Thoại",
+              "channelId": "UC9AcV0q9W6T2RMup2epF4LA",
+              "subs": 18800,
+              "views": 46716,
+              "ageDays": 998.527484675926,
+              "duration": 25
+            },
+            {
+              "id": "rZZZ5S747CY",
+              "title": "Sự thật về Gấu Nước #animals #dongvat #tardigrade #khampha #xomladrama #shorts",
+              "channel": "Xóm Lá Drama",
+              "channelId": "UCDTXBetRZJsBtziD0IFhe_Q",
+              "subs": 1020,
+              "views": 42037,
+              "ageDays": 463.5913272685185,
+              "duration": 23
+            },
+            {
+              "id": "nDPiUXBqCVo",
+              "title": "Loài động vật nguyên sinh có khả năng sống ngoài vũ trụ #kinhhienvi  #gaunuoc #tardigrades",
+              "channel": "Kính Hiển Vi ",
+              "channelId": "UCLHPlq0RuEYkfj6-OQX36lQ",
+              "subs": 7830,
+              "views": 41058,
+              "ageDays": 471.4523689351852,
+              "duration": 26
+            },
+            {
+              "id": "uzK66ucYiBE",
+              "title": "Tại sao loài gấu nước có thể sống trong điều kiện cực đoan, mà có thể bạn chưa biết.",
+              "channel": "LYsT 147",
+              "channelId": "UCWy18jE16SUTF52gT9iFeKA",
+              "subs": 223000,
+              "views": 35974,
+              "ageDays": 966.8580170833334,
+              "duration": 52
+            },
+            {
+              "id": "B5NO1eCQIX0",
+              "title": "Gấu Nước: Loài Bất Tử Trên Trái Đất?",
+              "channel": "HT - Khám phá động vật",
+              "channelId": "UCCJ9jgRY7B2f6YXFvSB48RQ",
+              "subs": 2280,
+              "views": 24606,
+              "ageDays": 768.5290471759259,
+              "duration": 11
+            },
+            {
+              "id": "fdyChiIOqPI",
+              "title": "Gấu Nước Loài Kỳ Lạ Nhất Hành Tinh | 5 Phút Hiểu",
+              "channel": "Dưới Tán Lá",
+              "channelId": "UCQ1tCmF0ZXw1QsU6RuggJbA",
+              "subs": 52200,
+              "views": 19960,
+              "ageDays": 829.5702971759259,
+              "duration": 421
+            },
+            {
+              "id": "l4JTCxH-39Q",
+              "title": "GẤU NƯỚC | CON VẬT SỐNG SÓT NGOÀI VŨ TRỤ BẰNG CÁCH… CHẾT TẠM THỜI",
+              "channel": "Thắc mắc",
+              "channelId": "UCMejsmqj0wzq7MXAmPp4CWg",
+              "subs": 101,
+              "views": 14592,
+              "ageDays": 24.758213842592593,
+              "duration": 504
+            },
+            {
+              "id": "S33UcGtzmPM",
+              "title": "GẤU NƯỚC – SINH VẬT “TRƯỜNG SINH” TÍ HON NHẤT TRÁI ĐẤT #tomatohuong #kienthuc #gaunuoc #tardigrade #",
+              "channel": "Tomato Hường Shorts",
+              "channelId": "UCefp4TsCK2K0hIxBbB8s1kA",
+              "subs": 400000,
+              "views": 12913,
+              "ageDays": 378.86104949074075,
+              "duration": 90
+            },
+            {
+              "id": "5HpsuSwnod0",
+              "title": "🔴TGSV🔴 Loài Bọ Gấu Nước (Tardigrade) Chịu Được Những Màn Tra Tấn Hành Xác",
+              "channel": "Thế Giới Sinh Vật",
+              "channelId": "UCK1h_0V9sDHFqU0ka1OQw8A",
+              "subs": 55,
+              "views": 5699,
+              "ageDays": 2952.096223101852,
+              "duration": 155
+            },
+            {
+              "id": "dMZ8UX6SRhQ",
+              "title": "Gấu nước [Tardigrade]",
+              "channel": "Saeread69",
+              "channelId": "UC_lxhWt0TimAC6ZbEPw8oWA",
+              "subs": 308,
+              "views": 4960,
+              "ageDays": 434.60196384259257,
+              "duration": 37
+            },
+            {
+              "id": "JehyWdzJHcM",
+              "title": "Gấu nước (Tardigrade) là con gì đến từ đâu vậy?  #ultrexshare #shorts #tardigrade",
+              "channel": "UltrexShare",
+              "channelId": "UC2J3NEpC338UaIuGirOXtMw",
+              "subs": 33800,
+              "views": 4645,
+              "ageDays": 477.61207958333335,
+              "duration": 144
+            },
+            {
+              "id": "i67OQOZGqXE",
+              "title": "Bí Ẩn Bọ Gấu Nước: Siêu Sinh Vật Sống Sót Qua Mọi Thảm Họa Khắc Nghiệt Nhất Vũ Trụ",
+              "channel": "1 Phút Khoa Học",
+              "channelId": "UC4eCg_GvjmQxnV3mdRPXNwQ",
+              "subs": 216000,
+              "views": 4103,
+              "ageDays": 233.89676708333334,
+              "duration": 380
+            },
+            {
+              "id": "N1trcyKYrds",
+              "title": "Sinh Vật \"HACK GAME\" Vũ Trụ: Nhỏ Hơn Hạt Cát Nhưng BẤT TỬ! 🤯🔥 #gaunuoc #tardigrade #shorts",
+              "channel": "Chuẩn GenZ",
+              "channelId": "UCjvAr4r6Hygm3iwStP-xLRQ",
+              "subs": 43,
+              "views": 2727,
+              "ageDays": 40.51565597222222,
+              "duration": 44
+            },
+            {
+              "id": "MJvWafhbxDY",
+              "title": "Gấu Nước Tardigrade Có Thể Sống Sót Đến Mức Nào Sự Thật Còn Khó Tin Hơn Bạn Nghĩ!",
+              "channel": "Thú Cưng Độc Lạ",
+              "channelId": "UCIgzcmkwqIbd_WV_S3FNWtg",
+              "subs": 60,
+              "views": 2134,
+              "ageDays": 59.62554023148148,
+              "duration": 468
+            },
+            {
+              "id": "gyZWZBuwG0A",
+              "title": "Gấu nước [Tardigrade] – Sinh Vật Nhỏ Bé Nhưng Có Thể Sống Sót Trong Không Gian!",
+              "channel": "Thành Công 365",
+              "channelId": "UCydCBIEZ8T6DX4llaL3WA2g",
+              "subs": 509,
+              "views": 1700,
+              "ageDays": 460.52819069444445,
+              "duration": 452
+            },
+            {
+              "id": "I6Q-szEpAtA",
+              "title": "Gấu Nước: Sinh Vật Gần Như Bất Tử Mà Khoa Học Vẫn Chưa Hiểu Hết #khampha",
+              "channel": "Khoa Học Bí Ẩn",
+              "channelId": "UCHgeCF9aTicDUQUD1ueOB_A",
+              "subs": 108,
+              "views": 1403,
+              "ageDays": 72.57038976851852,
+              "duration": 42
+            },
+            {
+              "id": "XfGcV9TY6cw",
+              "title": "Gấu Nước “Tắt” Cơ Thể Để Sống Sót Như Thế Nào 😳 #Shorts",
+              "channel": "Tầng Quan Sát",
+              "channelId": "UCHx9adiBr5vdc3TBksa10gw",
+              "subs": 53,
+              "views": 1327,
+              "ageDays": 8.924672175925926,
+              "duration": 41
+            },
+            {
+              "id": "ikfF6LJZ6xI",
+              "title": "Gấu Nước Bất Tử Đến Cỡ Nào? Sự Thật Về Sinh Vật Siêu Bền Bỉ",
+              "channel": "Hi Arisu 🌱 ",
+              "channelId": "UCPnDBOLxzan8VDf43gF3yKw",
+              "subs": 34,
+              "views": 1223,
+              "ageDays": 6.925841157407407,
+              "duration": 64
+            },
+            {
+              "id": "__zHuYxMWS0",
+              "title": "Gấu nước sống sót ngoài không gian: bí mật từ protein Dsup #Shorts",
+              "channel": "AI F l i x - I n s i g h t s",
+              "channelId": "UC08urRhCWMsAn9acxOPDE_Q",
+              "subs": 101,
+              "views": 1126,
+              "ageDays": 1,
+              "duration": 74
+            },
+            {
+              "id": "aAoSW2Z7KAs",
+              "title": "Gấu nước #tardigrade #kienthucgiaitri",
+              "channel": "Kiến Thức Thú Vị",
+              "channelId": "UCcye-TfzdH7m2GA4uhUJ5jQ",
+              "subs": 2840,
+              "views": 935,
+              "ageDays": 1089.6993249537038,
+              "duration": 60
+            },
+            {
+              "id": "NELqsB76ZrQ",
+              "title": "Gấu nước — con vật nhỏ nhất từng sống sót ngoài vũ trụ!",
+              "channel": "Quanh Ta Kỳ Lạ",
+              "channelId": "UCeDHWRy2mcFTsWWY5Bu90jQ",
+              "subs": 69,
+              "views": 641,
+              "ageDays": 11.070783287037036,
+              "duration": 48
+            },
+            {
+              "id": "ZJGnW7Y4TJI",
+              "title": "Bí Mật Gấu Nước Tardigrade: Sinh Vật Bất Tử Của Trái Đất",
+              "channel": "Chắc gì BIẾT",
+              "channelId": "UCGzeReb39CR1bJp9nKe1gvg",
+              "subs": 216,
+              "views": 64,
+              "ageDays": 19.903792546296295,
+              "duration": 365
+            }
+          ]
+        }
+      ],
+      "metrics": {
+        "n": 25,
+        "medianViews": 4960,
+        "medianViewsPerDay": 37.20711765779298,
+        "recentStrong": 1,
+        "smallWins": 3,
+        "outlier": 1.223,
+        "bigShare": 0.12,
+        "channels": 25,
+        "medianAgeDays": 434.60196384259257,
+        "shortsShare": 0.44,
+        "medianDurationMin": 1.2333333333333334
+      },
+      "score": 43
+    },
+    {
+      "id": "neu-trai-dat-ngung-quay",
+      "name": "nếu trái đất ngừng quay",
+      "seeds": [
+        "nếu trái đất ngừng quay"
+      ],
+      "suggestions": [
+        "nếu trái đất ngừng quay",
+        "nếu trái đất ngừng quay thì sao",
+        "nếu trái đất ngừng quay 1 giây",
+        "nếu như trái đất ngừng quay",
+        "nếu trái đất này ngừng quay",
+        "nếu trái đất đột ngột ngừng quay",
+        "sẽ ra sao nếu trái đất ngừng quay",
+        "điều gì xảy ra nếu trái đất ngừng quay"
+      ],
+      "queries": [
+        {
+          "q": "nếu trái đất ngừng quay",
+          "metrics": {
+            "n": 25,
+            "medianViews": 7050,
+            "medianViewsPerDay": 53.779992413738725,
+            "recentStrong": 2,
+            "smallWins": 0,
+            "outlier": 0.4433864734299517,
+            "bigShare": 0.12,
+            "channels": 25,
+            "medianAgeDays": 501.56940055555555,
+            "shortsShare": 0.32,
+            "medianDurationMin": 4.283333333333333
+          },
+          "videos": [
+            {
+              "id": "4h6L5WwKh70",
+              "title": "Điều Gì Sẽ Xảy Ra Nếu TRÁI ĐẤT Ngừng Quay?",
+              "channel": "Kênh Giải Trí",
+              "channelId": "UC_r-MS-Z0zCHlUoh4HVXfWg",
+              "subs": 313000,
+              "views": 5247677,
+              "ageDays": 3352.71066212963,
+              "duration": 381
+            },
+            {
+              "id": "m19E9EPIH_c",
+              "title": "Điều Gì Sẽ Xảy Ra Nếu Trái Đất Đột Nhiên Ngừng Quay? 🌍",
+              "channel": "Hiểu biết mỗi ngày",
+              "channelId": "UCfHf3Nkw3PlSRI66yDChAwQ",
+              "subs": 2010000,
+              "views": 1894566,
+              "ageDays": 299.56964361111113,
+              "duration": 29
+            },
+            {
+              "id": "zXNBP8hDx2Y",
+              "title": "Điều gì xảy ra nếu Trái đất bắt đầu quay ngược lại",
+              "channel": "Soi Sáng",
+              "channelId": "UChQtq0f3T1peK2w4olNyWYw",
+              "subs": 4140000,
+              "views": 1835620,
+              "ageDays": 2501.4873287962964,
+              "duration": 464
+            },
+            {
+              "id": "jypR3d93BaI",
+              "title": "Điều Gì Sẽ Xảy Ra Nếu Trái Đất Ngừng Quay? | Điều thú vị có thể bạn chưa biết | Davo's Lingo #shorts",
+              "channel": "Davo's Lingo",
+              "channelId": "UCnY3uM9n8R_4kQVfHXF83WQ",
+              "subs": 1340000,
+              "views": 898072,
+              "ageDays": 1566.5914723148148,
+              "duration": 45
+            },
+            {
+              "id": "id7R274Q3DI",
+              "title": "sẽ ra sao nếu trái đất ngừng quay?!",
+              "channel": "Teacute Kể Chuyện",
+              "channelId": "UCqDZmlIv3rQr-psd4nkIqtw",
+              "subs": 195000,
+              "views": 535220,
+              "ageDays": 1208.902270925926,
+              "duration": 337
+            },
+            {
+              "id": "mu_OSb7EpmU",
+              "title": "Nếu Trái Đất Ngừng Quay?! 😱😱#vutru #khoahoc #traidat #vutrubian",
+              "channel": "Vũ Trụ Bí Ẩn",
+              "channelId": "UCvlj0OTVYz-wdo5F8SIbjVQ",
+              "subs": 144000,
+              "views": 193380,
+              "ageDays": 785.6263218518518,
+              "duration": 57
+            },
+            {
+              "id": "LJZhs8bBCeM",
+              "title": "Nếu Trái Đất đột ngột ngừng quay trong 1 giây? 🌍",
+              "channel": "Kiến Sĩ",
+              "channelId": "UCVNirQaSfugW4yA2C5YrClQ",
+              "subs": 179000,
+              "views": 62360,
+              "ageDays": 84.90407648148148,
+              "duration": 28
+            },
+            {
+              "id": "hVSL3A8HG2c",
+              "title": "Điều Gì Xảy Ra Nếu Trái Đất Ngừng Quay ?",
+              "channel": "Taca WHY",
+              "channelId": "UCpEH4-YA3iIM6kMq0A4vzdw",
+              "subs": 712000,
+              "views": 57241,
+              "ageDays": 2358.562305648148,
+              "duration": 342
+            },
+            {
+              "id": "SjACFRbP37g",
+              "title": "Dòng Thời Gian: Sẽ Ra Sao Nếu Trái Đất Ngừng Quay?",
+              "channel": "So Sánh Mỗi Ngày",
+              "channelId": "UC0tbJaEGxHVowVX0Pacz8NA",
+              "subs": 33600,
+              "views": 49047,
+              "ageDays": 622.7788681481481,
+              "duration": 201
+            },
+            {
+              "id": "Uv0s9mQ287k",
+              "title": "Chuyện gì sẽ xảy ra nếu Trái Đất ngừng quay #shorts",
+              "channel": "Chuột Tri Thức",
+              "channelId": "UCLgr1mbJO5Y4cDaxYyw9iaQ",
+              "subs": 88700,
+              "views": 38542,
+              "ageDays": 458.9413681481482,
+              "duration": 39
+            },
+            {
+              "id": "zcRA85ugpbA",
+              "title": "SẼ RA SAO NẾU TRÁI ĐẤT NGỪNG QUAY  DÙ CHỈ LÀ 1 GIÂY?",
+              "channel": "Khoa Học Vui",
+              "channelId": "UCrHNiSqWzmL6hxVRRrzmBsQ",
+              "subs": 234,
+              "views": 28922,
+              "ageDays": 501.56940055555555,
+              "duration": 36
+            },
+            {
+              "id": "7tC9SKZ1fbw",
+              "title": "Điều Gì Xảy Ra Nếu Trái Đất Ngừng Quay",
+              "channel": "Ngủ Cùng Tri Thức",
+              "channelId": "UCYhsPa3j5sHM-3IJZPvK_BQ",
+              "subs": 28000,
+              "views": 17435,
+              "ageDays": 412.3623287962963,
+              "duration": 5218
+            },
+            {
+              "id": "TZy0006eh_U",
+              "title": "Nếu Trái Đất ngừng quay 5 giây… Bạn sẽ không tin điều này! #funfact #facts #meovathuuich",
+              "channel": "Mỗi Ngày 1 Fact",
+              "channelId": "UCxMS_zWNcqBXtghD75rB5vw",
+              "subs": 932,
+              "views": 7050,
+              "ageDays": 459.8832315740741,
+              "duration": 16
+            },
+            {
+              "id": "P0ZpgaQmxZ0",
+              "title": "Nhà khoa học tí hon | Nếu trái đất ngừng quay",
+              "channel": "Phép màu của bé",
+              "channelId": "UCAky1N8gQ6iamR4NpavsC7w",
+              "subs": 31500,
+              "views": 6724,
+              "ageDays": 1511.5539607407406,
+              "duration": 157
+            },
+            {
+              "id": "vgGyJqYnrBs",
+              "title": "Điều Gì Sẽ Xảy Ra Nếu Trái Đất Ngừng Quay? Sự Thật Kinh Hoàng!",
+              "channel": "Kiến Thức Khoa Học",
+              "channelId": "UCZe3ENWy3lYHKSKcti2Reiw",
+              "subs": 25700,
+              "views": 3894,
+              "ageDays": 709.6234167592593,
+              "duration": 507
+            },
+            {
+              "id": "dVQAP3TIC78",
+              "title": "Nếu Trái Đất đột nhiên ngừng quay trong 1 giây thì chuyện gì xảy ra?",
+              "channel": "Sốc Vê Nờ",
+              "channelId": "UCFZYc7DPItUUj7OLospebqA",
+              "subs": 2220,
+              "views": 3550,
+              "ageDays": 66.00967833333333,
+              "duration": 1006
+            },
+            {
+              "id": "lcFSKcIv4K8",
+              "title": "Nếu Trái Đất Ngừng Quay, Điều Gì Sẽ Xảy Ra?",
+              "channel": "Dova Discovery ",
+              "channelId": "UCjn5-ipynVtid8x2ktZ0BfA",
+              "subs": 257,
+              "views": 1367,
+              "ageDays": 75.5754537962963,
+              "duration": 957
+            },
+            {
+              "id": "fTieASTAXxo",
+              "title": "Nếu Trái Đất ngừng quay thì sao?",
+              "channel": "Giả Sử?",
+              "channelId": "UCQNUAl06p4TqxQ350mG8uJQ",
+              "subs": 36,
+              "views": 1157,
+              "ageDays": 1,
+              "duration": 59
+            },
+            {
+              "id": "phnDIKSbL9s",
+              "title": "Nếu Trái Đất Ngừng Quay, Chúng Ta Sẽ Ra Sao Nếu Điều Đó Xảy Ra?",
+              "channel": "Khám phá - Kiến thức thú vị",
+              "channelId": "UCn8rBfgjdoL2ZtPtHzwISYg",
+              "subs": 5850,
+              "views": 1027,
+              "ageDays": 841.5354885185185,
+              "duration": 275
+            },
+            {
+              "id": "9-hlqJe1k6w",
+              "title": "Điều Gì Sẽ Xảy Ra Nếu Trái Đất Ngừng Quay?",
+              "channel": "SPACE 360",
+              "channelId": "UCauJ3miz3j2mhlLjMHV7jag",
+              "subs": 6930,
+              "views": 1012,
+              "ageDays": 599.6261250925926,
+              "duration": 935
+            },
+            {
+              "id": "vCmvUN5U0Uo",
+              "title": "NẾU TRÁI ĐẤT ĐỘT NGỘT NGỪNG QUAY – Bạn Có Sống Sót?",
+              "channel": "Bẻ Cong Thực Tại",
+              "channelId": "UC3Ho1WguqjQvPfxe2A9iA8Q",
+              "subs": 7,
+              "views": 235,
+              "ageDays": 2.5275139814814813,
+              "duration": 852
+            },
+            {
+              "id": "uxXtUGwJiQo",
+              "title": "Nếu Trái Đất Ngừng Quay Chuyện Gì Sẽ Xảy Ra ?",
+              "channel": "Cú Tò Mò",
+              "channelId": "UCZRlBKcDksUjWh3q_WhfX-A",
+              "subs": 236,
+              "views": 152,
+              "ageDays": 356.52774546296297,
+              "duration": 257
+            },
+            {
+              "id": "7Z0yzjgq6K8",
+              "title": "Nếu Trái Đất Ngừng Quay 5 Giây – Điều Gì Sẽ Xảy Ra Với Nhân Loại? | Relax TV 360",
+              "channel": "Relax TV 360",
+              "channelId": "UCuRMz23jhbIAFWpaNPV0GYg",
+              "subs": 588,
+              "views": 128,
+              "ageDays": 235.90394916666668,
+              "duration": 245
+            },
+            {
+              "id": "Pm-n0r5hfeM",
+              "title": "Nếu Trái Đất Ngừng Quay 1 Giây, Chuyện Gì Sẽ Xảy Ra?",
+              "channel": "Khoa Học Vũ Trụ",
+              "channelId": "UCzwfXF6YIUP7fhRNQEMqYzA",
+              "subs": 17200,
+              "views": 126,
+              "ageDays": 4.529018611111111,
+              "duration": 1068
+            },
+            {
+              "id": "yuM_6SRkZHw",
+              "title": "Chuyện gì sẽ xảy ra nếu Trái Đất ngừng quay",
+              "channel": "1 Phút Giải Đáp",
+              "channelId": "UC3oUPsuj-z9bhNSxCM1bkkw",
+              "subs": 11100,
+              "views": 49,
+              "ageDays": 686.549319537037,
+              "duration": 84
+            }
+          ]
+        }
+      ],
+      "metrics": {
+        "n": 25,
+        "medianViews": 7050,
+        "medianViewsPerDay": 53.779992413738725,
+        "recentStrong": 2,
+        "smallWins": 0,
+        "outlier": 0.4433864734299517,
+        "bigShare": 0.12,
+        "channels": 25,
+        "medianAgeDays": 501.56940055555555,
+        "shortsShare": 0.32,
+        "medianDurationMin": 4.283333333333333
+      },
+      "score": 37
+    },
+    {
+      "id": "bach-tuoc-thong-minh",
+      "name": "bạch tuộc thông minh",
+      "seeds": [
+        "bạch tuộc thông minh"
+      ],
+      "suggestions": [
+        "bạch tuộc thông minh như thế nào",
+        "bạch tuộc thông minh"
+      ],
+      "queries": [
+        {
+          "q": "bạch tuộc thông minh",
+          "metrics": {
+            "n": 25,
+            "medianViews": 2521,
+            "medianViewsPerDay": 16.5484487575463,
+            "recentStrong": 3,
+            "smallWins": 1,
+            "outlier": 0.375,
+            "bigShare": 0.16,
+            "channels": 24,
+            "medianAgeDays": 408.5227250347222,
+            "shortsShare": 0.16,
+            "medianDurationMin": 3.9
+          },
+          "videos": [
+            {
+              "id": "7__r4FVj-EI",
+              "title": "Octopus vs Underwater Maze",
+              "channel": "Mark Rober",
+              "channelId": "UCY1kMZp36IQSyNx_9h4mpCg",
+              "subs": 86100000,
+              "views": 118346133,
+              "ageDays": 1082.4457458680556,
+              "duration": 1033
+            },
+            {
+              "id": "vwnIDdNlDHY",
+              "title": "Học và Hỏi - Bạch tuột có sức sống mạnh mẽ đến mức nào? #khampha #xuhướng #cothebanchuabiet",
+              "channel": "Học và Hỏi",
+              "channelId": "UC-vzBwUWYZn30CUpLNrSs-A",
+              "subs": 1050000,
+              "views": 1265692,
+              "ageDays": 560.6150629976852,
+              "duration": 18
+            },
+            {
+              "id": "-KOf_1420Xc",
+              "title": "XIN CHÀO BẠCH TUỘC | BÉ HỌC ĐẾM | NHẠC THIẾU NHI HAY | VUI HỌC CÙNG VOI TV",
+              "channel": "VOI TV",
+              "channelId": "UCNy5c6_lG6TC2oqKK13hyFQ",
+              "subs": 2140000,
+              "views": 380005,
+              "ageDays": 563.9875167013889,
+              "duration": 114
+            },
+            {
+              "id": "Acg56LUZ5Vw",
+              "title": "Chiến Lược Sinh Tồn Của Bạch Tuộc | Khám Phá Thế Giới Động Vật Hoang Dã",
+              "channel": "Nhật Ký Hoang Dã",
+              "channelId": "UCiio5rueeMuvn5pHUPLYSQw",
+              "subs": 189000,
+              "views": 273306,
+              "ageDays": 1201.5707574421297,
+              "duration": 1201
+            },
+            {
+              "id": "_JizZ800qCE",
+              "title": "Bạch Tuộc Thông Minh Như Thế Nào? 😱 | Giải Phẫu Công Nghệ",
+              "channel": "Giải Phẫu Công Nghệ ",
+              "channelId": "UCWPQRI8-GyrID9T7Eex0RrA",
+              "subs": 264000,
+              "views": 259628,
+              "ageDays": 111.57063012731481,
+              "duration": 32
+            },
+            {
+              "id": "bgR53sq1UQQ",
+              "title": "Có 9 Bộ Não – Vì Sao Bạch Tuộc Vẫn Chưa Thống Trị Thế Giới?",
+              "channel": "VFacts",
+              "channelId": "UCf6gW1swSLhhsSQaOGNcM5w",
+              "subs": 1560000,
+              "views": 200574,
+              "ageDays": 256.612528275463,
+              "duration": 1072
+            },
+            {
+              "id": "qPosAmC5yaU",
+              "title": "Vì sao bạch tuộc vẫn chưa thể xây dựng nền văn minh?",
+              "channel": "Orca-K",
+              "channelId": "UC-4AInqSY-OHX87hSUvo-UA",
+              "subs": 17500,
+              "views": 169918,
+              "ageDays": 1168.801289849537,
+              "duration": 1027
+            },
+            {
+              "id": "XAtKYWzBtIA",
+              "title": "Vị tướng THÔNG MINH nhất nhì đại dương ? | Tiêu Điểm Thú: Bạch tuộc | SAMURICE",
+              "channel": "SAMURICE",
+              "channelId": "UCY5zoNtJui5oCII88MuMacw",
+              "subs": 373000,
+              "views": 33504,
+              "ageDays": 117.52279447916666,
+              "duration": 839
+            },
+            {
+              "id": "KQzRdms1hZc",
+              "title": "Tại sao bạch tuộc là loài thông minh nhất đại dương? #khaisang #khampha #daiduong",
+              "channel": "Khai Sáng",
+              "channelId": "UCPMXeSYhPSOHP1IYrLeW1lQ",
+              "subs": 372,
+              "views": 16199,
+              "ageDays": 978.8832921643518,
+              "duration": 44
+            },
+            {
+              "id": "VEf_G7UpuOE",
+              "title": "Bạch tuộc thông minh đến mức nào? #cothebanchuabiet #kienthucthuvi #khampha",
+              "channel": "365 Ngày Khám Phá",
+              "channelId": "UCOympTEW_VHni7WnDVg0VhQ",
+              "subs": 20900,
+              "views": 9500,
+              "ageDays": 273.9041949421296,
+              "duration": 61
+            },
+            {
+              "id": "5BUa1n-GqLY",
+              "title": "Bạch tuộc thông minh như thế nào? #smart #octopus #animals #shorts",
+              "channel": "Sóc Ham Học",
+              "channelId": "UCKi9jmSMrSzCuqG8Og_a7Gw",
+              "subs": 379000,
+              "views": 5937,
+              "ageDays": 1268.039403275463,
+              "duration": 53
+            },
+            {
+              "id": "JRCwlwEGRf0",
+              "title": "Vì sao bạch tuộc THÔNG MINH NHẤT đại dương | KIẾN THỨC HÔM NAY",
+              "channel": "KIẾN THỨC HÔM NAY",
+              "channelId": "UC4_l162IDLKjkdzhwHCYXVA",
+              "subs": 2550,
+              "views": 2667,
+              "ageDays": 1016.5285004976852,
+              "duration": 253
+            },
+            {
+              "id": "YWDBqvf7TiA",
+              "title": "Sự thông minh của bạch tuộc là như thế nào",
+              "channel": "Mê Cắm Trại",
+              "channelId": "UCdSR68poGT8fDuHdouePqRw",
+              "subs": 320,
+              "views": 2521,
+              "ageDays": 618.9454680902778,
+              "duration": 170
+            },
+            {
+              "id": "FkavK0qOlX8",
+              "title": "BẠCH TUỘC THÔNG MINH NHƯ THẾ NÀO? 😮 #dongvat #amazingfacts #fact",
+              "channel": "Vui+ Discovery",
+              "channelId": "UC9vJKnJwC-R-yR5WSMw3axw",
+              "subs": 86400,
+              "views": 1974,
+              "ageDays": 679.9091370717592,
+              "duration": 109
+            },
+            {
+              "id": "x-PZ5QLDCyQ",
+              "title": "Bạch tuộc - người bạn biển sâu thông minh",
+              "channel": "Học và Hỏi Kids",
+              "channelId": "UC8tXuTy4WEVfLBAo-U6DsJA",
+              "subs": 619,
+              "views": 1171,
+              "ageDays": 457.89146346064814,
+              "duration": 166
+            },
+            {
+              "id": "lKk9qZSKwT0",
+              "title": "Bạch tuộc thông minh đến mức nào khi sở hữu 9 bộ não và 3 quả tim?",
+              "channel": "Cú Kiến Thức",
+              "channelId": "UCLOq6OKw4Pn1MM9H10QThsA",
+              "subs": 2510,
+              "views": 994,
+              "ageDays": 26.670676423611113,
+              "duration": 113
+            },
+            {
+              "id": "CGfVxYx8y_Y",
+              "title": "Bạch Tuộc Động Vật Thông Minh Nhất Khả Năng Thống Trị Thế Giới Là Nó | Review Con Người Và Cuộc Sống",
+              "channel": "Thím Mập Review",
+              "channelId": "UCyzLunZV5SfHZ_QqqjjBypA",
+              "subs": 18700,
+              "views": 801,
+              "ageDays": 1320.779090775463,
+              "duration": 233
+            },
+            {
+              "id": "cGK1Ixb6dIA",
+              "title": "BẠCH TUỘC – KẺ THÔNG MINH KỲ LẠ DƯỚI ĐẠI DƯƠNG",
+              "channel": "Sống Khỏe Tự Nhiên",
+              "channelId": "UCUht6nxL6ZHOlPFrTHXyqRg",
+              "subs": 115,
+              "views": 402,
+              "ageDays": 48.6958153125,
+              "duration": 234
+            },
+            {
+              "id": "euoXUe36wMw",
+              "title": "Bạch tuộc thông minh đến mức nào khi sở hữu 9 bộ não và 3 quả tim?",
+              "channel": "Cú Kiến Thức",
+              "channelId": "UCLOq6OKw4Pn1MM9H10QThsA",
+              "subs": 2510,
+              "views": 400,
+              "ageDays": 26.67376670138889,
+              "duration": 1262
+            },
+            {
+              "id": "t4RmSE2A0qk",
+              "title": "Tại sao bạch tuộc thông minh mà lại chết sớm?",
+              "channel": "Khoa Học Cuộc Sống",
+              "channelId": "UCGGLZw5Hb8eLSeUoIStXhUQ",
+              "subs": 65,
+              "views": 375,
+              "ageDays": 12.558870868055555,
+              "duration": 357
+            },
+            {
+              "id": "aGmbxX6pVD0",
+              "title": "Khám Phá Bạch Tuộc | Sinh Vật Có TRÍ THÔNG MINH và Cảm Xúc Như Con Người?",
+              "channel": "Sự Biển Sâu",
+              "channelId": "UC37E2Bc5t2rzN1o2BEOfvuA",
+              "subs": 10,
+              "views": 340,
+              "ageDays": 408.5227250347222,
+              "duration": 476
+            },
+            {
+              "id": "SdAPSDChzxE",
+              "title": "🐙 **BẠCH TUỘC THÔNG MINH ĐẾN MỨC NÀO? Những Điều Khiến Khoa Học Kinh Ngạc**",
+              "channel": "Cuộc sống muôn màu",
+              "channelId": "UCR_G0zTRoICcePYS8mFp2KA",
+              "subs": 175,
+              "views": 221,
+              "ageDays": 59.6361278125,
+              "duration": 1001
+            },
+            {
+              "id": "k78ib94DarM",
+              "title": "Sự thật về bạch tuộc - Sinh vật thông minh nhất đáy đại dương",
+              "channel": "Khám phá thiên nhiên",
+              "channelId": "UCOl8bCG9obhJl6P8YT8vgbA",
+              "subs": 2,
+              "views": 103,
+              "ageDays": 5.59169494212963,
+              "duration": 389
+            },
+            {
+              "id": "CqQONmsw2nc",
+              "title": "Tại sao bạch tuộc thông minh đến mức \"vô lý\"? | MỐC TÒ MÒ",
+              "channel": "Mốc Tò Mò",
+              "channelId": "UC-FkmfJ1bSCnrqvrOrfo4JA",
+              "subs": 33,
+              "views": 92,
+              "ageDays": 27.57073429398148,
+              "duration": 600
+            },
+            {
+              "id": "MeYPpcqBmts",
+              "title": "🐙 Bạch tuộc thông minh đến mức nào?",
+              "channel": "Giúp Bé Khám Phá Thế Giới",
+              "channelId": "UCSMHK-JoLRQtBK9GGPjauAA",
+              "subs": 33,
+              "views": 5,
+              "ageDays": 158.86736623842592,
+              "duration": 122
+            }
+          ]
+        }
+      ],
+      "metrics": {
+        "n": 25,
+        "medianViews": 2521,
+        "medianViewsPerDay": 16.5484487575463,
+        "recentStrong": 3,
+        "smallWins": 1,
+        "outlier": 0.375,
+        "bigShare": 0.16,
+        "channels": 24,
+        "medianAgeDays": 408.5227250347222,
+        "shortsShare": 0.16,
+        "medianDurationMin": 3.9
+      },
+      "score": 28
+    },
+    {
+      "id": "loai-vat-song-lau-nhat-the-gioi",
+      "name": "loài vật sống lâu nhất thế giới",
+      "seeds": [
+        "loài vật sống lâu nhất thế giới"
+      ],
+      "suggestions": [
+        "loài vật sống lâu nhất thế giới",
+        "những loài vật sống lâu nhất thế giới",
+        "những loài động vật sống lâu nhất thế giới",
+        "động vật sống lâu nhất thế giới",
+        "con vật sống lâu nhất thế giới"
+      ],
+      "queries": [
+        {
+          "q": "loài vật sống lâu nhất thế giới",
+          "metrics": {
+            "n": 25,
+            "medianViews": 4643,
+            "medianViewsPerDay": 14.967154251705216,
+            "recentStrong": 2,
+            "smallWins": 0,
+            "outlier": 0.495,
+            "bigShare": 0.16,
+            "channels": 23,
+            "medianAgeDays": 456.65365225694444,
+            "shortsShare": 0.44,
+            "medianDurationMin": 1.7166666666666666
+          },
+          "videos": [
+            {
+              "id": "n_4CVqKOCm8",
+              "title": "Loài động vật sống nào nhanh nhất trên thế giới?",
+              "channel": "Soi Sáng",
+              "channelId": "UChQtq0f3T1peK2w4olNyWYw",
+              "subs": 4140000,
+              "views": 12076742,
+              "ageDays": 2553.362506423611,
+              "duration": 577
+            },
+            {
+              "id": "MdJHIK-Rjc8",
+              "title": "Tuổi thọ ngắn nhất và dài nhất của động vật",
+              "channel": "Soi Sáng",
+              "channelId": "UChQtq0f3T1peK2w4olNyWYw",
+              "subs": 4140000,
+              "views": 5287215,
+              "ageDays": 2444.5292078125,
+              "duration": 642
+            },
+            {
+              "id": "CzqYsNF-eRo",
+              "title": "Họ đã đăng xuất con vật sống lâu nhất trong lịch sử",
+              "channel": "WhatData New",
+              "channelId": "UCHK0hEIJfHiz21Qk0LWRn9A",
+              "subs": 206000,
+              "views": 2428434,
+              "ageDays": 9.612552719907407,
+              "duration": 34
+            },
+            {
+              "id": "dDmz9m9h78E",
+              "title": "Top 10 người sống lâu nhất lịch sử loài người.#top10 #shorts #human",
+              "channel": "T1000 wiki",
+              "channelId": "UCe43UwyffEIWKu0_JmVg5tg",
+              "subs": 1020000,
+              "views": 1843551,
+              "ageDays": 782.6121244791667,
+              "duration": 39
+            },
+            {
+              "id": "dDadKAmBeI4",
+              "title": "Top 5 loài vật sống lâu nhất đại dương #top5 #thegioidongvat #dongvat #khampha #shorts",
+              "channel": "TÓM GỌN 60S",
+              "channelId": "UCZt2ftsBX_iQ_iHVBlSCNCA",
+              "subs": 178000,
+              "views": 555813,
+              "ageDays": 21.945874479166665,
+              "duration": 103
+            },
+            {
+              "id": "y_y6D91fBbg",
+              "title": "Top 5 loai động vật sống lâu nhất hành tinh, có loài sống cả 1000 năm #shorts #top #animals",
+              "channel": "SpeedRicon",
+              "channelId": "UCV5Cs-dB95lHqecLon0psDA",
+              "subs": 701000,
+              "views": 223562,
+              "ageDays": 412.66455503472224,
+              "duration": 44
+            },
+            {
+              "id": "Una5v0YfZp0",
+              "title": "TOP 10 LOÀI ĐỘNG VẬT SỐNG LÂU NHẤT TRÊN TRÁI ĐẤT #khampha #animals",
+              "channel": "TINTIN",
+              "channelId": "UCJYOKuNtvps7-b6VxF_BT-g",
+              "subs": 160000,
+              "views": 214797,
+              "ageDays": 456.65365225694444,
+              "duration": 60
+            },
+            {
+              "id": "AfEp26ZkEqY",
+              "title": "Top 10 sinh vật sống lâu nhất hành tinh #top10 #songlau #animals",
+              "channel": "Top 10 Vô Đối",
+              "channelId": "UCspwgPR7Z7LV9_E6u8Loj8A",
+              "subs": 184000,
+              "views": 19569,
+              "ageDays": 607.9042078125,
+              "duration": 38
+            },
+            {
+              "id": "D0B1zbCHBck",
+              "title": "Top 10 loài có TUỔI THỌ sống lâu nhất thế giới #cothebanchuabiet #top10",
+              "channel": "Mystic Saga",
+              "channelId": "UCJSFkQMBifpmqnMR1WVygGg",
+              "subs": 2720,
+              "views": 16941,
+              "ageDays": 901.8827610532408,
+              "duration": 30
+            },
+            {
+              "id": "1zXrF8Qlojo",
+              "title": "Top 10 loài sinh vật sống lâu nhất hành tinh",
+              "channel": "Có Thể Bạn Chưa Biết ?",
+              "channelId": "UC80wSx3kDpDKoxnsmFa0I5g",
+              "subs": 274000,
+              "views": 13073,
+              "ageDays": 873.4459323495371,
+              "duration": 36
+            },
+            {
+              "id": "LXE3RnoY9Zk",
+              "title": "TOP 7 Động Vật Sống Lâu Nhất Thế Giới",
+              "channel": "Góc Nhìn Thế Giới",
+              "channelId": "UCY4QrGxeqNOA1PZAtpwp5Aw",
+              "subs": 88,
+              "views": 11079,
+              "ageDays": 139.96739068287036,
+              "duration": 28
+            },
+            {
+              "id": "_pdb79basAs",
+              "title": "Top 10 Động Vật Sống Lâu Nhất",
+              "channel": "Dưới Tán Lá",
+              "channelId": "UCQ1tCmF0ZXw1QsU6RuggJbA",
+              "subs": 52200,
+              "views": 5952,
+              "ageDays": 727.5704230902778,
+              "duration": 1135
+            },
+            {
+              "id": "EDekUfV5rMo",
+              "title": "10 Loài Động Vật Sống Lâu Nhất Lịch Sử Trái Đất - Có Loài Còn Bất Tử | XEM GÌ HÔM NAY",
+              "channel": "XEM GÌ HÔM NAY",
+              "channelId": "UC6e6NeyAx2FI5xi0lTBaL-A",
+              "subs": 2700000,
+              "views": 4643,
+              "ageDays": 1061.8781082754629,
+              "duration": 574
+            },
+            {
+              "id": "FvjsYs6USag",
+              "title": "Top 10 loài động vật sống lâu nhất - Thế giới động vật",
+              "channel": "Tủn - Thế giới động vật",
+              "channelId": "UCgVDN8wAL6K4Ssetf_v-8Ig",
+              "subs": 202,
+              "views": 4304,
+              "ageDays": 832.0291962384259,
+              "duration": 35
+            },
+            {
+              "id": "uqI83e8XTdI",
+              "title": "Top 10 Loài Động Vật Sống Lâu Nhất Thế Giới",
+              "channel": "DvFact",
+              "channelId": "UCMdKsQqcYF0AnWMs2ej-SVQ",
+              "subs": 430,
+              "views": 3625,
+              "ageDays": 100.62268003472222,
+              "duration": 37
+            },
+            {
+              "id": "2f-PvEunMLI",
+              "title": "Top 10 Loài Động Vật Sống Lâu nhất thế giới (phần 1)",
+              "channel": "DvFact",
+              "channelId": "UCMdKsQqcYF0AnWMs2ej-SVQ",
+              "subs": 430,
+              "views": 3497,
+              "ageDays": 100.62866383101851,
+              "duration": 41
+            },
+            {
+              "id": "rLmYY15uoKY",
+              "title": "5 SINH VẬT SỐNG LÂU NHẤT THẾ GIỚI | SINH VẬT BẤT TỬ CÓ THẬT SỰ TỒN TẠI?",
+              "channel": "Mê Khám Phá",
+              "channelId": "UCeYNxbvw3lTQP0coUtNgT_Q",
+              "subs": 4520,
+              "views": 1081,
+              "ageDays": 592.5633050347222,
+              "duration": 287
+            },
+            {
+              "id": "6jJDkop8T3I",
+              "title": "Top 10 Loài Động Vật Sống Lâu Nhất Trái Đất | Khám Phá Thế Giới",
+              "channel": "Khám Phá Thế Giới",
+              "channelId": "UCXk10noaLrkAuuxr_Jax59w",
+              "subs": 1300,
+              "views": 808,
+              "ageDays": 1995.081372164352,
+              "duration": 321
+            },
+            {
+              "id": "xlvcJJPI2Vg",
+              "title": "Top 10 Loại Động Vật Sống Lâu Nhất Thế Giới",
+              "channel": "Tìm hiểu thế giới và cuộc sống",
+              "channelId": "UChdTqigCWoYSBGFBSTfXgpg",
+              "subs": 69,
+              "views": 495,
+              "ageDays": 371.0283281828704,
+              "duration": 1267
+            },
+            {
+              "id": "nVZ46VfdM4w",
+              "title": "Top 10 Loài Động Vật Sống Lâu Nhất Thế Giới – Có Loài Tồn Tại Hơn 500 Năm!",
+              "channel": "3S TÒ MÒ HAY HO",
+              "channelId": "UCCbsRKh6Sh0tsoYQP2XbPhA",
+              "subs": 241,
+              "views": 473,
+              "ageDays": 407.56984438657406,
+              "duration": 468
+            },
+            {
+              "id": "DpNQgGPZSPQ",
+              "title": "TOP 10 LOÀI ĐỘNG VẬT SỐNG LÂU NHẤT THẾ GIỚI.",
+              "channel": "NEW FACTS",
+              "channelId": "UCztZcaRVeQPeRT_DCeksXqw",
+              "subs": 525,
+              "views": 332,
+              "ageDays": 1860.6124601273148,
+              "duration": 499
+            },
+            {
+              "id": "NrJzKJl8xF4",
+              "title": "10 loài động vật sống lâu nhất trên Trái Đất: Bất tử có tồn tại?",
+              "channel": "Chạm vào cuộc sống",
+              "channelId": "UC7t_K6KHSC0v69P06Wxd2nw",
+              "subs": 8160,
+              "views": 18,
+              "ageDays": 363.5731892939815,
+              "duration": 916
+            },
+            {
+              "id": "mqrA_wgyAvk",
+              "title": "Top 10 Loài Động Vật Sống Lâu Nhất Thế Giới | Khám Phá Cùng Miu Miu TV – Vui Học Cùng Bé",
+              "channel": "Miumiu TV - Vui học cùng bé",
+              "channelId": "UCvQlfImz3Tu1DHa-8vIR-Sw",
+              "subs": 262,
+              "views": 16,
+              "ageDays": 353.8729693865741,
+              "duration": 328
+            },
+            {
+              "id": "4ynjM4X8Uc8",
+              "title": "Loài vật nào sống lâu nhất thế giới?  #kienthuc",
+              "channel": "Discover the word",
+              "channelId": "UCeVwkxiSjhCIW_gfrrhaylw",
+              "subs": 9,
+              "views": 13,
+              "ageDays": 155.0707240162037,
+              "duration": 62
+            },
+            {
+              "id": "a4tEmoTRYb4",
+              "title": "10 Loài động vật sống lâu nhất thế giới ,Bạn đã bao giờ nhìn thấy một sinh vật thật sự bất tử chưa",
+              "channel": "Tropical insects",
+              "channelId": "UCO9w91ePX932Ck6_XHt6SXg",
+              "subs": 1240,
+              "views": 8,
+              "ageDays": 75.64997170138889,
+              "duration": 693
+            }
+          ]
+        }
+      ],
+      "metrics": {
+        "n": 25,
+        "medianViews": 4643,
+        "medianViewsPerDay": 14.967154251705216,
+        "recentStrong": 2,
+        "smallWins": 0,
+        "outlier": 0.495,
+        "bigShare": 0.16,
+        "channels": 23,
+        "medianAgeDays": 456.65365225694444,
+        "shortsShare": 0.44,
+        "medianDurationMin": 1.7166666666666666
+      },
+      "score": 25
+    },
+    {
+      "id": "sua-bat-tu",
+      "name": "sứa bất tử",
+      "seeds": [
+        "sứa bất tử"
+      ],
+      "suggestions": [
+        "sứa bất tử",
+        "sứa bất tử đèn hải đăng",
+        "con sứa bất tử",
+        "sứa có bất tử",
+        "tại sao sứa bất tử"
+      ],
+      "queries": [
+        {
+          "q": "sứa bất tử",
+          "metrics": {
+            "n": 25,
+            "medianViews": 1543,
+            "medianViewsPerDay": 5.706977957613874,
+            "recentStrong": 1,
+            "smallWins": 0,
+            "outlier": 0.43944655581947745,
+            "bigShare": 0.04,
+            "channels": 25,
+            "medianAgeDays": 322.5688047106481,
+            "shortsShare": 0.44,
+            "medianDurationMin": 1.4833333333333334
+          },
+          "videos": [
+            {
+              "id": "tpxc0BRkNyY",
+              "title": "Sứa Bất Tử có khả năng lão hóa ngược? 😱| #shorts #hoathinh #kienthuc  #Sứabấttử",
+              "channel": "Voi Review",
+              "channelId": "UCyLYPxNIQQ05anXCTB8CTWw",
+              "subs": 543000,
+              "views": 653978,
+              "ageDays": 792.6675084143518,
+              "duration": 60
+            },
+            {
+              "id": "meNGbL35UWk",
+              "title": "số phận con sứa",
+              "channel": "Ting Biết Chút",
+              "channelId": "UCftJAiroEIs3VrGKkHqVfFQ",
+              "subs": 505000,
+              "views": 560414,
+              "ageDays": 529.6114667476852,
+              "duration": 21
+            },
+            {
+              "id": "4H95lMScKqM",
+              "title": "[SỐC]: Phát Hiện 3 Loại Sinh Vật Bất Tử Duy Nhất Trên Trái Đất |Ms. Ruby",
+              "channel": "Ms. Ruby",
+              "channelId": "UCU3F2ZrYI68UKPxaw63lrYg",
+              "subs": 421000,
+              "views": 185007,
+              "ageDays": 373.5290477662037,
+              "duration": 1130
+            },
+            {
+              "id": "sXSDeEfg8cI",
+              "title": "Bí quyết trường sinh của loài sứa bất tử",
+              "channel": "Rì Không Viu",
+              "channelId": "UCKB8uXWkFvI-dyOevAFYZqQ",
+              "subs": 1440000,
+              "views": 30743,
+              "ageDays": 70.56988109953704,
+              "duration": 18
+            },
+            {
+              "id": "WCwXbdddyw0",
+              "title": "Tại Sao Sứa ( Turritopsis nutricula ) Được Gọi Là Sứa Bất Tử | Kiến Thức Mỗi Ngày Official #shorts",
+              "channel": "Kiến Thức Mỗi Ngày Official",
+              "channelId": "UCS-TiO0ieW1yJnlCrJshkrw",
+              "subs": 356,
+              "views": 10152,
+              "ageDays": 1778.8749273958333,
+              "duration": 41
+            },
+            {
+              "id": "Iq2F596IJV8",
+              "title": "Sứa bất tử #kienthucmoingay #khoahoc",
+              "channel": "Kiến Thức Mỗi Ngày",
+              "channelId": "UCpmOJC_0D4eOri84qeXT2MQ",
+              "subs": 15300,
+              "views": 8479,
+              "ageDays": 322.5688047106481,
+              "duration": 54
+            },
+            {
+              "id": "BQ9fJbv4qr8",
+              "title": "Sứa bất tử: Con vật tua ngược tuổi thơ có thật?",
+              "channel": "Kho Lưu Trữ Mật",
+              "channelId": "UCRSMTokNVP-ZT0H_oI5Ae3g",
+              "subs": 108,
+              "views": 7347,
+              "ageDays": 3.3938162847222224,
+              "duration": 28
+            },
+            {
+              "id": "rKN177tobBo",
+              "title": "LOÀI SỨA NÀY BẤT TỬ #kienthucthuvi #facts #trithuc #khampha #suthatthuvi #thaukinhtrithuc",
+              "channel": "Thích Khám Phá",
+              "channelId": "UCC5VN1rR7FolEVOZnhzjlHQ",
+              "subs": 18900,
+              "views": 7324,
+              "ageDays": 836.9856797106481,
+              "duration": 54
+            },
+            {
+              "id": "W_zTARDOGrw",
+              "title": "Giải mã bí mật đảo ngược lão hoá của Sứa bất tử #suabattu #sua #shorts",
+              "channel": "Kiến TV",
+              "channelId": "UCk6psxhJUf1ibF8pIR27WgA",
+              "subs": 491,
+              "views": 6420,
+              "ageDays": 1184.8457723032407,
+              "duration": 26
+            },
+            {
+              "id": "TazBj-H-BhY",
+              "title": "Sứa bất tử – sinh vật gần như không thể chết",
+              "channel": "Sự Thật Về Động Vật",
+              "channelId": "UC2l_hZJ4xT3-SU8EWpnxLfA",
+              "subs": 306,
+              "views": 5714,
+              "ageDays": 538.0915477662037,
+              "duration": 30
+            },
+            {
+              "id": "jUpPL8qTYM4",
+              "title": "Sứa Turritopsis nutricula: sinh vật bất tử duy nhất trên Trái Đất",
+              "channel": "Cú Vọ",
+              "channelId": "UCAmtxpKo0o7PA9sQZE8ktZA",
+              "subs": 10,
+              "views": 5665,
+              "ageDays": 4024.0816287847224,
+              "duration": 37
+            },
+            {
+              "id": "-112-uny508",
+              "title": "Tại Sao Thật TỆ Khi Được Sinh Ra Là Con SỨA BẤT TỬ",
+              "channel": "Con Gì Khổ Nhất",
+              "channelId": "UC7sgPtVon_lW-FnK1jo8GdA",
+              "subs": 2070,
+              "views": 1677,
+              "ageDays": 398.63331859953706,
+              "duration": 667
+            },
+            {
+              "id": "7Kx5VjJu640",
+              "title": "Nghịch Lý Loài Sứa Bất Tử: Làm Thế Nào Loài Sứa Này Quay Ngược Thời Gian Trở Về Tuổi Thơ?",
+              "channel": "Kiến Thức Mỗi Ngày Official",
+              "channelId": "UCD-L7vSxPUCELqrusDHUQFA",
+              "subs": 5780,
+              "views": 1543,
+              "ageDays": 233.0052051736111,
+              "duration": 207
+            },
+            {
+              "id": "Seis39-FAlA",
+              "title": "Sứa bất tử: Bí ẩn của sự sống mãi",
+              "channel": "Tống Sang TV",
+              "channelId": "UC4mvucz55PhYyqyoh1rGmAA",
+              "subs": 4120,
+              "views": 1183,
+              "ageDays": 538.8823579513889,
+              "duration": 447
+            },
+            {
+              "id": "vcruxAPtIdE",
+              "title": "Sứa bất tử — sinh vật sống mãi mãi | The Immortal Jellyfish That Never Dies #didyouknow",
+              "channel": "Hãy Thử Tưởng Tượng",
+              "channelId": "UCVsjfklGcdh0yI-eE_EuteA",
+              "subs": 284,
+              "views": 873,
+              "ageDays": 47.61230008101852,
+              "duration": 74
+            },
+            {
+              "id": "DxcJXzdXq-U",
+              "title": "SỨA “BẤT TỬ” 🪼 CÓ THỂ TRẺ LẠI SAU KHI GIÀ? 😱 #wildsignal #animalfacts #daiduong #nature #deepsea",
+              "channel": "WILD SIGNAL",
+              "channelId": "UCf3FH70Hxgayjog6xD324_g",
+              "subs": 691,
+              "views": 871,
+              "ageDays": 55.58087646990741,
+              "duration": 58
+            },
+            {
+              "id": "KHMDL5B0jCw",
+              "title": "Vì Sao SỨA BẤT TỬ Không Bao Giờ Chết Già?",
+              "channel": "Bún Phở REVIEW",
+              "channelId": "UCUzAs9GLWOYRXVwNgCsjKjA",
+              "subs": 235000,
+              "views": 520,
+              "ageDays": 2.6957260069444446,
+              "duration": 1031
+            },
+            {
+              "id": "hvMOG2nCqAI",
+              "title": "Sự thật về Sứa Bất Tử: Chúng có thực sự sống mãi mãi?",
+              "channel": "Giáo Sư NoBi",
+              "channelId": "UCSEcCfKFN9wzjZYg62IXwvA",
+              "subs": 1160,
+              "views": 515,
+              "ageDays": 101.54959174768518,
+              "duration": 1280
+            },
+            {
+              "id": "rwakEMUmBa4",
+              "title": "Sứa Bất Tử: Sinh Vật Có Thể Quay Ngược Vòng Đời",
+              "channel": "Prehistoric Animals",
+              "channelId": "UCmn0sYW1KSS2QkkH5r2AznQ",
+              "subs": 69,
+              "views": 406,
+              "ageDays": 169.0300778587963,
+              "duration": 601
+            },
+            {
+              "id": "9Odj-XnKeas",
+              "title": "Sứa bất tử – sinh vật không thể chết? | Phim Tài Liệu 4K",
+              "channel": "Bí Ẩn Sinh Vật",
+              "channelId": "UC6j9XOEqhWfe29DAulbWV5A",
+              "subs": 97,
+              "views": 342,
+              "ageDays": 211.5357375810185,
+              "duration": 196
+            },
+            {
+              "id": "FhF_2-wiTqA",
+              "title": "Phép Màu Của Sự Sống: Vòng Luân Hồi Của Sứa Bất Tử (Turritopsis dohrnii) | Nature Documentary",
+              "channel": "Thế Giới Muôn Màu SCTV",
+              "channelId": "UCL2f8Fy-Q4xFX6w1MmjzSrw",
+              "subs": 126,
+              "views": 119,
+              "ageDays": 31.54960332175926,
+              "duration": 157
+            },
+            {
+              "id": "XuGqGcrleG8",
+              "title": "Khám phá loài sứa bất tử trên trái đất",
+              "channel": "lucid dream",
+              "channelId": "UCqv72fFZDOoqXMLM39KNftA",
+              "subs": 311,
+              "views": 79,
+              "ageDays": 568.5713162847222,
+              "duration": 165
+            },
+            {
+              "id": "KCHswDLTlsw",
+              "title": "Nếu Loài Sứa Này Bất Tử, Chúng Ta Có Thể Trường Sinh?",
+              "channel": "GOC TV",
+              "channelId": "UCWxr8POE1vorOV5iL_nn4BQ",
+              "subs": 0,
+              "views": 40,
+              "ageDays": 625.4052167476851,
+              "duration": 89
+            },
+            {
+              "id": "af9i6hHDSao",
+              "title": "Sự Thật Rùng Mình Về Sứa Bất Tử - Loài Sứa Có Thể Hồi Sinh Mãi Mãi",
+              "channel": "Vòng Đời Hoang Dã",
+              "channelId": "UCb4bDyGvm9RjunT1Kg6Og9Q",
+              "subs": 2,
+              "views": 30,
+              "ageDays": 31.549962118055557,
+              "duration": 170
+            },
+            {
+              "id": "Hc5j7I6d8K4",
+              "title": "😱 SỨA BẤT TỬ – Sinh Vật Có Thể QUAY NGƯỢC TUỔI TÁC! Bạn có tin???",
+              "channel": "Thiên Nhiên Kỳ Diệu",
+              "channelId": "UCkBsaiq2LnMZ4-5R2zragqQ",
+              "subs": 43,
+              "views": 22,
+              "ageDays": 27.734904247685186,
+              "duration": 107
+            }
+          ]
+        }
+      ],
+      "metrics": {
+        "n": 25,
+        "medianViews": 1543,
+        "medianViewsPerDay": 5.706977957613874,
+        "recentStrong": 1,
+        "smallWins": 0,
+        "outlier": 0.43944655581947745,
+        "bigShare": 0.04,
+        "channels": 25,
+        "medianAgeDays": 322.5688047106481,
+        "shortsShare": 0.44,
+        "medianDurationMin": 1.4833333333333334
+      },
+      "score": 19
+    }
+  ]
+}

@@ -1,0 +1,3556 @@
+{
+  "at": "2026-11-12T01:49:24.546Z",
+  "units": 1020,
+  "results": [
+    {
+      "id": "bi-an-vu-tru",
+      "name": "Bí ẩn vũ trụ chung",
+      "seeds": [
+        "bí ẩn vũ trụ"
+      ],
+      "suggestions": [
+        "bí ẩn vũ trụ",
+        "bí ẩn vũ trụ song song",
+        "bí ẩn vũ trụ vtv2",
+        "bí ẩn vũ trụ mới nhất",
+        "bí ẩn vũ trụ bao la",
+        "bí ẩn vũ trụ theo đức phật",
+        "bí ẩn vũ trụ chưa có lời hồi đáp",
+        "bí ẩn vũ trụ nguyên thủy",
+        "bí ẩn về vũ trụ",
+        "bí ẩn đa vũ trụ"
+      ],
+      "queries": [
+        {
+          "q": "bí ẩn vũ trụ",
+          "metrics": {
+            "n": 25,
+            "medianViews": 392331,
+            "medianViewsPerDay": 595.3140460571232,
+            "recentStrong": 6,
+            "smallWins": 6,
+            "outlier": 1.5669525925925927,
+            "bigShare": 0.04,
+            "channels": 11,
+            "medianAgeDays": 848.7348727430556,
+            "shortsShare": 0,
+            "medianDurationMin": 42.11666666666667
+          },
+          "videos": [
+            {
+              "id": "MwDAC7ko5L4",
+              "title": "Vũ trụ rộng lớn như thế nào? Phải chăng là 93 tỷ năm ánh sáng ? [Replay]",
+              "channel": "Top Thú vị",
+              "channelId": "UCJKgnlsVNeor0CEHvjpjiLg",
+              "subs": 387000,
+              "views": 2201805,
+              "ageDays": 1728.5757755208333,
+              "duration": 2832
+            },
+            {
+              "id": "SmTJCRPlkbQ",
+              "title": "Khám phá bí ẩn các hành tinh trong Hệ Mặt trời | Khoa học vũ trụ - Top thú vị |",
+              "channel": "Top Thú vị",
+              "channelId": "UCJKgnlsVNeor0CEHvjpjiLg",
+              "subs": 387000,
+              "views": 2126854,
+              "ageDays": 2238.5133565393517,
+              "duration": 1682
+            },
+            {
+              "id": "mEEJNG4uAPM",
+              "title": "Hiểu Toàn Bộ Lịch Sử Của Vũ Trụ Chỉ Trong 8 Phút",
+              "channel": "Soi Sáng",
+              "channelId": "UChQtq0f3T1peK2w4olNyWYw",
+              "subs": 4140000,
+              "views": 1439505,
+              "ageDays": 2201.4508565393517,
+              "duration": 481
+            },
+            {
+              "id": "IdoRD7VmZko",
+              "title": "Cái Nhìn SIÊU HÌNH ĐÁNG SỢ Bên Trong Hố Đen | Vũ Trụ Nguyên Thủy",
+              "channel": "CD Media - Khám Phá",
+              "channelId": "UCi_fjI2-_8eZ2XgSAU5gWXQ",
+              "subs": 675000,
+              "views": 1057693,
+              "ageDays": 984.5758449652777,
+              "duration": 1803
+            },
+            {
+              "id": "Rl5F2PENn8k",
+              "title": "Những Cấm Thư Vĩ Đại Tiết Lộ Bí Mật Khủng Khiếp về Lịch Sử Loài Người | Vũ Trụ Nguyên Thủy",
+              "channel": "CD Media - Khám Phá",
+              "channelId": "UCi_fjI2-_8eZ2XgSAU5gWXQ",
+              "subs": 675000,
+              "views": 1001233,
+              "ageDays": 1348.5757986689814,
+              "duration": 3380
+            },
+            {
+              "id": "zSyksP3E5lk",
+              "title": "Những bí ẩn lớn của Vũ trụ đã được giải mã  [Replay] | Khoa học vũ trụ - Top thú vị |",
+              "channel": "Top Thú vị",
+              "channelId": "UCJKgnlsVNeor0CEHvjpjiLg",
+              "subs": 387000,
+              "views": 791465,
+              "ageDays": 1999.575717650463,
+              "duration": 2960
+            },
+            {
+              "id": "Cfe3sNKLukE",
+              "title": "Tìm Kiếm Vũ Trụ Song Song Và 11 Chiều Không Gian Khác | Vũ Trụ Nguyên Thủy",
+              "channel": "CD Media - Khám Phá",
+              "channelId": "UCi_fjI2-_8eZ2XgSAU5gWXQ",
+              "subs": 675000,
+              "views": 736738,
+              "ageDays": 1292.950856539352,
+              "duration": 3007
+            },
+            {
+              "id": "qP_gF2flBsE",
+              "title": "Khám phá những bí ẩn lớn của Vũ trụ [Replay] | Khoa học vũ trụ - Top thú vị |",
+              "channel": "Top Thú vị",
+              "channelId": "UCJKgnlsVNeor0CEHvjpjiLg",
+              "subs": 387000,
+              "views": 628135,
+              "ageDays": 2021.5757755208333,
+              "duration": 2965
+            },
+            {
+              "id": "prSn2ZqCFtY",
+              "title": "KHÁM PHÁ HỐ ĐEN VŨ TRỤ | NHỮNG CON \"QUÁI VẬT\" NGOÀI KHÔNG GIAN",
+              "channel": "Vũ Trụ Bí Ẩn",
+              "channelId": "UCvlj0OTVYz-wdo5F8SIbjVQ",
+              "subs": 144000,
+              "views": 542966,
+              "ageDays": 676.9126736689815,
+              "duration": 617
+            },
+            {
+              "id": "q6gnzPaao1Q",
+              "title": "Hành Trình Đến Nơi Tận Cùng Vũ Trụ: Khám Phá Ranh Giới Của Không Gian",
+              "channel": "CD Media - Khám Phá",
+              "channelId": "UCi_fjI2-_8eZ2XgSAU5gWXQ",
+              "subs": 675000,
+              "views": 524134,
+              "ageDays": 812.5336458912037,
+              "duration": 1812
+            },
+            {
+              "id": "29o-27_xdeQ",
+              "title": "Chinh phục không gian - Những bí ẩn lớn của Vũ trụ [Replay] | Khoa học vũ trụ - Top thú vị |",
+              "channel": "Top Thú vị",
+              "channelId": "UCJKgnlsVNeor0CEHvjpjiLg",
+              "subs": 387000,
+              "views": 518725,
+              "ageDays": 1986.5759722800926,
+              "duration": 2970
+            },
+            {
+              "id": "NVQeDqFFCjk",
+              "title": "Tại Sao Vũ Trụ Lại Hoàn Hảo Đến Vậy? | Khoa Học Cho Giấc Ngủ.",
+              "channel": "Phi Hành Gia Ru Ngủ",
+              "channelId": "UCKVJioeXdfSKrxGw1oSVnIg",
+              "subs": 5710,
+              "views": 426100,
+              "ageDays": 323.4921412615741,
+              "duration": 2393
+            },
+            {
+              "id": "xF3PNhN-BcM",
+              "title": "Những bí ẩn lớn của Vũ trụ đã được giải mã [Replay] | Khoa học vũ trụ - Top thú vị |",
+              "channel": "Top Thú vị",
+              "channelId": "UCJKgnlsVNeor0CEHvjpjiLg",
+              "subs": 387000,
+              "views": 392331,
+              "ageDays": 2123.5758333912036,
+              "duration": 2527
+            },
+            {
+              "id": "5OuvFz_0ANU",
+              "title": "Tổng Hợp TOP 10 Những Sự Thật Vũ Trụ Hay Nhất",
+              "channel": "Vũ Trụ Bí Ẩn",
+              "channelId": "UCvlj0OTVYz-wdo5F8SIbjVQ",
+              "subs": 144000,
+              "views": 390534,
+              "ageDays": 656.0134144097223,
+              "duration": 514
+            },
+            {
+              "id": "wVBbiPdraJI",
+              "title": "Trái Đất Trước Những Gã Khổng Lồ – Vũ Trụ Rộng Lớn Đến Mức Nào?",
+              "channel": "Top Thú vị",
+              "channelId": "UCJKgnlsVNeor0CEHvjpjiLg",
+              "subs": 387000,
+              "views": 322997,
+              "ageDays": 86.56528940972223,
+              "duration": 916
+            },
+            {
+              "id": "KfuGQ93I3Z8",
+              "title": "10 Hiện Tượng Vũ Trụ “Không Thể Tồn Tại” Nhưng Lại Có Thật",
+              "channel": "Mê Vũ Trụ",
+              "channelId": "UC5kNRnzB5DhNCnNJi-AVgAA",
+              "subs": 4030,
+              "views": 308791,
+              "ageDays": 206.59657413194444,
+              "duration": 1433
+            },
+            {
+              "id": "Mi5JtBZFrSo",
+              "title": "Vũ trụ - Những bí ẩn lớn chưa có lời giải [Replay] | Khoa học vũ trụ - Top thú vị |",
+              "channel": "Top Thú vị",
+              "channelId": "UCJKgnlsVNeor0CEHvjpjiLg",
+              "subs": 387000,
+              "views": 301354,
+              "ageDays": 2010.5758796875,
+              "duration": 2640
+            },
+            {
+              "id": "Zuu4ZXa5xME",
+              "title": "NASA cảnh báo! 2024YR4 Có Thể Lao Vào Trái Đất Năm 2032 – Kịch Bản Kinh Hoàng Nhất 100 Năm! [Replay]",
+              "channel": "Top Thú vị",
+              "channelId": "UCJKgnlsVNeor0CEHvjpjiLg",
+              "subs": 387000,
+              "views": 218295,
+              "ageDays": 394.57518524305556,
+              "duration": 1898
+            },
+            {
+              "id": "2Wv16C6OkEw",
+              "title": "Giải mã những câu hỏi bí ẩn của Vũ trụ [Replay Q&A] | Khoa học vũ trụ - Top thú vị |",
+              "channel": "Top Thú vị",
+              "channelId": "UCJKgnlsVNeor0CEHvjpjiLg",
+              "subs": 387000,
+              "views": 199921,
+              "ageDays": 972.5550810763889,
+              "duration": 3100
+            },
+            {
+              "id": "qR3O3EAMPWw",
+              "title": "Khám phá sự rộng lớn của Vũ trụ và những bí ẩn chưa có lời giải | Khoa học vũ trụ - Top thú vị |",
+              "channel": "Top Thú vị",
+              "channelId": "UCJKgnlsVNeor0CEHvjpjiLg",
+              "subs": 387000,
+              "views": 150578,
+              "ageDays": 747.5751389467592,
+              "duration": 990
+            },
+            {
+              "id": "cGqkar3OPjY",
+              "title": "Bằng Chứng Cho Thấy Vũ Trụ Là Vô Tận? Điều Khoa Học Chưa Thể Giải Đáp",
+              "channel": "Hành Trình Giả Thuyết",
+              "channelId": "UCXLS35fZ3y8tf-cWdXMZOOg",
+              "subs": 11100,
+              "views": 136854,
+              "ageDays": 66.58805561342592,
+              "duration": 1345
+            },
+            {
+              "id": "BkVjEKlXRyQ",
+              "title": "19 Bí Ẩn Vũ Trụ- Con Người Vẫn Chưa Có Lời Giải Đáp Chính Xác",
+              "channel": "Thế Giới Chưa Giải Mã",
+              "channelId": "UCQZr0xbOMuUxyQnZp7_u-bA",
+              "subs": 2140,
+              "views": 117878,
+              "ageDays": 448.62805561342594,
+              "duration": 2837
+            },
+            {
+              "id": "YGWM-_wZpuc",
+              "title": "BẰNG CHỨNG Cho Thấy Vũ Trụ Là VÔ HẠN (Và Vì Sao Điều Đó Thật Đáng Sợ)",
+              "channel": "Giải Mã Vũ Trụ",
+              "channelId": "UCph7IS1edipvUVqmBcnLfIQ",
+              "subs": 1370,
+              "views": 111607,
+              "ageDays": 25.637685243055557,
+              "duration": 2636
+            },
+            {
+              "id": "Olj8im98b9g",
+              "title": "Những Bí Ẩn Lớn Nhất Của Vũ Trụ - Phim Tài Liệu Đầy Đủ 2026",
+              "channel": "Ngủ Cùng Tri Thức",
+              "channelId": "UCYhsPa3j5sHM-3IJZPvK_BQ",
+              "subs": 28100,
+              "views": 66230,
+              "ageDays": 284.5132060763889,
+              "duration": 12465
+            },
+            {
+              "id": "mAiwv_1MaV4",
+              "title": "13 Bí ẩn vũ trụ khiến giới khoa học 'Bó tay' | Khoa Học và Khám Phá",
+              "channel": "Khoa Học và Khám Phá",
+              "channelId": "UCD3eFIEcYHbthb1p0WCkqBQ",
+              "subs": 129000,
+              "views": 44975,
+              "ageDays": 848.7348727430556,
+              "duration": 13479
+            }
+          ]
+        }
+      ],
+      "metrics": {
+        "n": 25,
+        "medianViews": 392331,
+        "medianViewsPerDay": 595.3140460571232,
+        "recentStrong": 6,
+        "smallWins": 6,
+        "outlier": 1.5669525925925927,
+        "bigShare": 0.04,
+        "channels": 11,
+        "medianAgeDays": 848.7348727430556,
+        "shortsShare": 0,
+        "medianDurationMin": 42.11666666666667
+      },
+      "score": 82
+    },
+    {
+      "id": "ton618",
+      "name": "Hố đen lớn nhất TON 618",
+      "seeds": [
+        "hố đen lớn nhất vũ trụ"
+      ],
+      "suggestions": [
+        "hố đen lớn nhất vũ trụ",
+        "những hố đen lớn nhất vũ trụ",
+        "top 10 hố đen lớn nhất vũ trụ",
+        "hố đen lớn nhất",
+        "hố đen to nhất vũ trụ"
+      ],
+      "queries": [
+        {
+          "q": "hố đen lớn nhất vũ trụ",
+          "metrics": {
+            "n": 24,
+            "medianViews": 88541.5,
+            "medianViewsPerDay": 200.7169513512648,
+            "recentStrong": 7,
+            "smallWins": 2,
+            "outlier": 1.1950311387900356,
+            "bigShare": 0.08333333333333333,
+            "channels": 16,
+            "medianAgeDays": 726.5786231944444,
+            "shortsShare": 0.125,
+            "medianDurationMin": 14.516666666666667
+          },
+          "videos": [
+            {
+              "id": "l_JQQ_kil0A",
+              "title": "caocuongvu | 2 hố đen sắp va chạm vào nhau | Sự Thật Lạ Lùng Mà Bạn Chưa Bao Giờ Biết #shorts",
+              "channel": "caocuongvu",
+              "channelId": "UC_Dy8fg-yBhfxWYbTbz9eBg",
+              "subs": 1070000,
+              "views": 2998333,
+              "ageDays": 1480.5756428703703,
+              "duration": 39
+            },
+            {
+              "id": "IdoRD7VmZko",
+              "title": "Cái Nhìn SIÊU HÌNH ĐÁNG SỢ Bên Trong Hố Đen | Vũ Trụ Nguyên Thủy",
+              "channel": "CD Media - Khám Phá",
+              "channelId": "UCi_fjI2-_8eZ2XgSAU5gWXQ",
+              "subs": 675000,
+              "views": 1057693,
+              "ageDays": 984.5758049074074,
+              "duration": 1803
+            },
+            {
+              "id": "h8CkET1VDe8",
+              "title": "[REPLAY#13] Quái Vật Của Vũ Trụ - Hố Đen Siêu Khối Lượng | Thư Viện Thiên Văn",
+              "channel": "Thư Viện Thiên Văn",
+              "channelId": "UCGgHGWc9DKERMs3TeUH8Rmw",
+              "subs": 265000,
+              "views": 776836,
+              "ageDays": 1963.5132933333334,
+              "duration": 2936
+            },
+            {
+              "id": "prSn2ZqCFtY",
+              "title": "KHÁM PHÁ HỐ ĐEN VŨ TRỤ | NHỮNG CON \"QUÁI VẬT\" NGOÀI KHÔNG GIAN",
+              "channel": "Vũ Trụ Bí Ẩn",
+              "channelId": "UCvlj0OTVYz-wdo5F8SIbjVQ",
+              "subs": 144000,
+              "views": 542966,
+              "ageDays": 676.9126336111111,
+              "duration": 617
+            },
+            {
+              "id": "Eo7A_OCp9Lg",
+              "title": "Hố đen vũ trụ to lớn hơn bạn nghĩ 🤯 #Dukie #matnahuyenbi #Chuyenma #kinhdi #shorts",
+              "channel": "Mặt Nạ Huyền Bí",
+              "channelId": "UCf3oqmI6OTU2_OsB6R-_7NA",
+              "subs": 562000,
+              "views": 509769,
+              "ageDays": 858.99246,
+              "duration": 36
+            },
+            {
+              "id": "lnuqVNKDLkQ",
+              "title": "Hố Đen NUỐT CHỬNG Mặt Trời?! | Video Hay Nhất Tháng 10 | Giả Lập Vũ Trụ #2",
+              "channel": "Vũ Trụ Bí Ẩn",
+              "channelId": "UCvlj0OTVYz-wdo5F8SIbjVQ",
+              "subs": 144000,
+              "views": 505179,
+              "ageDays": 744.6587215740741,
+              "duration": 484
+            },
+            {
+              "id": "wVBbiPdraJI",
+              "title": "Trái Đất Trước Những Gã Khổng Lồ – Vũ Trụ Rộng Lớn Đến Mức Nào?",
+              "channel": "Top Thú vị",
+              "channelId": "UCJKgnlsVNeor0CEHvjpjiLg",
+              "subs": 387000,
+              "views": 322997,
+              "ageDays": 86.56524935185185,
+              "duration": 916
+            },
+            {
+              "id": "bAkJhby2tWQ",
+              "title": "Giải Thích Các Hố Đen ĐÁNG SỢ NHẤT VŨ TRỤ",
+              "channel": "Vũ Trụ Bí Ẩn",
+              "channelId": "UCvlj0OTVYz-wdo5F8SIbjVQ",
+              "subs": 144000,
+              "views": 299518,
+              "ageDays": 47.03426555555556,
+              "duration": 482
+            },
+            {
+              "id": "fFFyGcD1aAU",
+              "title": "TON 618 - Khi Trùm Cuối Hố Đen Lớn Nhất Vũ Trụ Xuất Hiện! 🌌",
+              "channel": "Hành Tinh Lắm Chuyện",
+              "channelId": "UCT_hKXkT8wOLx0H8OCoOjcA",
+              "subs": 44100,
+              "views": 250600,
+              "ageDays": 102.6174137037037,
+              "duration": 9
+            },
+            {
+              "id": "2aTGaDtp4Cs",
+              "title": "[REPAY#35] Tổng hợp tất cả về hố đen | Thư Viện Thiên Văn",
+              "channel": "Thư Viện Thiên Văn",
+              "channelId": "UCGgHGWc9DKERMs3TeUH8Rmw",
+              "subs": 265000,
+              "views": 199120,
+              "ageDays": 895.5342424074074,
+              "duration": 2511
+            },
+            {
+              "id": "EsxeVCRgGNI",
+              "title": "Siêu hố đen TON 618 lớn nhất vũ trụ | Khoa học vũ trụ - Top thú vị |",
+              "channel": "Top Thú vị",
+              "channelId": "UCJKgnlsVNeor0CEHvjpjiLg",
+              "subs": 387000,
+              "views": 154831,
+              "ageDays": 2510.5757933333334,
+              "duration": 610
+            },
+            {
+              "id": "Q2mM488yqqE",
+              "title": "Hố Đen LỚN Hay NHỎ Nguy Hiểm Hơn? 99% Mọi Người Trả Lời SAI!",
+              "channel": "VFacts",
+              "channelId": "UCf6gW1swSLhhsSQaOGNcM5w",
+              "subs": 1560000,
+              "views": 101245,
+              "ageDays": 181.61729796296297,
+              "duration": 929
+            },
+            {
+              "id": "EKK7LumMZEM",
+              "title": "Những hố đen bí ẩn bậc nhất Vũ trụ | Khoa học vũ trụ - Top thú vị |",
+              "channel": "Top Thú vị",
+              "channelId": "UCJKgnlsVNeor0CEHvjpjiLg",
+              "subs": 387000,
+              "views": 75838,
+              "ageDays": 2253.5757817592594,
+              "duration": 1305
+            },
+            {
+              "id": "PALA-7Cxxco",
+              "title": "Hố đen háu ăn nhất Vũ trụ nuốt chửng Trái đất trong 1 giây  | Khoa học vũ trụ - Top thú vị |",
+              "channel": "Top Thú vị",
+              "channelId": "UCJKgnlsVNeor0CEHvjpjiLg",
+              "subs": 387000,
+              "views": 73876,
+              "ageDays": 708.4985248148148,
+              "duration": 4351
+            },
+            {
+              "id": "GA9O4bVtbXo",
+              "title": "Phoenix A*, TON 618 Và Các Hố Đen Khổng Lồ Đáng Sợ Nhất",
+              "channel": "Mê Vũ Trụ",
+              "channelId": "UC5kNRnzB5DhNCnNJi-AVgAA",
+              "subs": 4030,
+              "views": 72462,
+              "ageDays": 184.52502944444444,
+              "duration": 1372
+            },
+            {
+              "id": "gIDhshK0ZUo",
+              "title": "Giải Mã Bí ẩn Hố Đen về Hố Đen Vũ Trụ - Hoạt Hình Khám Phá Khoa Học  Phim hoạt hình Hay Nhất 2020",
+              "channel": "Hoạt Hình Khám Phá Khoa Học Cùng Dr.Binocs",
+              "channelId": "UCdOm44eWmGXr78d9i3X-PtA",
+              "subs": 132000,
+              "views": 69303,
+              "ageDays": 2318.675260925926,
+              "duration": 212
+            },
+            {
+              "id": "sTi5wDLlmXM",
+              "title": "Sức mạnh của hố đen vũ trụ - VTV Khám phá thế giới",
+              "channel": "VTV2 thư viện phim khoa học",
+              "channelId": "UCb0gKQmLQn_WMKIQA_lTuWw",
+              "subs": 12800,
+              "views": 61224,
+              "ageDays": 953.4700062962963,
+              "duration": 2780
+            },
+            {
+              "id": "J2IWgxui3g0",
+              "title": "Hố đen lớn nhất vũ trụ TON 618 nặng gấp 66 tỷ lần Mặt trời | Top thú vị |",
+              "channel": "Top Thú vị",
+              "channelId": "UCJKgnlsVNeor0CEHvjpjiLg",
+              "subs": 387000,
+              "views": 53809,
+              "ageDays": 1323.554971574074,
+              "duration": 578
+            },
+            {
+              "id": "xb0y47G4bKw",
+              "title": "Bên Trong Hố Đen Lớn Nhất Vũ Trụ Có Gì? - Phoenix A | Hành Trình Đến Tận Cùng Vũ Trụ",
+              "channel": "Top Thú vị",
+              "channelId": "UCJKgnlsVNeor0CEHvjpjiLg",
+              "subs": 387000,
+              "views": 26966,
+              "ageDays": 150.57555027777778,
+              "duration": 1932
+            },
+            {
+              "id": "_ttyGoTaQX8",
+              "title": "Khám phá thế giới - Sức mạnh của hố đen vũ trụ",
+              "channel": "VTV2 Khám Phá Thế Giới",
+              "channelId": "UCOXF425mP9ZRfNiG24vGxWA",
+              "subs": 82000,
+              "views": 26629,
+              "ageDays": 946.9153187962963,
+              "duration": 2884
+            },
+            {
+              "id": "BC_qhktqvk8",
+              "title": "Tại Sao Phoenix A Lớn Đến Mức Khoa Học Không Thể Giải Thích?",
+              "channel": "Cosmos Vietnam",
+              "channelId": "UCjRWFPfQSeev1OOzZDnfnjg",
+              "subs": 2720,
+              "views": 26347,
+              "ageDays": 208.49654564814816,
+              "duration": 1860
+            },
+            {
+              "id": "Vgj17pFYNW8",
+              "title": "Người Vũ Trụ : Top 10 Hố Đen Khổng Lồ Nhất Vũ Trụ",
+              "channel": "Người Vũ Trụ",
+              "channelId": "UCwFmt7SSgWSy-sp3pk44LEQ",
+              "subs": 594,
+              "views": 2216,
+              "ageDays": 165.55492527777778,
+              "duration": 520
+            },
+            {
+              "id": "jlQZLe8hmS4",
+              "title": "Phoenix A : Hố Đen Lớn Nhất Vũ Trụ Có Thể Nuốt Chửng 10 Hệ Mặt Trời Trong Nháy Mắt",
+              "channel": "Mỗi Ngày Một Điều Hay",
+              "channelId": "UCIEFETclcRuIEOQY8iJGZrA",
+              "subs": 724,
+              "views": 1483,
+              "ageDays": 497.9296127777778,
+              "duration": 205
+            },
+            {
+              "id": "uGD4Rs4LzWg",
+              "title": "So sánh kích thước các Hố đen lớn nhất trong vũ trụ",
+              "channel": "Nhật Ký Vũ Trụ",
+              "channelId": "UCbSf3gd86gYuIaKIFHVnq5Q",
+              "subs": 73000,
+              "views": 158,
+              "ageDays": 189.6582586111111,
+              "duration": 826
+            }
+          ]
+        }
+      ],
+      "metrics": {
+        "n": 24,
+        "medianViews": 88541.5,
+        "medianViewsPerDay": 200.7169513512648,
+        "recentStrong": 7,
+        "smallWins": 2,
+        "outlier": 1.1950311387900356,
+        "bigShare": 0.08333333333333333,
+        "channels": 16,
+        "medianAgeDays": 726.5786231944444,
+        "shortsShare": 0.125,
+        "medianDurationMin": 14.516666666666667
+      },
+      "score": 58
+    },
+    {
+      "id": "jwst",
+      "name": "James Webb phát hiện",
+      "seeds": [
+        "kính james webb phát hiện"
+      ],
+      "suggestions": [
+        "kính james webb",
+        "kính viễn vọng james webb"
+      ],
+      "queries": [
+        {
+          "q": "kính james webb phát hiện",
+          "metrics": {
+            "n": 25,
+            "medianViews": 23711,
+            "medianViewsPerDay": 166.53745092042524,
+            "recentStrong": 6,
+            "smallWins": 2,
+            "outlier": 0.27584415584415584,
+            "bigShare": 0.08,
+            "channels": 18,
+            "medianAgeDays": 324.4916596990741,
+            "shortsShare": 0.16,
+            "medianDurationMin": 16.683333333333334
+          },
+          "videos": [
+            {
+              "id": "yb0b-X7DPrs",
+              "title": "[CHẤN ĐỘNG]: Kính viễn vọng James Webb mới gửi về hình ảnh ngày đầu tiên Thần tạo ra vũ trụ",
+              "channel": "Ms. Ruby",
+              "channelId": "UCU3F2ZrYI68UKPxaw63lrYg",
+              "subs": 421000,
+              "views": 294895,
+              "ageDays": 1340.471486087963,
+              "duration": 1410
+            },
+            {
+              "id": "lIsatoiGbXY",
+              "title": "Hình ảnh thực tế từ kính thiên văn James Webb🔭",
+              "channel": "5 Phút Biết Tuốt",
+              "channelId": "UC2No5mNzR-ec0UnIgSKthLA",
+              "subs": 172000,
+              "views": 197409,
+              "ageDays": 1145.666474513889,
+              "duration": 29
+            },
+            {
+              "id": "3b7_nMOGr6Y",
+              "title": "Phát hiện kinh ngạc của James Webb khiến thuyết Big Bang lung lay [Replay] | Top thú vị |",
+              "channel": "Top Thú vị",
+              "channelId": "UCJKgnlsVNeor0CEHvjpjiLg",
+              "subs": 387000,
+              "views": 173791,
+              "ageDays": 1043.5550624768518,
+              "duration": 2701
+            },
+            {
+              "id": "c7KYR8Req_s",
+              "title": "#1019 James Webb Lại Tìm Thấy \"MẸ CỦA MỌI THIÊN HÀ\" Ở Nơi Tận Cùng Thời Gian!!!",
+              "channel": "VFacts",
+              "channelId": "UCf6gW1swSLhhsSQaOGNcM5w",
+              "subs": 1560000,
+              "views": 147400,
+              "ageDays": 511.58189118055554,
+              "duration": 549
+            },
+            {
+              "id": "7jZY-qf_KDc",
+              "title": "Phát Hiện Chấn Động Từ Kính Viễn Vọng James Webb  - Chúng Ta Đang Sống Trong Một Hố Đen Khổng Lồ?",
+              "channel": "Kiến Thức Khoa Học",
+              "channelId": "UCZe3ENWy3lYHKSKcti2Reiw",
+              "subs": 25700,
+              "views": 108910,
+              "ageDays": 561.5755833101852,
+              "duration": 725
+            },
+            {
+              "id": "Iawt7jdEDI0",
+              "title": "Những Hình Ảnh Kinh Ngạc Từ James Webb – Chiếc Kính 10 Tỷ USD",
+              "channel": "Top Thú vị",
+              "channelId": "UCJKgnlsVNeor0CEHvjpjiLg",
+              "subs": 387000,
+              "views": 98862,
+              "ageDays": 27.575710625,
+              "duration": 1112
+            },
+            {
+              "id": "5j-3z0HXJhw",
+              "title": "James Webb Đã Nhìn Thấy Điều Khiến Cả Lý Thuyết Về Vũ Trụ Bị Lung Lay",
+              "channel": "Thư Viện Vũ Trụ",
+              "channelId": "UC9dxdhuurDx9Qychs9i2ITQ",
+              "subs": 5170,
+              "views": 86156,
+              "ageDays": 113.44949534722222,
+              "duration": 6933
+            },
+            {
+              "id": "oxiMlSR3lCU",
+              "title": "Kính viễn vọng James Webb hát hiện ánh đèn thành phố trong không gian - Đội ngũ NASA bị SỐC!",
+              "channel": "Soi Sáng",
+              "channelId": "UChQtq0f3T1peK2w4olNyWYw",
+              "subs": 4140000,
+              "views": 73986,
+              "ageDays": 556.1678055324074,
+              "duration": 7197
+            },
+            {
+              "id": "g8AcW0V-fII",
+              "title": "James Webb Phát Hiện Điều Không Tưởng - Đã Có Một Vũ Trụ Trước Big Bang? | Thế Giới Cổ Đại",
+              "channel": "Thế Giới Cổ Đại",
+              "channelId": "UCu35GwnNTL4GWrOslV3EIUg",
+              "subs": 436000,
+              "views": 72757,
+              "ageDays": 53.5756643287037,
+              "duration": 1802
+            },
+            {
+              "id": "dXgQ_YotVFE",
+              "title": "James webb phát hiện khả năng sinh sống trên Hành tinh K2-18b",
+              "channel": "Top Thú vị",
+              "channelId": "UCJKgnlsVNeor0CEHvjpjiLg",
+              "subs": 387000,
+              "views": 50817,
+              "ageDays": 400.8880717361111,
+              "duration": 52
+            },
+            {
+              "id": "FhuQ1Q69C8Y",
+              "title": "James Webb 10 tỷ USD vừa phát hiện điều không tưởng trong Vũ trụ",
+              "channel": "Top Thú vị",
+              "channelId": "UCJKgnlsVNeor0CEHvjpjiLg",
+              "subs": 387000,
+              "views": 45972,
+              "ageDays": 274.5755717361111,
+              "duration": 567
+            },
+            {
+              "id": "rJsYzKILxi0",
+              "title": "Đây Là Những Gì James Webb Nhìn Thấy – Chiếc Kính 10 Tỷ Đô Của NASA",
+              "channel": "Top Thú vị",
+              "channelId": "UCJKgnlsVNeor0CEHvjpjiLg",
+              "subs": 387000,
+              "views": 37337,
+              "ageDays": 186.5653634027778,
+              "duration": 1001
+            },
+            {
+              "id": "u7PObPWiPxM",
+              "title": "Kính Viễn Vọng James Webb Đã Nhìn Quá Sâu Vào Không Gian | Khoa Học Cho Giấc Ngủ.",
+              "channel": "Phi Hành Gia Ru Ngủ",
+              "channelId": "UCKVJioeXdfSKrxGw1oSVnIg",
+              "subs": 5710,
+              "views": 23711,
+              "ageDays": 333.4914629398148,
+              "duration": 6910
+            },
+            {
+              "id": "6TQeHx0erjY",
+              "title": "Những Bí Ẩn Mà Kính James Webb Khi Nhìn Sâu Vào Không Gian ?",
+              "channel": "Ngủ Cùng Tri Thức",
+              "channelId": "UCYhsPa3j5sHM-3IJZPvK_BQ",
+              "subs": 28100,
+              "views": 20951,
+              "ageDays": 386.5133842361111,
+              "duration": 6723
+            },
+            {
+              "id": "c_ZgLrppBPs",
+              "title": "Kính Viễn Vọng James Webb Đã Quét Sâu Vào Vũ Trụ, Những Gì Nó Phát Hiện Gây Sốc | TUYỆT MẬT TV",
+              "channel": "TUYỆT MẬT TV",
+              "channelId": "UCH9W_qeozd4C4drCMctpHZg",
+              "subs": 275000,
+              "views": 17134,
+              "ageDays": 378.65922914351853,
+              "duration": 914
+            },
+            {
+              "id": "wLX6GQc_9Qc",
+              "title": "Phát Hiện Mới Khó Tin Của Kính Viễn Vọng James Webb Về Vũ Trụ Khiến Giới Khoa Học Sốc | TUYỆT MẬT TV",
+              "channel": "TUYỆT MẬT TV",
+              "channelId": "UCH9W_qeozd4C4drCMctpHZg",
+              "subs": 275000,
+              "views": 15833,
+              "ageDays": 389.6592407175926,
+              "duration": 957
+            },
+            {
+              "id": "oHaCBMtfdmw",
+              "title": "Kính Viễn Vọng James Webb Minh Oan Cho Hubble Hay Vũ Trụ Đang Giấu Vật Lý Mới?",
+              "channel": "VŨ TRỤ NGẦM",
+              "channelId": "UC4vWPPrwwx8u6j9QyXYqdBA",
+              "subs": 6200,
+              "views": 10908,
+              "ageDays": 25.53397451388889,
+              "duration": 2600
+            },
+            {
+              "id": "hoar34dgk00",
+              "title": "James Webb Vừa Phát Hiện Điều Gì Đó Cổ Xưa Hơn Cả Vụ Nổ Big Bang | Kiến Thức Trước Khi Ngủ",
+              "channel": "Kiến Thức Trước Khi Ngủ",
+              "channelId": "UCXNQiHvll6djtOiU28lEMHA",
+              "subs": 11900,
+              "views": 8128,
+              "ageDays": 324.4916596990741,
+              "duration": 3205
+            },
+            {
+              "id": "bp0psQMCc1Y",
+              "title": "James Webb Đã Tìm Thấy Một Hành Tinh Có 99,7% Khả Năng Tồn Tại Sự Sống! | Kiến Thức Trước Khi Ngủ",
+              "channel": "Kiến Thức Trước Khi Ngủ",
+              "channelId": "UCXNQiHvll6djtOiU28lEMHA",
+              "subs": 11900,
+              "views": 4875,
+              "ageDays": 329.4926203472222,
+              "duration": 5614
+            },
+            {
+              "id": "pJ9EEs-T6bw",
+              "title": "James Webb Vừa Tìm Thấy Thứ Có Thể Viết Lại Lịch Sử Vũ Trụ",
+              "channel": "Kiến Thức Khoa Học",
+              "channelId": "UCZe3ENWy3lYHKSKcti2Reiw",
+              "subs": 25700,
+              "views": 2388,
+              "ageDays": 161.57576849537037,
+              "duration": 613
+            },
+            {
+              "id": "QZ7-5KKbhpM",
+              "title": "Kính James Webb Vừa Phát Hiện Thiên Hà Thách Thức Toàn Bộ Thuyết Big Bang! 🌌 #shorts",
+              "channel": "Kỳ Thú Khám Phá - Khoa Học & Bí Ẩn",
+              "channelId": "UCDnEMYzjKRwAGPFWQNU8LYQ",
+              "subs": 145,
+              "views": 1424,
+              "ageDays": 11.583048587962963,
+              "duration": 31
+            },
+            {
+              "id": "ref-iO0ZQQQ",
+              "title": "James Webb Vừa Quan Sát Lại Sao Mộc | Những Gì Nó Phát Hiện Đã Thay Đổi Mọi Thứ",
+              "channel": "Vũ Trụ Tĩnh Lặng",
+              "channelId": "UCpRjpA9t5GYvpw9Orl6K9dg",
+              "subs": 3850,
+              "views": 1062,
+              "ageDays": 1.502597199074074,
+              "duration": 5856
+            },
+            {
+              "id": "t_c0JRboBPA",
+              "title": "Kính James Webb Phát Hiện 6 'Thiên Hà Quái Vật' Thách Thức Big Bang #Shorts",
+              "channel": "Giải Mã Thế Giới",
+              "channelId": "UCnB2vAkRc5TZX6ybd2HTw9Q",
+              "subs": 0,
+              "views": 748,
+              "ageDays": 1,
+              "duration": 45
+            },
+            {
+              "id": "fUBmzjjW2FM",
+              "title": "Kính James Webb phát hiện điều bất thường: Hố đen có trước cả thiên hà?",
+              "channel": "Thông Não Vật Lý",
+              "channelId": "UCooh6hWZ-opF5y_jyIELoag",
+              "subs": 76,
+              "views": 5,
+              "ageDays": 24.501717569444445,
+              "duration": 402
+            },
+            {
+              "id": "e6_eijBP0tA",
+              "title": "Kính James Webb phát hiện thiên hà không chứa vật chất tối: Nghịch lý vũ trụ?",
+              "channel": "GIẢI MÃ VŨ TRỤ",
+              "channelId": "UCuVBAIPYIPr0UrUf62AQLKA",
+              "subs": 944,
+              "views": 0,
+              "ageDays": 2.9256643287037036,
+              "duration": 655
+            }
+          ]
+        }
+      ],
+      "metrics": {
+        "n": 25,
+        "medianViews": 23711,
+        "medianViewsPerDay": 166.53745092042524,
+        "recentStrong": 6,
+        "smallWins": 2,
+        "outlier": 0.27584415584415584,
+        "bigShare": 0.08,
+        "channels": 18,
+        "medianAgeDays": 324.4916596990741,
+        "shortsShare": 0.16,
+        "medianDurationMin": 16.683333333333334
+      },
+      "score": 52
+    },
+    {
+      "id": "betelgeuse",
+      "name": "Betelgeuse nổ",
+      "seeds": [
+        "sao betelgeuse"
+      ],
+      "suggestions": [
+        "sao betelgeuse",
+        "ngôi sao betelgeuse"
+      ],
+      "queries": [
+        {
+          "q": "sao betelgeuse",
+          "metrics": {
+            "n": 25,
+            "medianViews": 24618,
+            "medianViewsPerDay": 90.34661897520728,
+            "recentStrong": 6,
+            "smallWins": 4,
+            "outlier": 0.711,
+            "bigShare": 0.04,
+            "channels": 19,
+            "medianAgeDays": 145.57593244212964,
+            "shortsShare": 0.48,
+            "medianDurationMin": 1.3833333333333333
+          },
+          "videos": [
+            {
+              "id": "JS3YergpMwg",
+              "title": "[Vietsub + Lyrics + Romanji] Betelgeuse ベテルギウス - Yuuri 優里 [SUPER RICH OST]",
+              "channel": "Téppu's Corner",
+              "channelId": "UChm4oy54L89jis-z8lhmW7Q",
+              "subs": 470,
+              "views": 473511,
+              "ageDays": 1850.4999949421297,
+              "duration": 235
+            },
+            {
+              "id": "ykpRMx2MS2k",
+              "title": "Ngôi sao Betelgeuse phát nổ",
+              "channel": "5 Phút Biết Tuốt",
+              "channelId": "UC2No5mNzR-ec0UnIgSKthLA",
+              "subs": 172000,
+              "views": 337817,
+              "ageDays": 1043.610492627315,
+              "duration": 38
+            },
+            {
+              "id": "jBE7kaQmlX8",
+              "title": "Ngôi sao có thể PHÁT NỔ?! #vutru #cothebanchuabiet #khampha #science #vutrubian",
+              "channel": "Vũ Trụ Bí Ẩn",
+              "channelId": "UCvlj0OTVYz-wdo5F8SIbjVQ",
+              "subs": 144000,
+              "views": 313122,
+              "ageDays": 529.8987912384259,
+              "duration": 52
+            },
+            {
+              "id": "N5_idy_HggQ",
+              "title": "Ngôi sao sáng nhất bầu trời Betelgeuse sắp nổ tung | Khoa học vũ trụ - Top thú vị |",
+              "channel": "Top Thú vị",
+              "channelId": "UCJKgnlsVNeor0CEHvjpjiLg",
+              "subs": 387000,
+              "views": 226551,
+              "ageDays": 2507.5758514236113,
+              "duration": 655
+            },
+            {
+              "id": "oMOcsA0oyKU",
+              "title": "Siêu sao Betelgeuse sẽ sớm phát nổ trên bầu trời [Replay] | Khoa học vũ trụ - Top thú vị |",
+              "channel": "Top Thú vị",
+              "channelId": "UCJKgnlsVNeor0CEHvjpjiLg",
+              "subs": 387000,
+              "views": 85673,
+              "ageDays": 1145.5547171643518,
+              "duration": 2897
+            },
+            {
+              "id": "71Bl6IoinVY",
+              "title": "Siêu Sao Khổng Lồ Betelgeuse Có Người Bạn Đồng Hành Bí Ẩn",
+              "channel": "Top Thú vị",
+              "channelId": "UCJKgnlsVNeor0CEHvjpjiLg",
+              "subs": 387000,
+              "views": 79034,
+              "ageDays": 145.57593244212964,
+              "duration": 2886
+            },
+            {
+              "id": "y6h95z6Ks10",
+              "title": "If Betelgeuse Replaced Our Sun 💀 | Star Size Comparison",
+              "channel": "How Big, Really?",
+              "channelId": "UCo-p4Ryxabve7o95l7v7M1w",
+              "subs": 2990,
+              "views": 78184,
+              "ageDays": 10.888085219907408,
+              "duration": 19
+            },
+            {
+              "id": "xnBXNcki1wI",
+              "title": "The Five-Star Chaos",
+              "channel": "Lens Scientific",
+              "channelId": "UC43oGIRMd-A8adDQ9XvlBRQ",
+              "subs": 18000,
+              "views": 56074,
+              "ageDays": 1,
+              "duration": 31
+            },
+            {
+              "id": "fEod14guqe8",
+              "title": "When Betelgeuse Explodes: Earth’s Second Moon!",
+              "channel": "Therova",
+              "channelId": "UCqd7DaQyCaBxk6G_agh1oSQ",
+              "subs": 12800,
+              "views": 55831,
+              "ageDays": 41.712321331018515,
+              "duration": 8
+            },
+            {
+              "id": "x78S3M1rSx8",
+              "title": "Betelgeuse – Gã Khổng Lồ Đỏ Trước Vụ Nổ Siêu Tân Tinh",
+              "channel": "Top Thú vị",
+              "channelId": "UCJKgnlsVNeor0CEHvjpjiLg",
+              "subs": 387000,
+              "views": 37415,
+              "ageDays": 108.5759440162037,
+              "duration": 1248
+            },
+            {
+              "id": "hhKU1gT6Yss",
+              "title": "Phát hiện chấn động: Siêu sao Betelgeuse có người bạn đồng hành bí ẩn | Top thú vị |",
+              "channel": "Top Thú vị",
+              "channelId": "UCJKgnlsVNeor0CEHvjpjiLg",
+              "subs": 387000,
+              "views": 29433,
+              "ageDays": 450.5750991087963,
+              "duration": 840
+            },
+            {
+              "id": "D5j8PRicOX4",
+              "title": "Ngôi sao Betelgeuse bật sáng trở lại bụi vũ trụ không phải là thủ phạm |Khoa học vũ trụ -Top thú vị|",
+              "channel": "Top Thú vị",
+              "channelId": "UCJKgnlsVNeor0CEHvjpjiLg",
+              "subs": 387000,
+              "views": 28121,
+              "ageDays": 2322.5758398495373,
+              "duration": 666
+            },
+            {
+              "id": "s_2rMhK4Djw",
+              "title": "Nếu Một Ngôi Sao Gần Ta Phát Nổ 💥#shorts  #whatif #ifvn",
+              "channel": "IfVN",
+              "channelId": "UC8RZBH29UNDE2zkQOpRqQ8Q",
+              "subs": 392,
+              "views": 24618,
+              "ageDays": 3.5755736458333334,
+              "duration": 59
+            },
+            {
+              "id": "nZympkaBHQc",
+              "title": "Siêu sao Betelgeuse có thể có một người bạn đồng hành | Khoa học vũ trụ - Top thú vị |",
+              "channel": "Top Thú vị",
+              "channelId": "UCJKgnlsVNeor0CEHvjpjiLg",
+              "subs": 387000,
+              "views": 15047,
+              "ageDays": 797.5752727199074,
+              "duration": 565
+            },
+            {
+              "id": "Q-FZf51iRdQ",
+              "title": "Siêu Tân Tinh của Betelgeuse Có Thể Gây Ra Kỷ Băng Hà Trên Trái đất",
+              "channel": "Soi Sáng",
+              "channelId": "UChQtq0f3T1peK2w4olNyWYw",
+              "subs": 4140000,
+              "views": 13333,
+              "ageDays": 1219.659126886574,
+              "duration": 553
+            },
+            {
+              "id": "bZ99OU6MTN8",
+              "title": "Carl Sagan: The Red Giant Star Betelgeuse (1990 Cosmos Update)",
+              "channel": "Saganism",
+              "channelId": "UCWd_xol4qfDmgqIARlqCOfQ",
+              "subs": 72400,
+              "views": 9564,
+              "ageDays": 1,
+              "duration": 55
+            },
+            {
+              "id": "XBQWn6JKm7c",
+              "title": "Would Betelgeuse Be Visible in Daylight?",
+              "channel": "Cats In Space",
+              "channelId": "UCyxStM3EQZgYD4nBIEu4KLw",
+              "subs": 25,
+              "views": 7892,
+              "ageDays": 3.4893352199074075,
+              "duration": 43
+            },
+            {
+              "id": "tXXV67bTi6A",
+              "title": "🌟 Ngôi sao sắp nổ rực sáng cả ban ngày| Betelgeuse   #vutru #space #shorts #khampha #vutrutrongdau",
+              "channel": "Vũ Trụ Trong Đầu",
+              "channelId": "UClzT03bwFxkvND7Nfe_E72g",
+              "subs": 5170,
+              "views": 6892,
+              "ageDays": 451.91958984953703,
+              "duration": 37
+            },
+            {
+              "id": "8gKKUdUkh2w",
+              "title": "[Ftvh] Mô phỏng sao Betelgeuse phát nổ khi quan sát từ Trái Đất",
+              "channel": "Ftvh - Vũ trụ trong tầm tay",
+              "channelId": "UCMRy55cgIkLgSXjxATIQjIw",
+              "subs": 6180,
+              "views": 6325,
+              "ageDays": 3940.5430504976853,
+              "duration": 60
+            },
+            {
+              "id": "d-0cDLKNZj8",
+              "title": "Trái Đất nhỏ bé cỡ nào? Đặt cạnh Sao Mộc, Mặt Trời và Betelgeuse",
+              "channel": "Bí Mật Vũ Trụ | Cosmic Secrets",
+              "channelId": "UCpYH3s4buHHUnAXXr8cPCKA",
+              "subs": 537,
+              "views": 1455,
+              "ageDays": 1,
+              "duration": 32
+            },
+            {
+              "id": "caLPf-idtv8",
+              "title": "Ngôi sao Betelgeuse vừa nổ tung một phần bề mặt",
+              "channel": "Vũ trụ tàn khốc",
+              "channelId": "UChkQVO3J0-M8R1c1tA3KA8w",
+              "subs": 196,
+              "views": 1239,
+              "ageDays": 20.614323645833334,
+              "duration": 83
+            },
+            {
+              "id": "YSCHSddLUaI",
+              "title": "Betelgeuse — Ngôi Sao Có Thể Phát Nổ Trong 100.000 Năm Tới 💥⭐",
+              "channel": "SpaceViet",
+              "channelId": "UCofE9Qy6LGHWjVS3XJSU6PQ",
+              "subs": 435,
+              "views": 711,
+              "ageDays": 67.72872179398148,
+              "duration": 13
+            },
+            {
+              "id": "D4mURHL_G4c",
+              "title": "Vì Sao Betelgeuse Khiến Cả Thế Giới Hoảng Loạn? SN 2024ggi Giải Mã",
+              "channel": "Vũ Trụ Kỳ Thú ",
+              "channelId": "UCSyMdqKni_4fqkANAANHUPw",
+              "subs": 1450,
+              "views": 197,
+              "ageDays": 110.61756438657407,
+              "duration": 1893
+            },
+            {
+              "id": "OLlvCeLKbfk",
+              "title": "Betelgeuse Không Hề Cô Độc, Bí Mật Ẩn Sau Ngôi Sao Sắp Chết | Giải Mã Bí Ẩn",
+              "channel": "Giải Mã Bí Ẩn",
+              "channelId": "UCqRhKEddERXerCLTfyX2fcw",
+              "subs": 2240,
+              "views": 61,
+              "ageDays": 36.57579355324074,
+              "duration": 674
+            },
+            {
+              "id": "ToD4mnrRZjg",
+              "title": "Betelgeuse – Ngôi Sao Sắp Nổ! & Cuộc Đời Huy Hoàng",
+              "channel": "Vũ trụ, Big Bang & Cú Ấn nhầm",
+              "channelId": "UCRQmT5NiNyCmRHrOougJzKw",
+              "subs": 605,
+              "views": 7,
+              "ageDays": 403.5593815162037,
+              "duration": 210
+            }
+          ]
+        }
+      ],
+      "metrics": {
+        "n": 25,
+        "medianViews": 24618,
+        "medianViewsPerDay": 90.34661897520728,
+        "recentStrong": 6,
+        "smallWins": 4,
+        "outlier": 0.711,
+        "bigShare": 0.04,
+        "channels": 19,
+        "medianAgeDays": 145.57593244212964,
+        "shortsShare": 0.48,
+        "medianDurationMin": 1.3833333333333333
+      },
+      "score": 52
+    },
+    {
+      "id": "oumuamua",
+      "name": "Oumuamua vật thể lạ",
+      "seeds": [
+        "oumuamua"
+      ],
+      "suggestions": [
+        "oumuamua",
+        "oumuamua là gì",
+        "oumuamua asteroid",
+        "oumuamua nasa",
+        "oumuamua alex hamlin",
+        "oumuamua theory",
+        "oumuamua real video",
+        "oumuamua pronunciation",
+        "oumuamua 2017",
+        "oumuamua history"
+      ],
+      "queries": [
+        {
+          "q": "oumuamua",
+          "metrics": {
+            "n": 25,
+            "medianViews": 88121,
+            "medianViewsPerDay": 133.92093769006627,
+            "recentStrong": 3,
+            "smallWins": 3,
+            "outlier": 0.4117803738317757,
+            "bigShare": 0.32,
+            "channels": 24,
+            "medianAgeDays": 528.0549571643519,
+            "shortsShare": 0.32,
+            "medianDurationMin": 8.783333333333333
+          },
+          "videos": [
+            {
+              "id": "rfi3w9Bzwik",
+              "title": "The story of 'Oumuamua, the first visitor from another star system | Karen J. Meech | TED",
+              "channel": "TED",
+              "channelId": "UCAuUUnT6oDeKwE6v1NGQxug",
+              "subs": 28000000,
+              "views": 7947315,
+              "ageDays": 3037.234991886574,
+              "duration": 805
+            },
+            {
+              "id": "u4tzK89ZfmA",
+              "title": "Everything We Know About 'Oumuamua",
+              "channel": "Astrum",
+              "channelId": "UC-9b7aDP6ZN0coj9-xFnrtw",
+              "subs": 2910000,
+              "views": 6831021,
+              "ageDays": 568.4082210532407,
+              "duration": 1873
+            },
+            {
+              "id": "D1YDOx_64go",
+              "title": "Oumuamua - \"Is this thing an Alien Spaceship?\" 🤔 w/Neil deGrasse Tyson #alien #spacecraft",
+              "channel": "Cosmology",
+              "channelId": "UCtcoCvwQg18sxlJYS00jhgw",
+              "subs": 251000,
+              "views": 1844844,
+              "ageDays": 1004.3330011458334,
+              "duration": 44
+            },
+            {
+              "id": "L007NADsqcQ",
+              "title": "Was ‘Oumuamua an Alien Ship? Everything We Know So Far",
+              "channel": "Destiny",
+              "channelId": "UCIFtADcWrOApqrsinzPoOfA",
+              "subs": 2010000,
+              "views": 1783477,
+              "ageDays": 515.3673414236112,
+              "duration": 2476
+            },
+            {
+              "id": "I5F16guZHJw",
+              "title": "Oumuamua | #spaceknowledge #sciencefacts #space #oumuamua",
+              "channel": "SpaceoNomy",
+              "channelId": "UCXPBwxNCb-3gpgzeYxOSxug",
+              "subs": 12800,
+              "views": 1032225,
+              "ageDays": 1009.5654895717593,
+              "duration": 57
+            },
+            {
+              "id": "nAlCB3fB6W4",
+              "title": "Oumuamua - A mysterious object from another star | DW Documentary",
+              "channel": "DW Documentary",
+              "channelId": "UCW39zufHfsuGgpLviKh297Q",
+              "subs": 6530000,
+              "views": 542270,
+              "ageDays": 181.40839466435185,
+              "duration": 2597
+            },
+            {
+              "id": "POQmSRL8Z4M",
+              "title": "Scientists Solve the Mystery Behind the Oumuamua 'Alien Spacecraft' Comet",
+              "channel": "TIME",
+              "channelId": "UC8Su5vZCXWRag13H53zWVwA",
+              "subs": 1600000,
+              "views": 317861,
+              "ageDays": 1329.1825729050927,
+              "duration": 95
+            },
+            {
+              "id": "va6eXDSbzys",
+              "title": "Oumuamua: Visitor from Interstellar Space | Free Documentary Space",
+              "channel": "Free Documentary - Space",
+              "channelId": "UC7H3Ooesb6KcQ4nMjXOXwew",
+              "subs": 54100,
+              "views": 307390,
+              "ageDays": 151.57602197916665,
+              "duration": 3152
+            },
+            {
+              "id": "MvCwm1Z9FHU",
+              "title": "The Cosmic Enigma: Is Oumuamua an Alien Spacecraft?",
+              "channel": "MRU INK",
+              "channelId": "UCLvZvItFpRUHNfPUuokJ64w",
+              "subs": 44000,
+              "views": 230286,
+              "ageDays": 805.7663113310185,
+              "duration": 28
+            },
+            {
+              "id": "aakIV3M4UUo",
+              "title": "Güneş Sistemine Giren Oumuamua Bir Uzay Gemisi Miydi? Şimdiye Kadar Bildiğimiz Her Şey",
+              "channel": "Aklınızda Bulunsun",
+              "channelId": "UCvv-JPTNKH8Inaf_WutvURA",
+              "subs": 1220000,
+              "views": 209332,
+              "ageDays": 478.3032789236111,
+              "duration": 924
+            },
+            {
+              "id": "TKTMFtj4qdE",
+              "title": "Oumuamua vật thể bay kỳ lạ \"Đến từ ngoài vũ trụ\" #shorts",
+              "channel": "Mình Là Nguyên ",
+              "channelId": "UConzHPIPedm-FhL8rlCHQoQ",
+              "subs": 342000,
+              "views": 187819,
+              "ageDays": 1404.8673645717593,
+              "duration": 45
+            },
+            {
+              "id": "MhqYu61AdBA",
+              "title": "If Oumuamua Landed on the Earth I",
+              "channel": "ZoomVision",
+              "channelId": "UCJLiyHqjrAPTRgcwcoX3dvg",
+              "subs": 11800,
+              "views": 161534,
+              "ageDays": 1328.4708136458332,
+              "duration": 25
+            },
+            {
+              "id": "UibD0fsBxp4",
+              "title": "The oumuamua ☠️ #space #shorts #universe",
+              "channel": "Galactic Mysteries ",
+              "channelId": "UCA2OY1sigEKf-sTJIsssY_A",
+              "subs": 214000,
+              "views": 88121,
+              "ageDays": 447.4713807638889,
+              "duration": 14
+            },
+            {
+              "id": "pfQQkCir7w4",
+              "title": "Oumuamua – Vật Thể Liên Sao Kỳ Lạ Nhất Từng Ghé Thăm Hệ Mặt Trời | Replay |",
+              "channel": "Top Thú vị",
+              "channelId": "UCJKgnlsVNeor0CEHvjpjiLg",
+              "subs": 387000,
+              "views": 66967,
+              "ageDays": 298.57482983796297,
+              "duration": 1802
+            },
+            {
+              "id": "7HBmsmi4tDw",
+              "title": "Animation of `Oumuamua passing through the Solar System",
+              "channel": "European Southern Observatory (ESO)",
+              "channelId": "UCIhYoC2VIAJqCkoIWNHBQ3Q",
+              "subs": 262000,
+              "views": 40866,
+              "ageDays": 3057.4885219791668,
+              "duration": 80
+            },
+            {
+              "id": "w86qrqpMEXM",
+              "title": "Các nhà khoa học cuối cùng đã giải mã được bí mật của Oumuamua",
+              "channel": "Soi Sáng",
+              "channelId": "UChQtq0f3T1peK2w4olNyWYw",
+              "subs": 4140000,
+              "views": 35787,
+              "ageDays": 933.7422604050926,
+              "duration": 512
+            },
+            {
+              "id": "X8D1R-_Eans",
+              "title": "What 'Oumuamua actually was?😮☄️ #space #alien #asteroid #oumuamua #interstellar #shorts #universe",
+              "channel": "Astro Space",
+              "channelId": "UCtvGKa2q4VrYwb1A_5ucfvA",
+              "subs": 41,
+              "views": 33602,
+              "ageDays": 794.5564849421296,
+              "duration": 10
+            },
+            {
+              "id": "F2VM2QwosGs",
+              "title": "Tất Cả Những Điều Ta Biết Về Oumuamua - Sứ Giả Đến Từ Các Vì Sao",
+              "channel": "Vũ Trụ Bí Ẩn",
+              "channelId": "UCvlj0OTVYz-wdo5F8SIbjVQ",
+              "subs": 144000,
+              "views": 28892,
+              "ageDays": 528.0549571643519,
+              "duration": 527
+            },
+            {
+              "id": "g8npQCI70-U",
+              "title": "The Mystery of Oumuamua: Asteroid, comet, or interstellar probe? | हिन्दी",
+              "channel": "Untold Brahmanda",
+              "channelId": "UCqgCS1fyU_pSPJIKPrGK1sA",
+              "subs": 6940,
+              "views": 12402,
+              "ageDays": 92.60687846064815,
+              "duration": 2196
+            },
+            {
+              "id": "vx0v-SJ46G8",
+              "title": "Các nhà khoa học cuối cùng đã giải mã được bí mật của Oumuamua",
+              "channel": "Soi Sáng",
+              "channelId": "UChQtq0f3T1peK2w4olNyWYw",
+              "subs": 4140000,
+              "views": 6060,
+              "ageDays": 907.7003969791666,
+              "duration": 59
+            },
+            {
+              "id": "0_Sq0Y8C0uo",
+              "title": "Oumuamua - Tàu vũ trụ ngoài hành tinh? Giải mã bí ẩn và những phát hiện mới nhất",
+              "channel": "Tri Thức Việt",
+              "channelId": "UC9C33MzaZMF1tadF4zTXliQ",
+              "subs": 69300,
+              "views": 4775,
+              "ageDays": 446.5758483680556,
+              "duration": 2330
+            },
+            {
+              "id": "-4qsBuLcH54",
+              "title": "Oumuamua — Vật Thể Liên Sao Bí ẩN Đầu Tiên Đi Qua Hệ Mặt Trời",
+              "channel": "Kiến Thức Trước Khi Ngủ",
+              "channelId": "UCXNQiHvll6djtOiU28lEMHA",
+              "subs": 11900,
+              "views": 2823,
+              "ageDays": 198.49258447916668,
+              "duration": 3482
+            },
+            {
+              "id": "19wMafKrJLA",
+              "title": "Điều Gì Đã Đẩy Oumuamua Nhanh Hơn Cả Lực Hấp Dẫn Mặt Trời?",
+              "channel": "Cosmos Vietnam",
+              "channelId": "UCjRWFPfQSeev1OOzZDnfnjg",
+              "subs": 2720,
+              "views": 1513,
+              "ageDays": 148.53423957175926,
+              "duration": 2246
+            },
+            {
+              "id": "py62x3gbdDI",
+              "title": "Vật thể liên sao Oumuamua tăng tốc bí ẩn rời Hệ Mặt Trời",
+              "channel": "Vũ trụ tàn khốc",
+              "channelId": "UChkQVO3J0-M8R1c1tA3KA8w",
+              "subs": 196,
+              "views": 1489,
+              "ageDays": 32.15576734953704,
+              "duration": 71
+            },
+            {
+              "id": "wYicof-fcXo",
+              "title": "James Webb Telescope Announces First Real Image of Oumuamua",
+              "channel": "Space Extreme",
+              "channelId": "UC7upsmHAtqB2xgbByMw8HPA",
+              "subs": 6720,
+              "views": 321,
+              "ageDays": 397.95014234953703,
+              "duration": 830
+            }
+          ]
+        }
+      ],
+      "metrics": {
+        "n": 25,
+        "medianViews": 88121,
+        "medianViewsPerDay": 133.92093769006627,
+        "recentStrong": 3,
+        "smallWins": 3,
+        "outlier": 0.4117803738317757,
+        "bigShare": 0.32,
+        "channels": 24,
+        "medianAgeDays": 528.0549571643519,
+        "shortsShare": 0.32,
+        "medianDurationMin": 8.783333333333333
+      },
+      "score": 49
+    },
+    {
+      "id": "ngoai-hanh-tinh",
+      "name": "Người ngoài hành tinh / tín hiệu",
+      "seeds": [
+        "tín hiệu ngoài hành tinh"
+      ],
+      "suggestions": [
+        "tín hiệu ngoài hành tinh"
+      ],
+      "queries": [
+        {
+          "q": "tín hiệu ngoài hành tinh",
+          "metrics": {
+            "n": 25,
+            "medianViews": 85261,
+            "medianViewsPerDay": 245.65977183318103,
+            "recentStrong": 6,
+            "smallWins": 0,
+            "outlier": 0.25204359673024523,
+            "bigShare": 0.16,
+            "channels": 15,
+            "medianAgeDays": 425.5749484490741,
+            "shortsShare": 0.04,
+            "medianDurationMin": 21.483333333333334
+          },
+          "videos": [
+            {
+              "id": "CMP80XwBdeY",
+              "title": "Người ngoài hành tinh...là có thật? | VTVWDB",
+              "channel": "VTV Thời Tiết",
+              "channelId": "UCorwNWKVwJ9VM7VYuACq3bA",
+              "subs": 924000,
+              "views": 1603698,
+              "ageDays": 756.5024947453704,
+              "duration": 162
+            },
+            {
+              "id": "M6DaDjg1MFk",
+              "title": "Bí Ẩn Vụ UFO Rơi Ở Brazil: Người Ngoài Hành Tinh Bị Bắt Sống | Vũ Trụ Nguyên Thủy",
+              "channel": "CD Media - Khám Phá",
+              "channelId": "UCi_fjI2-_8eZ2XgSAU5gWXQ",
+              "subs": 675000,
+              "views": 1340353,
+              "ageDays": 830.5340688194444,
+              "duration": 1808
+            },
+            {
+              "id": "fIKZHmf3KBY",
+              "title": "caocuongvu | Tín hiệu của người ngoài hành tinh | Sự Thật Là Lùng Mà Bạn Chưa Bao Giờ Biết #shorts",
+              "channel": "caocuongvu",
+              "channelId": "UC_Dy8fg-yBhfxWYbTbz9eBg",
+              "subs": 1070000,
+              "views": 859051,
+              "ageDays": 1887.9925641898149,
+              "duration": 50
+            },
+            {
+              "id": "uGJ4XZk9ycQ",
+              "title": "Sự thật đáng sợ về người ngoài hành tinh vừa được Elon Musk tiết lộ! | Thiên Hà TV",
+              "channel": "THIÊN HÀ TV",
+              "channelId": "UCTniCbwkP-Hc3lSPiI9tU6Q",
+              "subs": 415000,
+              "views": 798453,
+              "ageDays": 847.7290225231482,
+              "duration": 12697
+            },
+            {
+              "id": "OY8AZUgpg_M",
+              "title": "Những thuyết âm mưu nổi tiếng nhất về người ngoài hành tinh",
+              "channel": "Vui Vẻ",
+              "channelId": "UCw0YZ5HG7zOJsV3ZMRZZwvA",
+              "subs": 1270000,
+              "views": 742989,
+              "ageDays": 219.571499375,
+              "duration": 1324
+            },
+            {
+              "id": "7x6btZ2nzSQ",
+              "title": "Những thuyết âm mưu nổi tiếng nhất về người ngoài hành tinh (Phần 2)",
+              "channel": "Vui Vẻ",
+              "channelId": "UCw0YZ5HG7zOJsV3ZMRZZwvA",
+              "subs": 1270000,
+              "views": 697774,
+              "ageDays": 174.57008733796297,
+              "duration": 1373
+            },
+            {
+              "id": "22Ar-Ag2ZuY",
+              "title": "Bằng chứng tốt nhất chứng minh người ngoài hành tinh tồn tại | Thiên Hà TV",
+              "channel": "THIÊN HÀ TV",
+              "channelId": "UCTniCbwkP-Hc3lSPiI9tU6Q",
+              "subs": 415000,
+              "views": 208783,
+              "ageDays": 868.4067655787037,
+              "duration": 1289
+            },
+            {
+              "id": "I50F5NHt0w4",
+              "title": "Khoa học bàng hoàng trước tín hiệu lạ từ Vũ trụ: Sự thật là gì ? [Replay] | Top thú vị |",
+              "channel": "Top Thú vị",
+              "channelId": "UCJKgnlsVNeor0CEHvjpjiLg",
+              "subs": 387000,
+              "views": 170138,
+              "ageDays": 692.5757470601852,
+              "duration": 2822
+            },
+            {
+              "id": "0OxjRA1Wy8o",
+              "title": "Vì Sao Chúng Ta Chưa Tìm Thấy Người Ngoài Hành Tinh ? [Replay] | Top thú vị |",
+              "channel": "Top Thú vị",
+              "channelId": "UCJKgnlsVNeor0CEHvjpjiLg",
+              "subs": 387000,
+              "views": 137773,
+              "ageDays": 453.57595539351854,
+              "duration": 2760
+            },
+            {
+              "id": "0EUnlQ9m5DU",
+              "title": "Sự thật về Người ngoài Hành tinh và UFO mà bạn có thể chưa biết | Top thú vị |",
+              "channel": "Top Thú vị",
+              "channelId": "UCJKgnlsVNeor0CEHvjpjiLg",
+              "subs": 387000,
+              "views": 121164,
+              "ageDays": 513.5759553935185,
+              "duration": 775
+            },
+            {
+              "id": "m79OzyISPJQ",
+              "title": "Thông Điệp Bí Ẩn Từ Vũ Trụ: Tín Hiệu Ngoài Hành Tinh Hay Chỉ Là Trùng Hợp?",
+              "channel": "CD Media - Khám Phá",
+              "channelId": "UCi_fjI2-_8eZ2XgSAU5gWXQ",
+              "subs": 675000,
+              "views": 114062,
+              "ageDays": 788.5337447453704,
+              "duration": 1828
+            },
+            {
+              "id": "cOzY4YjIN9Q",
+              "title": "Sự Thật Về Người Ngoài Hành Tinh: Chúng Ta Đã TÌM THẤY HỌ? [Replay]",
+              "channel": "Top Thú vị",
+              "channelId": "UCJKgnlsVNeor0CEHvjpjiLg",
+              "subs": 387000,
+              "views": 111996,
+              "ageDays": 207.57516835648147,
+              "duration": 1372
+            },
+            {
+              "id": "DyXoF6h_Tyc",
+              "title": "Chúng ta có sai khi gửi vị trí của Trái đất trí cho người ngoài Hành tinh ?  | Top thú vị |",
+              "channel": "Top Thú vị",
+              "channelId": "UCJKgnlsVNeor0CEHvjpjiLg",
+              "subs": 387000,
+              "views": 85261,
+              "ageDays": 740.4750526157408,
+              "duration": 4756
+            },
+            {
+              "id": "38Oj3sb8TOk",
+              "title": "Tín Hiệu Bí Ẩn Nhất Từ Vũ Trụ: Cứ 44 Phút Lại Xuất Hiện – Chuyện Gì Đang Xảy Ra? | Replay |",
+              "channel": "Top Thú vị",
+              "channelId": "UCJKgnlsVNeor0CEHvjpjiLg",
+              "subs": 387000,
+              "views": 82272,
+              "ageDays": 226.534311875,
+              "duration": 3380
+            },
+            {
+              "id": "Y90vAr94EGk",
+              "title": "Lần Đầu Tiên Phát Hiện Tín Hiệu Từ Một Ngoại Hành Tinh!",
+              "channel": "Top Thú vị",
+              "channelId": "UCJKgnlsVNeor0CEHvjpjiLg",
+              "subs": 387000,
+              "views": 73890,
+              "ageDays": 35.57563131944445,
+              "duration": 1214
+            },
+            {
+              "id": "xPJNjjZeaMY",
+              "title": "Những Sự Kiện Người Ngoài Hành Tinh Chấn Động Nhất Thế Giới | Thế Giới Cổ Đại",
+              "channel": "Thế Giới Cổ Đại",
+              "channelId": "UCu35GwnNTL4GWrOslV3EIUg",
+              "subs": 436000,
+              "views": 56179,
+              "ageDays": 108.28141835648148,
+              "duration": 16082
+            },
+            {
+              "id": "DkdM9W_l1gs",
+              "title": "4 tín hiệu kỳ lạ của vũ trụ có thể đến từ người ngoài Hành tinh | Top thú vị |",
+              "channel": "Top Thú vị",
+              "channelId": "UCJKgnlsVNeor0CEHvjpjiLg",
+              "subs": 387000,
+              "views": 36615,
+              "ageDays": 1363.555075763889,
+              "duration": 646
+            },
+            {
+              "id": "FzTY9y8ROKQ",
+              "title": "Âm Thanh Gửi Người Ngoài Hành Tinh",
+              "channel": "Davo's Lingo",
+              "channelId": "UCnY3uM9n8R_4kQVfHXF83WQ",
+              "subs": 1340000,
+              "views": 14194,
+              "ageDays": 1,
+              "duration": 875
+            },
+            {
+              "id": "NeudUf2uVfI",
+              "title": "Những Tín Hiệu Kỳ Lạ Khiến Giới Khoa Học Từng Nghĩ Đến Người Ngoài Hành Tinh.",
+              "channel": "Hội Mê Chơi",
+              "channelId": "UCFsU0Q1dd3EdY7s95WQowzA",
+              "subs": 1610,
+              "views": 2026,
+              "ageDays": 273.55480956018516,
+              "duration": 888
+            },
+            {
+              "id": "fqLDt998biA",
+              "title": "Bí Ẩn Những TÍN HIỆU RADIO Từ Ngoài Hành Tinh Khiến Giới Khoa Học Sững Sờ",
+              "channel": "VÙNG TỐI SỰ THẬT",
+              "channelId": "UCYqG0WdcCtkTM3ZCLt8A4fA",
+              "subs": 7340,
+              "views": 1850,
+              "ageDays": 425.5749484490741,
+              "duration": 2214
+            },
+            {
+              "id": "UN6kkuEFeas",
+              "title": "Phát hiện 8 tín hiệu vô tuyến ngoài hành tinh liên tục truyền đến Trái đất Bài viết liên quan",
+              "channel": "Hồ Sơ Bí Ẩn",
+              "channelId": "UCCUvT4NAOIR8GbjsV0giX0A",
+              "subs": 177,
+              "views": 180,
+              "ageDays": 2238.568686875,
+              "duration": 154
+            },
+            {
+              "id": "T6b0Ue9V4aA",
+              "title": "Tín hiệu Wow! 72 giây từ vũ trụ: người ngoài hành tinh đã gọi chúng ta?",
+              "channel": "Chuyện Lạ Mỗi Ngày",
+              "channelId": "UC8ueJFHARsk2PUj8VPBriwg",
+              "subs": 59,
+              "views": 138,
+              "ageDays": 5.598605856481481,
+              "duration": 422
+            },
+            {
+              "id": "gcIvwm81nEk",
+              "title": "72 Giây Khiến Cả Thế Giới Sốc – Tín Hiệu Ngoài Hành Tinh?",
+              "channel": "Góc Khuất Bóng Tối",
+              "channelId": "UC0h4R_HyZ54OyTV1HBbC-sg",
+              "subs": 71,
+              "views": 31,
+              "ageDays": 248.90888363425927,
+              "duration": 483
+            },
+            {
+              "id": "c4QiNk9UxDA",
+              "title": "100 tín hiệu ngoài hành tinh: Bí ẩn vũ trụ đang được hé lộ!",
+              "channel": "Dòng Chảy Tri Thức",
+              "channelId": "UCUJ7aUkC7MLjnGGNcXxQXOQ",
+              "subs": 34,
+              "views": 1,
+              "ageDays": 166.63890678240742,
+              "duration": 334
+            },
+            {
+              "id": "UXUUglGS0NM",
+              "title": "Người Ngoài Hành Tinh Đã Gửi Tín Hiệu? Lý Do Thật Sự Ta Chưa Nhận Ra",
+              "channel": "Chân Trời Vũ Trụ",
+              "channelId": "UCvurLvKzm8a6CKv7hCC6SLg",
+              "subs": 0,
+              "views": 1,
+              "ageDays": 62.01340909722222,
+              "duration": 837
+            }
+          ]
+        }
+      ],
+      "metrics": {
+        "n": 25,
+        "medianViews": 85261,
+        "medianViewsPerDay": 245.65977183318103,
+        "recentStrong": 6,
+        "smallWins": 0,
+        "outlier": 0.25204359673024523,
+        "bigShare": 0.16,
+        "channels": 15,
+        "medianAgeDays": 425.5749484490741,
+        "shortsShare": 0.04,
+        "medianDurationMin": 21.483333333333334
+      },
+      "score": 48
+    },
+    {
+      "id": "planet9",
+      "name": "Hành tinh thứ 9",
+      "seeds": [
+        "hành tinh thứ 9"
+      ],
+      "suggestions": [
+        "hành tinh thứ 9",
+        "hành tinh thứ 9 trong hệ mặt trời",
+        "hành tinh thứ 9 của hệ mặt trời"
+      ],
+      "queries": [
+        {
+          "q": "hành tinh thứ 9",
+          "metrics": {
+            "n": 25,
+            "medianViews": 16185,
+            "medianViewsPerDay": 37.16169292506583,
+            "recentStrong": 2,
+            "smallWins": 2,
+            "outlier": 0.18132295719844357,
+            "bigShare": 0.16,
+            "channels": 16,
+            "medianAgeDays": 283.746504212963,
+            "shortsShare": 0.08,
+            "medianDurationMin": 10.583333333333334
+          },
+          "videos": [
+            {
+              "id": "8GrtsJ0WP8w",
+              "title": "Hành tinh thứ 9 ở đâu?",
+              "channel": "Soi Sáng",
+              "channelId": "UChQtq0f3T1peK2w4olNyWYw",
+              "subs": 4140000,
+              "views": 398635,
+              "ageDays": 2542.4396986574075,
+              "duration": 571
+            },
+            {
+              "id": "WPtiQeukGeA",
+              "title": "Truy tìm hành tinh thứ 9 - Hành tinh X | CÂU CHUYỆN NGOÀI VŨ TRỤ SEASON 3 | SAMURICE",
+              "channel": "SAMURICE",
+              "channelId": "UCY5zoNtJui5oCII88MuMacw",
+              "subs": 373000,
+              "views": 200564,
+              "ageDays": 1324.5758560648148,
+              "duration": 984
+            },
+            {
+              "id": "tN0CDvCLT7Y",
+              "title": "Hành tinh thứ 9  🤯#vutru #5phutmoingay  #bietthemchut #anime #traidat #edit",
+              "channel": "Biết một chút",
+              "channelId": "UC0sdync0POlFwxt7hxaxvrQ",
+              "subs": 23800,
+              "views": 116123,
+              "ageDays": 530.6572565277778,
+              "duration": 43
+            },
+            {
+              "id": "RUjeJp2jHUc",
+              "title": "Phát Hiện Vật Thể Bí Ẩn Trong Hệ Mặt Trời: Hành Tinh Thứ 9? | Replay |",
+              "channel": "Top Thú vị",
+              "channelId": "UCJKgnlsVNeor0CEHvjpjiLg",
+              "subs": 387000,
+              "views": 79394,
+              "ageDays": 177.57543939814815,
+              "duration": 2576
+            },
+            {
+              "id": "qB6Sec6c0D8",
+              "title": "Phát Hiện Vật Thể Bí Ẩn Ở Rìa Hệ Mặt Trời – Phải chăng là Hành Tinh Thứ 9? | Top thú vị |",
+              "channel": "Top Thú vị",
+              "channelId": "UCJKgnlsVNeor0CEHvjpjiLg",
+              "subs": 387000,
+              "views": 59643,
+              "ageDays": 462.5747681018519,
+              "duration": 855
+            },
+            {
+              "id": "iEIi2Fkh7P4",
+              "title": "Bí Ẩn Hành Tinh Thứ 9 Trong Hệ Mặt Trời | Thư Viện Thiên Văn",
+              "channel": "Thư Viện Thiên Văn",
+              "channelId": "UCGgHGWc9DKERMs3TeUH8Rmw",
+              "subs": 265000,
+              "views": 49468,
+              "ageDays": 1212.5131593055555,
+              "duration": 621
+            },
+            {
+              "id": "mlGdyoh1NWw",
+              "title": "Những bằng chứng về Hành tinh thứ 9 - Đứa con thất lạc của Hệ Mặt trời | Top thú vị |",
+              "channel": "Top Thú vị",
+              "channelId": "UCJKgnlsVNeor0CEHvjpjiLg",
+              "subs": 387000,
+              "views": 44466,
+              "ageDays": 1196.5547449537037,
+              "duration": 722
+            },
+            {
+              "id": "6ZQzdrlYcNs",
+              "title": "Hành tinh thứ 9 đã được chứng mình? #vutru #khonggian #thienvanhoc",
+              "channel": "Khoa Học Đơn Giản",
+              "channelId": "UChM3lRgjAX2eSR2NNOhnjyg",
+              "subs": 2650,
+              "views": 40569,
+              "ageDays": 1156.5516546759259,
+              "duration": 40
+            },
+            {
+              "id": "sN0JTjdN4jI",
+              "title": "Phát hiện mới về Hành tinh thứ 9 của Hệ Mặt trời | Top thú vị |",
+              "channel": "Top Thú vị",
+              "channelId": "UCJKgnlsVNeor0CEHvjpjiLg",
+              "subs": 387000,
+              "views": 37030,
+              "ageDays": 1360.5548028240742,
+              "duration": 605
+            },
+            {
+              "id": "gIUiHVJpG8Q",
+              "title": "Phát hiện dấu hiệu rõ ràng về Hành tinh thứ 9 trong Hệ Mặt trời | Khoa học vũ trụ - Top thú vị |",
+              "channel": "Top Thú vị",
+              "channelId": "UCJKgnlsVNeor0CEHvjpjiLg",
+              "subs": 387000,
+              "views": 31876,
+              "ageDays": 914.5754741203704,
+              "duration": 541
+            },
+            {
+              "id": "e1viduIdH8g",
+              "title": "Hành Tinh Thứ 9 Có Thực Sự Tồn Tại",
+              "channel": "Vũ Trụ Quanh Ta",
+              "channelId": "UCviG5rDQR99XHfpkIhJet6A",
+              "subs": 14900,
+              "views": 22928,
+              "ageDays": 126.64868013888889,
+              "duration": 79
+            },
+            {
+              "id": "AE7t3YZ4fnY",
+              "title": "Bằng Chứng Lớn Về Hành Tinh Số 9 Vừa Xuất Hiện",
+              "channel": "Soi Sáng",
+              "channelId": "UChQtq0f3T1peK2w4olNyWYw",
+              "subs": 4140000,
+              "views": 16376,
+              "ageDays": 91.65236069444444,
+              "duration": 7647
+            },
+            {
+              "id": "pu-mtCoE0o8",
+              "title": "Bằng chứng quan trọng về Hành tinh 9 vừa được tìm thấy",
+              "channel": "Soi Sáng",
+              "channelId": "UChQtq0f3T1peK2w4olNyWYw",
+              "subs": 4140000,
+              "views": 16185,
+              "ageDays": 317.9502889351852,
+              "duration": 494
+            },
+            {
+              "id": "aPszyocPsIY",
+              "title": "Cuối cùng chúng ta cũng có thể tìm thấy Hành tinh 9!",
+              "channel": "Soi Sáng",
+              "channelId": "UChQtq0f3T1peK2w4olNyWYw",
+              "subs": 4140000,
+              "views": 12254,
+              "ageDays": 214.90928199074074,
+              "duration": 549
+            },
+            {
+              "id": "3NnY6McEcLQ",
+              "title": "Tại sao hành tinh thứ 9 lại khó tìm kiếm đến vậy | Kiến Thức Khoa Học",
+              "channel": "Kiến Thức Khoa Học",
+              "channelId": "UCZe3ENWy3lYHKSKcti2Reiw",
+              "subs": 25700,
+              "views": 6264,
+              "ageDays": 330.57589078703705,
+              "duration": 635
+            },
+            {
+              "id": "F8IOv1-yIcY",
+              "title": "Hành Tinh Thứ 9 Lộ Diện",
+              "channel": "Khoa Hoc Vũ Trụ",
+              "channelId": "UCFm2l8JMYcX8PAaumgRcRDg",
+              "subs": 491,
+              "views": 6144,
+              "ageDays": 252.61737226851852,
+              "duration": 575
+            },
+            {
+              "id": "R-DvrbicIF8",
+              "title": "Bí Ẩn Hành Tinh X: Hành Tinh Thứ 9 Trong Hệ Mặt Trời?",
+              "channel": "Kiến Thức Khoa Học",
+              "channelId": "UCZe3ENWy3lYHKSKcti2Reiw",
+              "subs": 25700,
+              "views": 4660,
+              "ageDays": 764.6184255092593,
+              "duration": 751
+            },
+            {
+              "id": "87R23InjyyI",
+              "title": "Bí Uẩn Rìa Hệ Mặt Trời: Hành Tinh Thứ 9 Có Thật Sự Tồn Tại?",
+              "channel": "VŨ TRỤ NGẦM",
+              "channelId": "UC4vWPPrwwx8u6j9QyXYqdBA",
+              "subs": 6200,
+              "views": 1405,
+              "ageDays": 31.50984912037037,
+              "duration": 1927
+            },
+            {
+              "id": "rYh7jafAkoQ",
+              "title": "HÀNH TINH THỨ 9: Thứ gì đang “chăn” quỹ đạo ở rìa Hệ Mặt Trời? | Planet Nine",
+              "channel": "Hành Trình Giả Thuyết",
+              "channelId": "UCXLS35fZ3y8tf-cWdXMZOOg",
+              "subs": 11100,
+              "views": 1233,
+              "ageDays": 283.746504212963,
+              "duration": 1095
+            },
+            {
+              "id": "FwslXnadvi0",
+              "title": "Dấu Vết Kỳ Lạ Ở Dìa Vũ Trụ: Hành Tinh Thứ 9 Có Thật Sự Tồn Tại?",
+              "channel": "Cosmos Vietnam",
+              "channelId": "UCjRWFPfQSeev1OOzZDnfnjg",
+              "subs": 2720,
+              "views": 1168,
+              "ageDays": 69.55715236111111,
+              "duration": 2106
+            },
+            {
+              "id": "UA3OUG7YQH4",
+              "title": "Hành Tinh Thứ 9: Kẻ khổng lồ đang âm thầm thao túng Hệ Mặt Trời?",
+              "channel": "Bách Khoa Cuộc Sống",
+              "channelId": "UCmPpL2yHjVcYkiUEDTZNRTg",
+              "subs": 3790,
+              "views": 873,
+              "ageDays": 149.5755435648148,
+              "duration": 663
+            },
+            {
+              "id": "QYvAmuBEfIQ",
+              "title": "Hành Tinh Thứ 9 Có Thật Không? | Bí Ẩn Khổng Lồ Ở Rìa Hệ Mặt Trời",
+              "channel": "Radio Vũ Trụ 2.0™",
+              "channelId": "UCN3MPG6tdsGdBZo0t8jQYUw",
+              "subs": 1350,
+              "views": 672,
+              "ageDays": 10.013633842592592,
+              "duration": 1561
+            },
+            {
+              "id": "aPB94HChimc",
+              "title": "Các nhà khoa học cho rằng họ đã tìm thấy hành tinh thứ 9 ngoài sao Diêm Vương",
+              "channel": "Nhật Ký Vũ Trụ",
+              "channelId": "UCbSf3gd86gYuIaKIFHVnq5Q",
+              "subs": 73000,
+              "views": 257,
+              "ageDays": 86.90924726851851,
+              "duration": 1080
+            },
+            {
+              "id": "vYFmG6UhA68",
+              "title": "Nghiên Cứu Mới Từ Caltech: Hành Tinh Thứ 9 Và Bí Mật Nguồn Gốc Hệ Mặt Trời Sơ Khai",
+              "channel": "Vũ Trụ Nguyên Bản",
+              "channelId": "UC0od1lJoL0m_1ghNIZWtrRg",
+              "subs": 189,
+              "views": 36,
+              "ageDays": 28.768946342592592,
+              "duration": 502
+            },
+            {
+              "id": "axre_3hlnpM",
+              "title": "Phát Hiện 380 Thế Giới Mới Mở Ra Dấu Vết Hành Tinh Thứ 9: Sự Thật Đã Được Xác Nhận?",
+              "channel": "Vũ Trụ Nguyên Bản",
+              "channelId": "UC0od1lJoL0m_1ghNIZWtrRg",
+              "subs": 189,
+              "views": 26,
+              "ageDays": 28.877048194444445,
+              "duration": 343
+            }
+          ]
+        }
+      ],
+      "metrics": {
+        "n": 25,
+        "medianViews": 16185,
+        "medianViewsPerDay": 37.16169292506583,
+        "recentStrong": 2,
+        "smallWins": 2,
+        "outlier": 0.18132295719844357,
+        "bigShare": 0.16,
+        "channels": 16,
+        "medianAgeDays": 283.746504212963,
+        "shortsShare": 0.08,
+        "medianDurationMin": 10.583333333333334
+      },
+      "score": 36
+    },
+    {
+      "id": "vat-chat-toi",
+      "name": "Vật chất tối",
+      "seeds": [
+        "vật chất tối là gì"
+      ],
+      "suggestions": [
+        "vật chất tối là gì",
+        "vật chất tối và năng lượng tối là gì"
+      ],
+      "queries": [
+        {
+          "q": "vật chất tối là gì",
+          "metrics": {
+            "n": 25,
+            "medianViews": 8012,
+            "medianViewsPerDay": 27.90479647427613,
+            "recentStrong": 2,
+            "smallWins": 1,
+            "outlier": 0.15490974729241877,
+            "bigShare": 0.12,
+            "channels": 19,
+            "medianAgeDays": 445.53385380787034,
+            "shortsShare": 0.24,
+            "medianDurationMin": 10.033333333333333
+          },
+          "videos": [
+            {
+              "id": "5WptqNI5JyA",
+              "title": "Vật chất tối và sự giãn nở của vũ trụ",
+              "channel": "5 Phút Biết Tuốt",
+              "channelId": "UC2No5mNzR-ec0UnIgSKthLA",
+              "subs": 172000,
+              "views": 702361,
+              "ageDays": 1055.6126616782408,
+              "duration": 40
+            },
+            {
+              "id": "ecuw3uL6hyM",
+              "title": "Điều gì Khiến Sao Neutron Trở thành Vật chất Cực đoan Nhất trong Vũ trụ",
+              "channel": "Soi Sáng",
+              "channelId": "UChQtq0f3T1peK2w4olNyWYw",
+              "subs": 4140000,
+              "views": 480047,
+              "ageDays": 2427.034247326389,
+              "duration": 530
+            },
+            {
+              "id": "QZL4npQ7fgQ",
+              "title": "Đạn Vật Chất Tối” Có thể Xuyên qua Cơ thể Người",
+              "channel": "Soi Sáng",
+              "channelId": "UChQtq0f3T1peK2w4olNyWYw",
+              "subs": 4140000,
+              "views": 429009,
+              "ageDays": 2438.3478931597224,
+              "duration": 517
+            },
+            {
+              "id": "6atd5U4qpO8",
+              "title": "Dường Như Bí Ẩn Về Vật Chất Tối Trong Không Gian Cuối Cùng Cũng Đã Được Giải Đáp",
+              "channel": "Soi Sáng",
+              "channelId": "UChQtq0f3T1peK2w4olNyWYw",
+              "subs": 4140000,
+              "views": 182672,
+              "ageDays": 2095.534282048611,
+              "duration": 636
+            },
+            {
+              "id": "uDW52vWbSao",
+              "title": "Năng Lượng Tối và Vật Chất Tối | Thư Viện Thiên Văn",
+              "channel": "Thư Viện Thiên Văn",
+              "channelId": "UCGgHGWc9DKERMs3TeUH8Rmw",
+              "subs": 265000,
+              "views": 131571,
+              "ageDays": 2421.5446871412037,
+              "duration": 632
+            },
+            {
+              "id": "7bE_Rr0PwyU",
+              "title": "Vật Chất Tối Không Còn Tối : Phát Hiện Đột Phá Từ NASA | Khoa Học Vũ Trụ - Góc Giải Mã",
+              "channel": "Góc Giải Mã",
+              "channelId": "UCjM8AI733kNFpezC3Fkf9Bg",
+              "subs": 4120,
+              "views": 88160,
+              "ageDays": 114.5978121412037,
+              "duration": 602
+            },
+            {
+              "id": "tUbyq0BuKd4",
+              "title": "Vật chất tối một dạng thông tin ẩn của Vũ Trụ | Thư Viện Thiên Văn",
+              "channel": "Thư Viện Thiên Văn",
+              "channelId": "UCGgHGWc9DKERMs3TeUH8Rmw",
+              "subs": 265000,
+              "views": 66392,
+              "ageDays": 252.53422417824075,
+              "duration": 1256
+            },
+            {
+              "id": "jyNZoPkrsQ4",
+              "title": "Vật chất tối | Thư Viện Thiên Văn",
+              "channel": "Thư Viện Thiên Văn",
+              "channelId": "UCGgHGWc9DKERMs3TeUH8Rmw",
+              "subs": 265000,
+              "views": 35675,
+              "ageDays": 897.5758792708333,
+              "duration": 609
+            },
+            {
+              "id": "We3lHa96NRQ",
+              "title": "Vật chất tối - quầng Halo | Thư Viện Thiên Văn",
+              "channel": "Thư Viện Thiên Văn",
+              "channelId": "UCGgHGWc9DKERMs3TeUH8Rmw",
+              "subs": 265000,
+              "views": 24506,
+              "ageDays": 570.5342241782407,
+              "duration": 649
+            },
+            {
+              "id": "yrNUPga0D70",
+              "title": "Vật chất tối và Năng lượng tối có tồn tại trong Vũ trụ hay không ? | Top thú vị |",
+              "channel": "Top Thú vị",
+              "channelId": "UCJKgnlsVNeor0CEHvjpjiLg",
+              "subs": 387000,
+              "views": 21295,
+              "ageDays": 1228.5548376041668,
+              "duration": 541
+            },
+            {
+              "id": "e228A8D06Nk",
+              "title": "Bí ẩn vật chất tối #khamphavutru #vatchattoi",
+              "channel": "LI KHÁM PHÁ ",
+              "channelId": "UCCVcu7O4p3V3xOS2tUgCYIg",
+              "subs": 55400,
+              "views": 11406,
+              "ageDays": 1003.574409363426,
+              "duration": 54
+            },
+            {
+              "id": "3LGJHRRsVng",
+              "title": "Hiểu nhanh về vật chất tối #khampha #vutru #vatchattoi",
+              "channel": "LI KHÁM PHÁ ",
+              "channelId": "UCCVcu7O4p3V3xOS2tUgCYIg",
+              "subs": 55400,
+              "views": 8582,
+              "ageDays": 307.54569408564817,
+              "duration": 47
+            },
+            {
+              "id": "xhJkVWx2UKE",
+              "title": "Vật Chất Tối và THỨC UẨN: Điểm Mù LỚN NHẤT của Khoa Học Hiện Đại? | Tâm Pháp Giới",
+              "channel": "Tâm Pháp Giới",
+              "channelId": "UCmJvMgHhM397BoWiYVehHqg",
+              "subs": 16600,
+              "views": 8012,
+              "ageDays": 183.57483760416667,
+              "duration": 2746
+            },
+            {
+              "id": "8C7cqqkAgYc",
+              "title": "Vật Chất Tối - Bí Ẩn Vĩ Đại Nhất Của Vũ Trụ Chưa Được Giải Đáp",
+              "channel": "Ngủ Cùng Tri Thức",
+              "channelId": "UCYhsPa3j5sHM-3IJZPvK_BQ",
+              "subs": 28000,
+              "views": 6446,
+              "ageDays": 258.5132982523148,
+              "duration": 6719
+            },
+            {
+              "id": "ml2W9UUbBo0",
+              "title": "Vật chất tối là gì?",
+              "channel": "SparkVipe-Khám Phá",
+              "channelId": "UCIQ2qCLvvwyx7LDKMTEjf5g",
+              "subs": 179,
+              "views": 6140,
+              "ageDays": 372.00810149305556,
+              "duration": 55
+            },
+            {
+              "id": "6NOSm-oDUqw",
+              "title": "Vật Chất Tối: Chìa Khóa Giải Thích Cấu Trúc Vũ Trụ",
+              "channel": "SPACE 360",
+              "channelId": "UCauJ3miz3j2mhlLjMHV7jag",
+              "subs": 6930,
+              "views": 5781,
+              "ageDays": 756.0236570486111,
+              "duration": 1244
+            },
+            {
+              "id": "smaD21dw7VY",
+              "title": "Vật chất tối là gì? Bí ẩn của vũ trụ! | Tri thức nhân loại",
+              "channel": "Tri Thức Nhân Loại",
+              "channelId": "UCWE41Zsrn21L-J5yFwQROjg",
+              "subs": 394000,
+              "views": 5606,
+              "ageDays": 522.6166663078703,
+              "duration": 43
+            },
+            {
+              "id": "dzqEvYiBvs8",
+              "title": "VẬT CHẤT TỐI – THỨ VÔ HÌNH ĐANG GIỮ VŨ TRỤ LẠI?",
+              "channel": "Kính lúp khám phá - Discovery",
+              "channelId": "UCq5xhXgb7uqSv4ut6a2L9wA",
+              "subs": 973,
+              "views": 3319,
+              "ageDays": 76.74745334490741,
+              "duration": 47
+            },
+            {
+              "id": "izWKMohhnH8",
+              "title": "Vật Chất Tối - Bí Ẩn Lớn Nhất Của Vũ Trụ",
+              "channel": "Kiến Thức Khoa Học",
+              "channelId": "UCZe3ENWy3lYHKSKcti2Reiw",
+              "subs": 25700,
+              "views": 1532,
+              "ageDays": 645.6027889930556,
+              "duration": 579
+            },
+            {
+              "id": "JV-xSF75V84",
+              "title": "Vật Chất Tối Là Gì? Bí Ẩn Vô Hình Đang Chi Phối Các Thiên Hà",
+              "channel": "Vũ Trụ Lạ Kỳ",
+              "channelId": "UCHneJMHVpC5snKcz5eG0hLw",
+              "subs": 102,
+              "views": 1378,
+              "ageDays": 31.534131585648147,
+              "duration": 1079
+            },
+            {
+              "id": "NRQihjZGlrI",
+              "title": "Bản chất của Vật chất tôi - Vật chất tối có thực sự tồn tại?",
+              "channel": "axis.",
+              "channelId": "UCpKcQSH1VvXesbhX_Zx1fiw",
+              "subs": 218,
+              "views": 573,
+              "ageDays": 161.57556677083332,
+              "duration": 1792
+            },
+            {
+              "id": "JUoFGSzNIGw",
+              "title": "VẬT CHẤT TỐI & NĂNG LƯỢNG TỐI - BÍ ẨN LỚN NHẤT VŨ TRỤ | TGKL",
+              "channel": "Thế Giới Kỳ Lạ",
+              "channelId": "UChsNPT9vafTtU_ayPgsgP6g",
+              "subs": 20800,
+              "views": 405,
+              "ageDays": 445.53385380787034,
+              "duration": 882
+            },
+            {
+              "id": "W-CFVMU8bDQ",
+              "title": "Vật Chất Tối: Bí Ẩn Vô Hình Đang Giữ Cả Vũ Trụ Không Tan Rã",
+              "channel": "Cosmos Vietnam",
+              "channelId": "UCjRWFPfQSeev1OOzZDnfnjg",
+              "subs": 2710,
+              "views": 392,
+              "ageDays": 112.52355288194444,
+              "duration": 1357
+            },
+            {
+              "id": "naNxP0Cmgqo",
+              "title": "Khám phá vũ trụ | Vật chất tối",
+              "channel": "Ziệt kiến thức",
+              "channelId": "UClogGNmDdez9nVpr6d5-PIw",
+              "subs": 1130,
+              "views": 126,
+              "ageDays": 152.55496491898148,
+              "duration": 305
+            },
+            {
+              "id": "L4jMDk8YR4E",
+              "title": "Vật Chất Tối Là Gì? Bí Ẩn Vô Hình Chiếm Phần Lớn Vũ Trụ",
+              "channel": "Phía Bên Kia Đường Chân Trời",
+              "channelId": "UCMgCjST-JvfPNGHoZJ8olSA",
+              "subs": 7,
+              "views": 5,
+              "ageDays": 21.5756709375,
+              "duration": 194
+            }
+          ]
+        }
+      ],
+      "metrics": {
+        "n": 25,
+        "medianViews": 8012,
+        "medianViewsPerDay": 27.90479647427613,
+        "recentStrong": 2,
+        "smallWins": 1,
+        "outlier": 0.15490974729241877,
+        "bigShare": 0.12,
+        "channels": 19,
+        "medianAgeDays": 445.53385380787034,
+        "shortsShare": 0.24,
+        "medianDurationMin": 10.033333333333333
+      },
+      "score": 33
+    },
+    {
+      "id": "tabby",
+      "name": "Ngôi sao Tabby",
+      "seeds": [
+        "ngôi sao tabby"
+      ],
+      "suggestions": [
+        "ngôi sao tabby"
+      ],
+      "queries": [
+        {
+          "q": "ngôi sao tabby",
+          "metrics": {
+            "n": 25,
+            "medianViews": 838,
+            "medianViewsPerDay": 13.272226702934205,
+            "recentStrong": 5,
+            "smallWins": 1,
+            "outlier": 0.11232432432432432,
+            "bigShare": 0.08,
+            "channels": 24,
+            "medianAgeDays": 327.53323792824074,
+            "shortsShare": 0.32,
+            "medianDurationMin": 2.0833333333333335
+          },
+          "videos": [
+            {
+              "id": "NIO5KqsvNUM",
+              "title": "Bí ẩn về ngôi sao kỳ lạ cuối cùng cũng có thể được giải quyết",
+              "channel": "Soi Sáng",
+              "channelId": "UChQtq0f3T1peK2w4olNyWYw",
+              "subs": 4140000,
+              "views": 380909,
+              "ageDays": 2649.5217332986113,
+              "duration": 571
+            },
+            {
+              "id": "ejDwVp3nj3k",
+              "title": "Ngôi Sao KỲ LẠ NHẤT #vutru #cothebanchuabiet #vutrubian",
+              "channel": "Vũ Trụ Bí Ẩn",
+              "channelId": "UCvlj0OTVYz-wdo5F8SIbjVQ",
+              "subs": 144000,
+              "views": 204205,
+              "ageDays": 306.6583999652778,
+              "duration": 58
+            },
+            {
+              "id": "yPGxczp3hGI",
+              "title": "The Mystery of Tabby's Star 👽",
+              "channel": "Seekers of the Cosmos",
+              "channelId": "UCPg8tOgxZRzzcxpVuC0HtrA",
+              "subs": 973000,
+              "views": 119750,
+              "ageDays": 329.17653653935184,
+              "duration": 29
+            },
+            {
+              "id": "7s2TOFWjNJo",
+              "title": "NGÔI SAO LỚN NHẤT VŨ TRỤ !!!",
+              "channel": "Hà Chưa Biết",
+              "channelId": "UC3IxZEcdgsakWz2W5BCHqoA",
+              "subs": 2120,
+              "views": 110036,
+              "ageDays": 874.6136082986111,
+              "duration": 45
+            },
+            {
+              "id": "qQ7HpU6tdS4",
+              "title": "Sự Ra Đời Của Một Ngôi Sao #vutru #cothebanchuabiet #vutrubian",
+              "channel": "Vũ Trụ Bí Ẩn",
+              "channelId": "UCvlj0OTVYz-wdo5F8SIbjVQ",
+              "subs": 144000,
+              "views": 99991,
+              "ageDays": 364.92962681712964,
+              "duration": 61
+            },
+            {
+              "id": "wrDwvdtfszQ",
+              "title": "tabby star #cosmologist #fact #astronomer #nasa #physics",
+              "channel": "Beyond the Observable Universe",
+              "channelId": "UCqHnD8wfGVayL3xwxeY9cpg",
+              "subs": 2080000,
+              "views": 99822,
+              "ageDays": 1026.5964786689815,
+              "duration": 16
+            },
+            {
+              "id": "Cg1aaqb_cNw",
+              "title": "Did Aliens Build Something Around This Star",
+              "channel": "Veilix",
+              "channelId": "UC62zlpcqSUHnvjqVunl_iVw",
+              "subs": 75000,
+              "views": 73641,
+              "ageDays": 3.5721152430555554,
+              "duration": 15
+            },
+            {
+              "id": "zvKyG9VVq9g",
+              "title": "Bí ẩn ngôi sao của Tabby KIC 8462852 | Khoa học vũ trụ - Top thú vị |",
+              "channel": "Top Thú vị",
+              "channelId": "UCJKgnlsVNeor0CEHvjpjiLg",
+              "subs": 387000,
+              "views": 56597,
+              "ageDays": 2563.575784224537,
+              "duration": 641
+            },
+            {
+              "id": "x-oV2L8gAms",
+              "title": "What If an Advanced Civilization Exists on Tabby's Star? 👽⭐ #space #universe #astronomy",
+              "channel": "LUMINA FACTS",
+              "channelId": "UCbJDu8zHkPwldfwuIRzqACQ",
+              "subs": 1440,
+              "views": 23897,
+              "ageDays": 119.92419857638889,
+              "duration": 15
+            },
+            {
+              "id": "1q_AGf3ITg8",
+              "title": "Tabby’s Star (KIC 8462852) #space #dysonsphere",
+              "channel": "Cosmic Union",
+              "channelId": "UCBcdS7YLQw5vxcCVrzR1X9Q",
+              "subs": 1390,
+              "views": 15309,
+              "ageDays": 691.5082379282408,
+              "duration": 17
+            },
+            {
+              "id": "NjsopxhfmwI",
+              "title": "Ngôi Sao Tabby #shorts #vutru",
+              "channel": "Vũ Trụ Kỳ Thú ",
+              "channelId": "UCSyMdqKni_4fqkANAANHUPw",
+              "subs": 1450,
+              "views": 1435,
+              "ageDays": 88.03409440972223,
+              "duration": 73
+            },
+            {
+              "id": "YgE2AXs9d_0",
+              "title": "Sao Tabby: bí ẩn chưa giải xong sau hơn 10 năm",
+              "channel": "Giải Mã Bí Ẩn",
+              "channelId": "UCXjFJj28F-OtUBBjOGMrDJQ",
+              "subs": 9250,
+              "views": 1039,
+              "ageDays": 22.888075891203705,
+              "duration": 112
+            },
+            {
+              "id": "bJO935-oX4s",
+              "title": "Tabby's Star – Khi ánh sáng của một ngôi sao trở thành câu hỏi lớn của vũ trụ",
+              "channel": "Không Gian Diệu Kỳ- MagicalSpace",
+              "channelId": "UCnCUv9tQ-v-94HiGmHSRySA",
+              "subs": 348,
+              "views": 838,
+              "ageDays": 201.61063376157406,
+              "duration": 59
+            },
+            {
+              "id": "ZZPA5IK_s4A",
+              "title": "Sự thật gây sốc về sao Tabby’s Star và Hành tinh nóng - Sao Kim",
+              "channel": "Van Hoang KTTV Vlogs",
+              "channelId": "UCxe6F9ZDYaZAeYId3LKkhUA",
+              "subs": 24500,
+              "views": 796,
+              "ageDays": 390.57587681712965,
+              "duration": 496
+            },
+            {
+              "id": "elykVlu5ovo",
+              "title": "Ngôi Sao Tabby Có Phải Công Trình Ngoài Hành Tinh?|Thiên Hà Vũ Trụ|Hành Tinh",
+              "channel": "Thiên Hà Vũ Trụ",
+              "channelId": "UCfNaovLevTya-dO5a4gMZKA",
+              "subs": 1270,
+              "views": 333,
+              "ageDays": 327.53323792824074,
+              "duration": 1416
+            },
+            {
+              "id": "9dSFx9w6oKw",
+              "title": "Ngôi sao Tabby - Bí ẩn của Vũ trụ",
+              "channel": "Chạm Vào Hư Không",
+              "channelId": "UCHk6hedMuLicr5WEJdbZarQ",
+              "subs": 145,
+              "views": 172,
+              "ageDays": 281.74003190972223,
+              "duration": 91
+            },
+            {
+              "id": "rsXO0FdpLJI",
+              "title": "Ngôi Sao Tabby: Bí Ẩn Từng Làm Dấy Lên Giả Thuyết Về Người Ngoài Hành Tinh #BíẨnVũTrụ",
+              "channel": "Mật Mã Cuộc Sống",
+              "channelId": "UCS3C7uwgV0ESgRsOr6TWrag",
+              "subs": 10300,
+              "views": 116,
+              "ageDays": 11.61724255787037,
+              "duration": 880
+            },
+            {
+              "id": "pdsr9-Aps_g",
+              "title": "Sao Tabby Tối Đi 22%: Cấu Trúc Ngoài Hành Tinh Hay Chỉ Là Bụi?",
+              "channel": "Hồ Sơ Vũ Trụ",
+              "channelId": "UCUooRqWwePe_0ZDO7yqewzA",
+              "subs": 64,
+              "views": 74,
+              "ageDays": 5.575552743055556,
+              "duration": 1335
+            },
+            {
+              "id": "2dGAb6rxYD4",
+              "title": "Sao Tabby – Ngôi sao \"chớp tắt\" khó hiểu nhất",
+              "channel": "Minh Tâm Channel",
+              "channelId": "UCSED-hEHWG5HL_HgZ6foyzg",
+              "subs": 6050,
+              "views": 32,
+              "ageDays": 593.784221724537,
+              "duration": 269
+            },
+            {
+              "id": "rsclQR9rzSs",
+              "title": "Ngôi sao Tabby: Từ Người Ngoài Hành Tinh Đến Lời Giải Khoa Học",
+              "channel": "Vũ trụ, Big Bang & Cú Ấn nhầm",
+              "channelId": "UCRQmT5NiNyCmRHrOougJzKw",
+              "subs": 605,
+              "views": 26,
+              "ageDays": 127.51555274305555,
+              "duration": 342
+            },
+            {
+              "id": "8dJLzzLnQRE",
+              "title": "Sao lạ Tabby – Ngôi sao kỳ bí #khamphavotan #saolatabby #saotabbt #ngoisaokybi",
+              "channel": "Khám Phá Vô Tận",
+              "channelId": "UCIgoziWVD066OzO3vGNZaHg",
+              "subs": 452,
+              "views": 16,
+              "ageDays": 489.8119763541667,
+              "duration": 125
+            },
+            {
+              "id": "NtA6jE7Nrn4",
+              "title": "Công Trình Của Người Ngoài Hành Tinh Quanh Một Ngôi Sao? Bí Ẩn Ngôi Sao Tabby",
+              "channel": "Project #011",
+              "channelId": "UCd67CV5Cc0BVdQ-_8n0LRFA",
+              "subs": 81,
+              "views": 8,
+              "ageDays": 17.367566631944445,
+              "duration": 661
+            },
+            {
+              "id": "NlAqkWEztXc",
+              "title": "Tabby's Star Ngôi Sao Biến Mất – Dấu Hiệu Của Ngoại Hành Tinh",
+              "channel": "Soi sáng vũ trụ",
+              "channelId": "UCbT9RRU8-hbnKUywtkGo-TA",
+              "subs": 8,
+              "views": 6,
+              "ageDays": 487.11725413194443,
+              "duration": 681
+            },
+            {
+              "id": "2XHDfLGNaaI",
+              "title": "Giải Mã Bí Ẩn Sao Tabby - Dấu Hiệu Của Một Nền Văn Minh Siêu Việt",
+              "channel": "Kho Lưu Trữ Bí Ẩn",
+              "channelId": "UC3IaTim4cJBgGUwEyPBgZ1A",
+              "subs": 2,
+              "views": 4,
+              "ageDays": 589.4747194097222,
+              "duration": 395
+            },
+            {
+              "id": "8eTOVBNfpTM",
+              "title": "Siêu Cấu Trúc Người Ngoài Hành Tinh, hay Bụi Vũ Trụ? Bí Ẩn Lớn Nhất Của Ngôi Sao Tabby",
+              "channel": "Bí Ẩn Vũ Trụ",
+              "channelId": "UCONcvrxhUzDKdB2XT-Hdflw",
+              "subs": 4,
+              "views": 2,
+              "ageDays": 280.2636893171296,
+              "duration": 5653
+            }
+          ]
+        }
+      ],
+      "metrics": {
+        "n": 25,
+        "medianViews": 838,
+        "medianViewsPerDay": 13.272226702934205,
+        "recentStrong": 5,
+        "smallWins": 1,
+        "outlier": 0.11232432432432432,
+        "bigShare": 0.08,
+        "channels": 24,
+        "medianAgeDays": 327.53323792824074,
+        "shortsShare": 0.32,
+        "medianDurationMin": 2.0833333333333335
+      },
+      "score": 27
+    },
+    {
+      "id": "fermi",
+      "name": "Nghịch lý Fermi",
+      "seeds": [
+        "nghịch lý fermi"
+      ],
+      "suggestions": [
+        "nghịch lý fermi",
+        "nghịch lý",
+        "nghịch lý zeno"
+      ],
+      "queries": [
+        {
+          "q": "nghịch lý fermi",
+          "metrics": {
+            "n": 25,
+            "medianViews": 2419,
+            "medianViewsPerDay": 7.631957398153797,
+            "recentStrong": 1,
+            "smallWins": 1,
+            "outlier": 0.21792792792792792,
+            "bigShare": 0.08,
+            "channels": 22,
+            "medianAgeDays": 362.5327725462963,
+            "shortsShare": 0.04,
+            "medianDurationMin": 15.483333333333333
+          },
+          "videos": [
+            {
+              "id": "oYodnSDdjBU",
+              "title": "NGƯỜI NGOÀI HÀNH TINH - Vì sao họ không xuất hiện? | CÂU CHUYỆN NGOÀI VŨ TRỤ SEASON 1 | SAMURICE",
+              "channel": "SAMURICE",
+              "channelId": "UCY5zoNtJui5oCII88MuMacw",
+              "subs": 373000,
+              "views": 325457,
+              "ageDays": 1824.867436898148,
+              "duration": 518
+            },
+            {
+              "id": "cvJOnYnc2mM",
+              "title": "FERMI PARADOX là gì ? ALIEN có không ?  [ KienThucNe - Dưa Leo ĐBTT ]",
+              "channel": "Dưa Leo",
+              "channelId": "UCpdQX3whRd61cgzjBXISFRQ",
+              "subs": 1020000,
+              "views": 220378,
+              "ageDays": 1740.815376712963,
+              "duration": 1746
+            },
+            {
+              "id": "q6SsqnGM-5Y",
+              "title": "THUYẾT RỪNG TỐI: Ta có nên liên lạc với người ngoài hành tinh không? | SAMURICE",
+              "channel": "SAMURICE",
+              "channelId": "UCY5zoNtJui5oCII88MuMacw",
+              "subs": 373000,
+              "views": 145957,
+              "ageDays": 1163.5133396759259,
+              "duration": 1248
+            },
+            {
+              "id": "-t9L2Tdvsqo",
+              "title": "Nghịch Lý Fermi | Phong cảnh vũ trụ",
+              "channel": "KÊNH TRI THỨC",
+              "channelId": "UCmsAiW5BXGm2FskntEQlc8Q",
+              "subs": 136000,
+              "views": 112686,
+              "ageDays": 4383.303015601852,
+              "duration": 1338
+            },
+            {
+              "id": "plFExboJU8s",
+              "title": "Lời Giải Cho Nghịch Lý Fermi: Các Nền Văn Minh Cấp 7 Đang Ẩn Mình Giữa Vũ Trụ | Cửa Sổ Sao",
+              "channel": "Cửa Sổ Sao",
+              "channelId": "UC8YcRBiYct9VPE51unGwNKQ",
+              "subs": 2260,
+              "views": 85315,
+              "ageDays": 398.5128651388889,
+              "duration": 1641
+            },
+            {
+              "id": "Sj02K3QdeKo",
+              "title": "Giải mã nghịch lý Fermi",
+              "channel": " Tech Hôm Nay",
+              "channelId": "UCTMtni78--BpqWvSxPf8Mlg",
+              "subs": 55300,
+              "views": 55896,
+              "ageDays": 122.9495086574074,
+              "duration": 172
+            },
+            {
+              "id": "xCvnQlScBNc",
+              "title": "Nghịch lý Fermi Có thể được giải quyết bằng trí tuệ nhân tạo AI | Khoa học vũ trụ - Top thú vị |",
+              "channel": "Top Thú vị",
+              "channelId": "UCJKgnlsVNeor0CEHvjpjiLg",
+              "subs": 387000,
+              "views": 49282,
+              "ageDays": 745.5750873611111,
+              "duration": 1007
+            },
+            {
+              "id": "cCYR6kR6ivQ",
+              "title": "Nghịch Lý Fermi - Tại Sao Chúng Ta Không Thể Tìm Thấy Người Ngoài Hành Tinh?",
+              "channel": "Người Thành Công",
+              "channelId": "UCfGn2JDKc4faJw29XiC95PQ",
+              "subs": 514000,
+              "views": 32172,
+              "ageDays": 1797.49241375,
+              "duration": 698
+            },
+            {
+              "id": "gTNnMWikBuk",
+              "title": "Nghịch lý Fermi : Họ ở đâu rồi?",
+              "channel": "Manhattan",
+              "channelId": "UCPw7ORF8QW1DEBQg0FZ9Y_Q",
+              "subs": 9230,
+              "views": 18996,
+              "ageDays": 38.714994768518515,
+              "duration": 929
+            },
+            {
+              "id": "7vtCVeEt854",
+              "title": "Nghịch lý Fermi: Con người chỉ sống trong \"sở thú vũ trụ\" của người ngoài hành tinh",
+              "channel": "Sinh Sự Thật",
+              "channelId": "UCgaUVX2OHDqUEb9ZRrwcjIA",
+              "subs": 30000,
+              "views": 6203,
+              "ageDays": 1898.5170665277778,
+              "duration": 394
+            },
+            {
+              "id": "ZbDLutIFarg",
+              "title": "Giải pháp đáng lo ngại nhất cho nghịch lý Fermi",
+              "channel": "Soi Sáng",
+              "channelId": "UChQtq0f3T1peK2w4olNyWYw",
+              "subs": 4140000,
+              "views": 5227,
+              "ageDays": 845.5755040277778,
+              "duration": 548
+            },
+            {
+              "id": "c-e-GVo5IaI",
+              "title": "Nghịch Lý Fermi Và Bí Ẩn Sự Im Lặng Của Vũ Trụ",
+              "channel": "Tri Thức Việt",
+              "channelId": "UC9C33MzaZMF1tadF4zTXliQ",
+              "subs": 69300,
+              "views": 4091,
+              "ageDays": 589.5382470833333,
+              "duration": 964
+            },
+            {
+              "id": "Ft4KPUGsbew",
+              "title": "Tại Sao Vũ Trụ Có Thể Đầy Sự Sống Nhưng Chúng Ta Vẫn Cô Độc? | Nghịch Lý Fermi",
+              "channel": "Hành Trình Giả Thuyết",
+              "channelId": "UCXLS35fZ3y8tf-cWdXMZOOg",
+              "subs": 11100,
+              "views": 2419,
+              "ageDays": 99.7825063425926,
+              "duration": 1527
+            },
+            {
+              "id": "hVSK_7973uo",
+              "title": "Nghịch Lý Fermi",
+              "channel": "VŨ TRỤ KHÔNG GIAN ",
+              "channelId": "UCLaDtOXzDxZE5llsxmQyB7g",
+              "subs": 1370,
+              "views": 2018,
+              "ageDays": 166.5790688425926,
+              "duration": 58
+            },
+            {
+              "id": "o8OyxOSaYcs",
+              "title": "Vì Sao Người Ngoài Hành Tinh KHÔNG THỂ Đến Trái Đất - Nghịch Lý Fermi",
+              "channel": "Khám Phá Vũ Trụ Theo Góc Nhìn Mới",
+              "channelId": "UC7I8VAUmCu28o5G_dQHz5eA",
+              "subs": 4850,
+              "views": 1996,
+              "ageDays": 261.53185819444445,
+              "duration": 7061
+            },
+            {
+              "id": "BOVZpIBojbY",
+              "title": "Nghịch Lý Fermi Có Một Lời Giải Đáng Sợ Về Người Ngoài Hành Tinh 👽🌌",
+              "channel": "Khám Phá Vũ Trụ Theo Góc Nhìn Mới",
+              "channelId": "UC7I8VAUmCu28o5G_dQHz5eA",
+              "subs": 4850,
+              "views": 1349,
+              "ageDays": 251.50945078703703,
+              "duration": 7374
+            },
+            {
+              "id": "CzanHP9h2_k",
+              "title": "Nghịch lý Fermi: Vì sao Vũ trụ bao la nhưng Nhân loại vẫn Cô đơn?",
+              "channel": "Những Bí Ẩn Vũ Trụ",
+              "channelId": "UCtxcL_9RcrMe_LXqYM0fcJg",
+              "subs": 29600,
+              "views": 1026,
+              "ageDays": 289.55494847222224,
+              "duration": 793
+            },
+            {
+              "id": "0YIq8zmSGj8",
+              "title": "Nghịch Lý Fermi: Sự Im Lặng Trong Một Vũ Trụ Đầy Sao",
+              "channel": "Người Luôn Hỏi - Vũ Trụ",
+              "channelId": "UC3nF4QlrTN-75Zjdt60jkHQ",
+              "subs": 346,
+              "views": 799,
+              "ageDays": 695.0342424537037,
+              "duration": 87
+            },
+            {
+              "id": "HtwwFELhAVM",
+              "title": "Nghịch Lý Fermi: Tại Sao Vũ Trụ \"Im Lặng\" Tuyệt Đối?",
+              "channel": "Những Bí Ẩn Vũ Trụ",
+              "channelId": "UCtxcL_9RcrMe_LXqYM0fcJg",
+              "subs": 29600,
+              "views": 776,
+              "ageDays": 395.44904569444446,
+              "duration": 529
+            },
+            {
+              "id": "2RReqlGoM7I",
+              "title": "Nghịch Lý Fermi: 10 Lời Giải Đáng Sợ Nhất Về Người Ngoài Hành Tinh",
+              "channel": "Có Ai Ngoài Kia?",
+              "channelId": "UCfjuL3XbGVi_5bhkQiZiZfA",
+              "subs": 2,
+              "views": 466,
+              "ageDays": 31.458108194444446,
+              "duration": 818
+            },
+            {
+              "id": "nGmXNPtDZ-g",
+              "title": "Vũ Trụ Im Lặng Đáng Sợ – Nghịch Lý Fermi",
+              "channel": "Kai Mystery",
+              "channelId": "UCO0paXCgAK6lh-d7C4BpqJw",
+              "subs": 437,
+              "views": 329,
+              "ageDays": 192.91925402777778,
+              "duration": 267
+            },
+            {
+              "id": "UnGu6E0rxAI",
+              "title": "Nghịch Lý Fermi: Vì Sao Vũ Trụ Rộng Lớn Nhưng Lại Im Lặng Đến Vậy?",
+              "channel": "Cosmos Vietnam",
+              "channelId": "UCjRWFPfQSeev1OOzZDnfnjg",
+              "subs": 2710,
+              "views": 128,
+              "ageDays": 111.53425402777778,
+              "duration": 1174
+            },
+            {
+              "id": "gj-wH4rSB9k",
+              "title": "Nghịch lý Fermi là gì? – Lý giải bí ẩn Các NỀN VĂN MINH cấp 7 ẩn mình| Khoa Học Vui",
+              "channel": "Khoa Học Vui",
+              "channelId": "UCDbKUf8zX9rkKJ7h8icnAQg",
+              "subs": 15,
+              "views": 25,
+              "ageDays": 362.5327725462963,
+              "duration": 546
+            },
+            {
+              "id": "Jvub3oPpi_8",
+              "title": "Giải mã Nghịch lý Fermi (2026)",
+              "channel": "phan nguyen quoc tu",
+              "channelId": "UC6JpYhr-r-BiKN8qU859HYg",
+              "subs": 975,
+              "views": 6,
+              "ageDays": 96.7229461574074,
+              "duration": 1214
+            },
+            {
+              "id": "fzAgHonOung",
+              "title": "Nghịch Lý Fermi – Khi Việc Tìm Thấy Người Ngoài Hành Tinh… Lại Là Dấu Chấm Hết Của Loài Người",
+              "channel": "Vũ Trụ & Tri Thức",
+              "channelId": "UCXRp99_3CdNLb52mx9yO2tg",
+              "subs": 0,
+              "views": 5,
+              "ageDays": 234.0337910648148,
+              "duration": 1366
+            }
+          ]
+        }
+      ],
+      "metrics": {
+        "n": 25,
+        "medianViews": 2419,
+        "medianViewsPerDay": 7.631957398153797,
+        "recentStrong": 1,
+        "smallWins": 1,
+        "outlier": 0.21792792792792792,
+        "bigShare": 0.08,
+        "channels": 22,
+        "medianAgeDays": 362.5327725462963,
+        "shortsShare": 0.04,
+        "medianDurationMin": 15.483333333333333
+      },
+      "score": 23
+    },
+    {
+      "id": "wow",
+      "name": "Tín hiệu Wow",
+      "seeds": [
+        "tín hiệu wow"
+      ],
+      "suggestions": [
+        "tín hiệu wow",
+        "tín hiệu wow 1977",
+        "tính hiệu wow"
+      ],
+      "queries": [
+        {
+          "q": "tín hiệu wow",
+          "metrics": {
+            "n": 25,
+            "medianViews": 995,
+            "medianViewsPerDay": 10.635455243053261,
+            "recentStrong": 0,
+            "smallWins": 0,
+            "outlier": 0.185,
+            "bigShare": 0.04,
+            "channels": 24,
+            "medianAgeDays": 213.3591073611111,
+            "shortsShare": 0.36,
+            "medianDurationMin": 2.55
+          },
+          "videos": [
+            {
+              "id": "0l5XG-hrXIw",
+              "title": "Tín Hiệu Từ 👽 #vutru #cothebanchuabiet #khampha #khoahoc #vutrubian",
+              "channel": "Vũ Trụ Bí Ẩn",
+              "channelId": "UCvlj0OTVYz-wdo5F8SIbjVQ",
+              "subs": 144000,
+              "views": 393050,
+              "ageDays": 625.6076374537037,
+              "duration": 43
+            },
+            {
+              "id": "m79OzyISPJQ",
+              "title": "Thông Điệp Bí Ẩn Từ Vũ Trụ: Tín Hiệu Ngoài Hành Tinh Hay Chỉ Là Trùng Hợp?",
+              "channel": "CD Media - Khám Phá",
+              "channelId": "UCi_fjI2-_8eZ2XgSAU5gWXQ",
+              "subs": 675000,
+              "views": 114062,
+              "ageDays": 788.5336906944444,
+              "duration": 1828
+            },
+            {
+              "id": "SHS1tAA_oUs",
+              "title": "Nguồn gốc của tín hiệu WOW có thể đến từ ngôi sao giống Mặt trời | Top thú vị |",
+              "channel": "Top Thú vị",
+              "channelId": "UCJKgnlsVNeor0CEHvjpjiLg",
+              "subs": 387000,
+              "views": 44740,
+              "ageDays": 1626.555021712963,
+              "duration": 565
+            },
+            {
+              "id": "KmrN_HfYPoY",
+              "title": "Tín hiệu WOW! – 72 giây bí ẩn từ vũ trụ ⭐ #khampha #kienthuc #short #bian #vutru",
+              "channel": "Mr.T zone",
+              "channelId": "UCk14QNKB7ndGoHYifOagmWA",
+              "subs": 8070,
+              "views": 13059,
+              "ageDays": 320.5238064351852,
+              "duration": 33
+            },
+            {
+              "id": "oli6nNr2tps",
+              "title": "Cuối cùng chúng ta đã giải quyết được bí ẩn về tín hiệu “Wow!” chưa?",
+              "channel": "Soi Sáng",
+              "channelId": "UChQtq0f3T1peK2w4olNyWYw",
+              "subs": 4140000,
+              "views": 8047,
+              "ageDays": 812.6170008796296,
+              "duration": 528
+            },
+            {
+              "id": "rdYA0EfzmNU",
+              "title": "Bí Ẩn Không Lời Giải: Tín Hiệu \"Wow!\" Từ Vũ Trụ #facts #bian",
+              "channel": "1phutbian",
+              "channelId": "UCSW3kaTu6V9qsV23dx5DGJw",
+              "subs": 594,
+              "views": 5625,
+              "ageDays": 816.7058781944445,
+              "duration": 54
+            },
+            {
+              "id": "NatKyjsZAYo",
+              "title": "Tín Hiệu Wow! – Con Người Bắt Được Tín Hiệu Ngoài Trái Đất Năm 1977 😱 #SpaceFacts #Shorts",
+              "channel": "Bí Ẩn Vũ Trụ",
+              "channelId": "UCtqps122AEIbnNGYH_LAJHA",
+              "subs": 449,
+              "views": 3388,
+              "ageDays": 213.3591073611111,
+              "duration": 11
+            },
+            {
+              "id": "3c3CYcSj8LA",
+              "title": "Tín hiệu Wow! 1977: đến một lần rồi biến mất",
+              "channel": "Vạn Tượng Ký",
+              "channelId": "UCsI4Db8aSqlMyJRWUXqt_Jw",
+              "subs": 831,
+              "views": 3152,
+              "ageDays": 19.669084212962964,
+              "duration": 44
+            },
+            {
+              "id": "kJ9bZy7mAj4",
+              "title": "SỰ THẬT VỀ TÍN HIỆU WOW?!? — đến giờ chưa ai giải thích được! 📡 #shortsfeed  #funfacts #kienthuc",
+              "channel": "Nông dân chăm chỉ",
+              "channelId": "UCeM1tGsdnSMjLhcw_HDnc7w",
+              "subs": 235,
+              "views": 1915,
+              "ageDays": 46.658829583333336,
+              "duration": 31
+            },
+            {
+              "id": "QHIC3jf4ngA",
+              "title": "Wow! — Tín hiệu bí ẩn: vì sao chưa bao giờ lặp lại?",
+              "channel": "Horizon Signal",
+              "channelId": "UCk5uuY1qhg29XiH2SxBWMjg",
+              "subs": 19,
+              "views": 1900,
+              "ageDays": 390.5752184722222,
+              "duration": 93
+            },
+            {
+              "id": "ykwjfYGsrFg",
+              "title": "Tín hiệu Wow: Bí ẩn vũ trụ gần 50 năm chưa có lời giải",
+              "channel": "Hạt Bụi Sao",
+              "channelId": "UCwtn-yCD0sG5g1F580t2otA",
+              "subs": 1440,
+              "views": 1005,
+              "ageDays": 1,
+              "duration": 171
+            },
+            {
+              "id": "VOJeO3uiwRk",
+              "title": "72 Giây Tín Hiệu Wow Từ Vũ Trụ Năm 1977: Chuyện Gì Đã Xảy Ra? #shorts",
+              "channel": "Mở Khóa Kiến Thức",
+              "channelId": "UCdC6Ub4quSRQr5dTBp9PJ9Q",
+              "subs": 19,
+              "views": 1001,
+              "ageDays": 1.6449406944444445,
+              "duration": 51
+            },
+            {
+              "id": "_TUIrHpihlU",
+              "title": "HỒ SƠ BÍ MẬT #2 TÍN HIỆU WOW",
+              "channel": "Bí Mật Quanh Ta",
+              "channelId": "UC4gDRcrZOHb0Dyto-sY11Sg",
+              "subs": 7020,
+              "views": 995,
+              "ageDays": 93.55499856481481,
+              "duration": 81
+            },
+            {
+              "id": "tpUSZqLErUA",
+              "title": "Tín Hiệu Vũ Trụ Bí Ẩn 72 Giây: Có Ai Đó Đang Gọi Trái Đất? 📡 #shorts #vutru #space",
+              "channel": "Hải Trình Tinh Cầu",
+              "channelId": "UCc-f5QBdtr8NeN3odusqzRQ",
+              "subs": 46,
+              "views": 830,
+              "ageDays": 1,
+              "duration": 62
+            },
+            {
+              "id": "AoAji8UBsVo",
+              "title": "Ai Đã Gửi Tín Hiệu Wow? Bí Ẩn Lớn Nhất Lịch Sử Thiên Văn | HS47",
+              "channel": "Hồ Sơ 47",
+              "channelId": "UC_ysAGgQIhmIlHCcx0kEGTA",
+              "subs": 5470,
+              "views": 315,
+              "ageDays": 382.5757161574074,
+              "duration": 497
+            },
+            {
+              "id": "VJ93bx4Z0do",
+              "title": "Tín hiệu Wow! 1977: Lời chào bí ẩn từ nền văn minh ngoài Trái Đất? 📡👽 #shorts",
+              "channel": "Khám Phá Kỳ Thú",
+              "channelId": "UCPUBxy_KmEGBnwg6cebpYeg",
+              "subs": 82,
+              "views": 300,
+              "ageDays": 19.55506800925926,
+              "duration": 40
+            },
+            {
+              "id": "kyAY0X9RlC0",
+              "title": "Tín hiệu \"Wow!\" 1977: 72 giây từ vũ trụ rồi im lặng mãi mãi",
+              "channel": "Bí Ẩn Thế Giới, \"Hồ sơ bí ẩn có thật, kể bởi Khoa\"",
+              "channelId": "UC3C2_NjafPFmHTOgyFV9hXg",
+              "subs": 42,
+              "views": 229,
+              "ageDays": 1,
+              "duration": 51
+            },
+            {
+              "id": "gWIBfKdQfTY",
+              "title": "Tín hiệu WOW! – Lời nhắn từ người ngoài hành tinh?",
+              "channel": "Kho Lưu Trữ Mật",
+              "channelId": "UCRSMTokNVP-ZT0H_oI5Ae3g",
+              "subs": 112,
+              "views": 185,
+              "ageDays": 464.26717449074073,
+              "duration": 153
+            },
+            {
+              "id": "qPWBr7vSwXU",
+              "title": "TÍN HIỆU WOW 1977 - 72 GIÂY KHI VŨ TRỤ GỌI TÊN TRÁI ĐẤT HỒ SƠ NGOÀI HÀNH TINH",
+              "channel": "Án Mật",
+              "channelId": "UCCmB2pJgMVkJnP7sbGzf8ow",
+              "subs": 47,
+              "views": 145,
+              "ageDays": 272.5342578240741,
+              "duration": 1929
+            },
+            {
+              "id": "luUd2y4cF-g",
+              "title": "Tín Hiệu Wow!: 72 Giây Khiến Con Người Vẫn Chưa Có Câu Trả Lời",
+              "channel": "The Human Daybook",
+              "channelId": "UCGPIW_ObsQAhRGlvoDhDgYw",
+              "subs": 0,
+              "views": 131,
+              "ageDays": 38.49161893518519,
+              "duration": 691
+            },
+            {
+              "id": "he7Quxi_PQ8",
+              "title": "Tín hiệu Wow! 1977: 72 giây từ vũ trụ và 49 năm tranh cãi",
+              "channel": "Bí Mật Vũ Trụ | Cosmic Secrets",
+              "channelId": "UCpYH3s4buHHUnAXXr8cPCKA",
+              "subs": 537,
+              "views": 92,
+              "ageDays": 17.555172175925925,
+              "duration": 530
+            },
+            {
+              "id": "g7Mb5-HPuFs",
+              "title": "Bí Ẩn Tín Hiệu Wow! – Lời Nhắn Từ Người Ngoài Hành Tinh?#TinHieuWow #NguoiNgoaiHanhTinh   #SETI",
+              "channel": "Bí Ẩn - Lịch sử",
+              "channelId": "UCumQ0HBIsY7_0wq6JBippMQ",
+              "subs": 141,
+              "views": 58,
+              "ageDays": 577.72643375,
+              "duration": 531
+            },
+            {
+              "id": "_mJSM-4uHYI",
+              "title": "Tín Hiệu WOW! – Thông Điệp Bí Ẩn Từ Người Ngoài Hành Tinh? | Bí Ẩn Vũ Trụ",
+              "channel": "5 Phút Kỳ Thú",
+              "channelId": "UCeH-NExUV1mWIkW9lHuPvzw",
+              "subs": 717,
+              "views": 41,
+              "ageDays": 244.01566986111112,
+              "duration": 304
+            },
+            {
+              "id": "KJOpirIJKHI",
+              "title": "Tín hiệu Wow!: 72 giây bí ẩn từ vũ trụ",
+              "channel": "Hiểu Thêm Một Chút",
+              "channelId": "UCwzFD64VdcPN4-0yzEbHhKQ",
+              "subs": 38,
+              "views": 10,
+              "ageDays": 24.757521712962962,
+              "duration": 664
+            },
+            {
+              "id": "YSvKCARJh4A",
+              "title": "Tín hiệu Wow! 1977: do NGƯỜI NGOÀI HÀNH TINH?",
+              "channel": "Vạn Tượng Ký",
+              "channelId": "UCsI4Db8aSqlMyJRWUXqt_Jw",
+              "subs": 831,
+              "views": 6,
+              "ageDays": 10.343169861111111,
+              "duration": 372
+            }
+          ]
+        }
+      ],
+      "metrics": {
+        "n": 25,
+        "medianViews": 995,
+        "medianViewsPerDay": 10.635455243053261,
+        "recentStrong": 0,
+        "smallWins": 0,
+        "outlier": 0.185,
+        "bigShare": 0.04,
+        "channels": 24,
+        "medianAgeDays": 213.3591073611111,
+        "shortsShare": 0.36,
+        "medianDurationMin": 2.55
+      },
+      "score": 22
+    },
+    {
+      "id": "bootes",
+      "name": "Khoảng trống Boötes",
+      "seeds": [
+        "khoảng trống bootes"
+      ],
+      "suggestions": [
+        "khoảng trống bootes",
+        "khoảng trống vũ trụ"
+      ],
+      "queries": [
+        {
+          "q": "khoảng trống bootes",
+          "metrics": {
+            "n": 25,
+            "medianViews": 187,
+            "medianViewsPerDay": 3.129941799224747,
+            "recentStrong": 1,
+            "smallWins": 0,
+            "outlier": 0.084,
+            "bigShare": 0.04,
+            "channels": 22,
+            "medianAgeDays": 254.64641390046296,
+            "shortsShare": 0.2,
+            "medianDurationMin": 4.716666666666667
+          },
+          "videos": [
+            {
+              "id": "yMMIoiORyzM",
+              "title": "Chúng ta đang ở trong khoảng trống rỗng 2 tỷ năm ánh sáng [Replay] | Khoa học vũ trụ - Top thú vị |",
+              "channel": "Top Thú vị",
+              "channelId": "UCJKgnlsVNeor0CEHvjpjiLg",
+              "subs": 387000,
+              "views": 407433,
+              "ageDays": 615.5749555671297,
+              "duration": 2613
+            },
+            {
+              "id": "g2b03iFAdb4",
+              "title": "Tại sao khoảng trống Boötes làm các nhà thiên văn sợ hãi",
+              "channel": "Soi Sáng",
+              "channelId": "UChQtq0f3T1peK2w4olNyWYw",
+              "subs": 4140000,
+              "views": 115048,
+              "ageDays": 303.9502680671296,
+              "duration": 572
+            },
+            {
+              "id": "yCznn99oji4",
+              "title": "Khoảng trống Boötes - Nơi cô độc và đáng sợ nhất Vũ trụ | Top thú vị |",
+              "channel": "Top Thú vị",
+              "channelId": "UCJKgnlsVNeor0CEHvjpjiLg",
+              "subs": 387000,
+              "views": 102085,
+              "ageDays": 1882.575788900463,
+              "duration": 635
+            },
+            {
+              "id": "pe2vZu-gJjg",
+              "title": "Bí ẩn khoảng trống khủng khiếp #khamphavutru #bootes",
+              "channel": "LI KHÁM PHÁ ",
+              "channelId": "UCCVcu7O4p3V3xOS2tUgCYIg",
+              "subs": 55400,
+              "views": 35967,
+              "ageDays": 963.5665412152778,
+              "duration": 54
+            },
+            {
+              "id": "ljYDnft7Nts",
+              "title": "Có Một \"Khoảng Trống\" Trong Vũ Trụ Đang Nuốt Chửng Mọi Thiên Hà?",
+              "channel": "Cosmos Vietnam",
+              "channelId": "UCjRWFPfQSeev1OOzZDnfnjg",
+              "subs": 2720,
+              "views": 10764,
+              "ageDays": 36.533983344907405,
+              "duration": 2222
+            },
+            {
+              "id": "LE8naK8V-ds",
+              "title": "Khoảng trống Boötes: 330 triệu năm ánh sáng gần như trống",
+              "channel": "Something on YT",
+              "channelId": "UCuYoUgzdadccI-_Xedq6Nfw",
+              "subs": 1130,
+              "views": 8345,
+              "ageDays": 38.888150011574076,
+              "duration": 112
+            },
+            {
+              "id": "CxksVDe_Dis",
+              "title": "Khoảng trống Boötes - Nơi BÍ ẨN nhất trong vũ trụ mà bạn chưa từng biết!!",
+              "channel": "Kiến Thức Hôm Nay",
+              "channelId": "UCnmahCMWSROMs6nJxyjoWyA",
+              "subs": 971,
+              "views": 7582,
+              "ageDays": 1402.6092726967593,
+              "duration": 470
+            },
+            {
+              "id": "vZJSdOhgAiA",
+              "title": "Khoảng trống Vũ Trụ là gì? Tại sao chúng lại khiến các nhà khoa học bối rối? |  Kiến Thức Khoa Học",
+              "channel": "Kiến Thức Khoa Học",
+              "channelId": "UCZe3ENWy3lYHKSKcti2Reiw",
+              "subs": 25700,
+              "views": 5837,
+              "ageDays": 547.551425474537,
+              "duration": 582
+            },
+            {
+              "id": "yI-lc95NcvQ",
+              "title": "Vùng hư vô bí ẩn nuốt chửng 1.400 thiên hà | Boötes Void | Lỗ Hổng Vũ Trụ  #space #khampha #tintuc",
+              "channel": "Một Phút Khám Phá",
+              "channelId": "UCLHa5IfmCJIH-dvGW5_T11g",
+              "subs": 1130,
+              "views": 5573,
+              "ageDays": 570.9085088078704,
+              "duration": 49
+            },
+            {
+              "id": "xSwbeZZ6vyE",
+              "title": "Nếu Rơi Vào Khoảng Trống Lớn Nhất Vũ Trụ, Điều Gì Sẽ Xảy Ra? | Boötes Void Đáng Sợ Hơn Bạn Tưởng",
+              "channel": "Hành Trình Giả Thuyết",
+              "channelId": "UCXLS35fZ3y8tf-cWdXMZOOg",
+              "subs": 11100,
+              "views": 4526,
+              "ageDays": 101.72334677083333,
+              "duration": 1479
+            },
+            {
+              "id": "0R_OWOzMZOU",
+              "title": "Boötes Void Thật Sự Trống Rỗng?",
+              "channel": "DPKCN Universe",
+              "channelId": "UCNxDL_ZC6-8oGMmojLWngvQ",
+              "subs": 1630,
+              "views": 4086,
+              "ageDays": 254.64641390046296,
+              "duration": 20
+            },
+            {
+              "id": "UQW5R_tfJXA",
+              "title": "Boötes Void: khoảng trống 300 triệu năm ánh sáng | Trạm Viễn Không",
+              "channel": "Trạm Viễn Không",
+              "channelId": "UC1Ka7Qbn2R6eV7V3ZYcx5Mg",
+              "subs": 22,
+              "views": 438,
+              "ageDays": 6.86725880787037,
+              "duration": 37
+            },
+            {
+              "id": "xWGOZPEaCsU",
+              "title": "Khoảng trống bootes.",
+              "channel": "interest Infinite",
+              "channelId": "UCBrf0OylUCgRBAK1I1nP7fQ",
+              "subs": 746,
+              "views": 187,
+              "ageDays": 260.07514075231484,
+              "duration": 73
+            },
+            {
+              "id": "5BLBSOgjSZU",
+              "title": "BOÖTES VOID – BÍ ẨN VÙNG TRỐNG KHỔNG LỒ GIỮA VŨ TRỤ",
+              "channel": "Golden Lotus Universe",
+              "channelId": "UCKuzW2JdWNEhhs_m9haWmcA",
+              "subs": 63,
+              "views": 84,
+              "ageDays": 26.837559733796297,
+              "duration": 290
+            },
+            {
+              "id": "ZYqu3QHvRH8",
+              "title": "Với đường kính 250 triệu năm ánh sáng và không có ngôi sao nào bên trong, khoảng trống Boötes khủng",
+              "channel": "Explore the world",
+              "channelId": "UC1f3lbLOXke6HzxMk3S8DGA",
+              "subs": 3610,
+              "views": 45,
+              "ageDays": 1016.7544347337963,
+              "duration": 283
+            },
+            {
+              "id": "3ZLvVbgejpU",
+              "title": "Khoảng Trống Khổng Lồ Trong Vũ Trụ – Vì Sao Gần Như Không Có Thiên Hà?",
+              "channel": "Vũ Trụ Lạ Kỳ",
+              "channelId": "UCHneJMHVpC5snKcz5eG0hLw",
+              "subs": 103,
+              "views": 39,
+              "ageDays": 28.53421482638889,
+              "duration": 1029
+            },
+            {
+              "id": "IWngCCMSlHg",
+              "title": "Bí ẩn Khoảng trống Boötes: Vùng hư vô đáng sợ nhất vũ trụ",
+              "channel": "Kịch Bản Giả Định",
+              "channelId": "UCY55mZpi7WekLT16XuoybFg",
+              "subs": 69,
+              "views": 33,
+              "ageDays": 289.4540875115741,
+              "duration": 388
+            },
+            {
+              "id": "EOLaTkswelQ",
+              "title": "Khoảng Trống Boötes: Nơi Tối Tăm Nhất Vũ Trụ Sẽ Khiến Bạn Kinh Hãi #KhoangTrongBoootes - P1 #VuTru",
+              "channel": "Mặc gì ra đường?",
+              "channelId": "UCfyia9Nmzht5EHhDKf6afLg",
+              "subs": 3500,
+              "views": 29,
+              "ageDays": 149.49217778935184,
+              "duration": 171
+            },
+            {
+              "id": "tfWGZ8Iw32U",
+              "title": "Bí Ẩn Siêu Khoảng Trống Boötes: Vùng Trống Rỗng Khổng Lồ Trong Vũ Trụ Bao La!",
+              "channel": "Những Bí Ẩn Vũ Trụ",
+              "channelId": "UCtxcL_9RcrMe_LXqYM0fcJg",
+              "subs": 29600,
+              "views": 25,
+              "ageDays": 374.9196199189815,
+              "duration": 1120
+            },
+            {
+              "id": "SXfsLkFqPqk",
+              "title": "Bí ẩn Khoảng trống Boötes: Vùng hư vô thách thức lý thuyết vũ trụ",
+              "channel": "Mật Mã Vũ Trụ",
+              "channelId": "UCgZ1naenP7PswCSY-fV-xFA",
+              "subs": 265,
+              "views": 23,
+              "ageDays": 27.529862974537036,
+              "duration": 18
+            },
+            {
+              "id": "uqovT0_0PkI",
+              "title": "Khoảng Trống Boötes: Nơi Tối Tăm Nhất Vũ Trụ Sẽ Khiến Bạn Kinh Hãi #KhoangTrongBoootes - P2 #VuTru",
+              "channel": "Mặc gì ra đường?",
+              "channelId": "UCfyia9Nmzht5EHhDKf6afLg",
+              "subs": 3500,
+              "views": 20,
+              "ageDays": 149.1174671412037,
+              "duration": 171
+            },
+            {
+              "id": "7NrN3Xuy14g",
+              "title": "Khoảng Trống Boötes: Nơi Cô Độc Nhất Vũ Trụ!",
+              "channel": "Melody Flow",
+              "channelId": "UCDiVUzDLEvuhAgmScqjiWkQ",
+              "subs": 5,
+              "views": 14,
+              "ageDays": 130.7423745486111,
+              "duration": 120
+            },
+            {
+              "id": "C-v99B0RucM",
+              "title": "Khoảng Trống Boötes: Nơi Tối Tăm Nhất Vũ Trụ Sẽ Khiến Bạn Kinh Hãi",
+              "channel": "Mặc gì ra đường?",
+              "channelId": "UCfyia9Nmzht5EHhDKf6afLg",
+              "subs": 3500,
+              "views": 14,
+              "ageDays": 159.6172356597222,
+              "duration": 514
+            },
+            {
+              "id": "mfBsC5wr0Nk",
+              "title": "Với đường kính 250 triệu năm ánh sáng, khoảng trống Boötes khủng khiếp đến mức nào?",
+              "channel": "Skylight Channel",
+              "channelId": "UCR0TGxL5cbT_4W2FBZJJ09Q",
+              "subs": 648,
+              "views": 7,
+              "ageDays": 420.74619399305556,
+              "duration": 247
+            },
+            {
+              "id": "8K8hZEBMEJg",
+              "title": "KHOẢNG TRỐNG BOÖTES: Vực Tối Khổng Lồ Đáng Sợ Nhất Vũ Trụ",
+              "channel": "Bản Chất Khoa Học",
+              "channelId": "UCAP6kroPFcSlVTL1P7p8fGg",
+              "subs": 190,
+              "views": 4,
+              "ageDays": 95.85357825231482,
+              "duration": 192
+            }
+          ]
+        }
+      ],
+      "metrics": {
+        "n": 25,
+        "medianViews": 187,
+        "medianViewsPerDay": 3.129941799224747,
+        "recentStrong": 1,
+        "smallWins": 0,
+        "outlier": 0.084,
+        "bigShare": 0.04,
+        "channels": 22,
+        "medianAgeDays": 254.64641390046296,
+        "shortsShare": 0.2,
+        "medianDurationMin": 4.716666666666667
+      },
+      "score": 14
+    }
+  ]
+}

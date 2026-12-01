@@ -1,0 +1,1003 @@
+1
+00:00:00,300 --> 00:00:02,520
+Tháng bảy năm 2022
+
+2
+00:00:02,520 --> 00:00:06,200
+NASA công bố bức ảnh đầu tiên của kính thiên văn James Webb
+
+3
+00:00:06,200 --> 00:00:09,860
+Nó chụp một mảnh trời chỉ bằng hạt cát cầm ở đầu ngón tay
+
+4
+00:00:09,860 --> 00:00:11,100
+Và trong mảnh trời nhỏ xíu ấy
+
+5
+00:00:11,100 --> 00:00:13,040
+có hàng nghìn thiên hà
+
+6
+00:00:13,810 --> 00:00:16,090
+Nhưng thứ làm các nhà khoa học mất ngủ không phải bức
+
+7
+00:00:16,090 --> 00:00:17,190
+ảnh đẹp ấy
+
+8
+00:00:17,190 --> 00:00:18,730
+Mà là những gì Webb thấy sau đó
+
+9
+00:00:18,730 --> 00:00:20,510
+khi nhìn sâu hơn nữa
+
+10
+00:00:20,510 --> 00:00:21,870
+những thiên hà quá lớn
+
+11
+00:00:21,870 --> 00:00:23,830
+quá sáng xuất hiện quá sớm
+
+12
+00:00:23,830 --> 00:00:25,050
+Như những đứa trẻ sơ sinh
+
+13
+00:00:25,050 --> 00:00:26,830
+đã cao bằng người lớn
+
+14
+00:00:27,600 --> 00:00:30,080
+Có những thứ mà theo hiểu biết của các nhà khoa học
+
+15
+00:00:30,080 --> 00:00:32,580
+lẽ ra không thể tồn tại vào lúc ấy
+
+16
+00:00:32,580 --> 00:00:34,320
+Vậy Big Bang có sai không
+
+17
+00:00:34,320 --> 00:00:34,980
+Đến cuối video
+
+18
+00:00:34,980 --> 00:00:36,400
+bạn sẽ có câu trả lời
+
+19
+00:00:36,400 --> 00:00:38,960
+Và bạn sẽ biết vì sao câu trả lời ấy còn kỳ
+
+20
+00:00:38,960 --> 00:00:40,360
+lạ hơn cả câu hỏi
+
+21
+00:00:41,130 --> 00:00:42,970
+Đây là Hạt Bụi Xanh
+
+22
+00:00:42,970 --> 00:00:45,430
+Tập trước chúng ta tưởng tượng Mặt Trăng biến mất
+
+23
+00:00:45,430 --> 00:00:47,130
+Hôm nay chúng ta đi ngược thời gian
+
+24
+00:00:47,130 --> 00:00:49,650
+gần như về tới lúc vũ trụ ra đời
+
+25
+00:00:50,430 --> 00:00:52,750
+Ngày Giáng sinh năm 2021
+
+26
+00:00:52,750 --> 00:00:55,550
+kính James Webb được phóng lên từ Guyane thuộc Pháp
+
+27
+00:00:55,550 --> 00:00:58,470
+trên một tên lửa Ariane 5
+
+28
+00:00:58,470 --> 00:01:01,030
+Đây là kính thiên văn không gian lớn nhất và đắt nhất
+
+29
+00:01:01,030 --> 00:01:01,850
+từng được chế tạo
+
+30
+00:01:01,850 --> 00:01:03,850
+khoảng mười tỷ đô la
+
+31
+00:01:04,600 --> 00:01:06,920
+Gương chính của nó rộng sáu phẩy năm mét
+
+32
+00:01:06,920 --> 00:01:08,920
+ghép từ mười tám mảnh lục giác
+
+33
+00:01:08,920 --> 00:01:10,300
+phủ một lớp vàng mỏng
+
+34
+00:01:10,300 --> 00:01:13,600
+Gấp khoảng sáu lần diện tích gương của kính Hubble
+
+35
+00:01:13,600 --> 00:01:15,820
+Người đứng phía trước trông nhỏ bé thế này
+
+36
+00:01:16,590 --> 00:01:18,670
+Webb không bay quanh Trái Đất
+
+37
+00:01:18,670 --> 00:01:21,610
+Nó trôi ở một điểm cách chúng ta một triệu rưỡi km
+
+38
+00:01:21,610 --> 00:01:24,130
+gấp khoảng bốn lần khoảng cách tới Mặt Trăng
+
+39
+00:01:24,130 --> 00:01:25,310
+Một tấm chắn nắng năm lớp
+
+40
+00:01:25,310 --> 00:01:27,010
+rộng bằng sân tennis
+
+41
+00:01:27,010 --> 00:01:29,010
+che cho nó khỏi Mặt Trời
+
+42
+00:01:29,010 --> 00:01:30,290
+Phía sau tấm chắn
+
+43
+00:01:30,290 --> 00:01:33,210
+các thiết bị lạnh tới khoảng âm hai trăm hai mươi độ C
+
+44
+00:01:33,960 --> 00:01:37,100
+Gương và tấm chắn nắng quá lớn để nhét vừa tên lửa
+
+45
+00:01:37,100 --> 00:01:39,900
+nên Webb phải gấp lại như một con hạc giấy
+
+46
+00:01:39,900 --> 00:01:42,020
+rồi tự mở ra ngoài không gian
+
+47
+00:01:42,020 --> 00:01:44,380
+Các kỹ sư đếm được ba trăm bốn mươi bốn điểm mà
+
+48
+00:01:44,380 --> 00:01:45,660
+chỉ cần một điểm hỏng
+
+49
+00:01:45,660 --> 00:01:47,760
+cả sứ mệnh coi như thất bại
+
+50
+00:01:47,760 --> 00:01:48,980
+Mất khoảng hai tuần để mở
+
+51
+00:01:48,980 --> 00:01:51,860
+và thêm nhiều tháng để căn chỉnh mười tám mảnh gương chính
+
+52
+00:01:51,860 --> 00:01:54,260
+xác tới từng phần nhỏ của sợi tóc
+
+53
+00:01:55,040 --> 00:01:57,180
+Vì sao phải lạnh đến thế
+
+54
+00:01:57,180 --> 00:01:58,940
+Vì Webb nhìn bằng ánh sáng hồng ngoại
+
+55
+00:01:58,940 --> 00:02:00,460
+thứ ánh sáng của nhiệt
+
+56
+00:02:00,460 --> 00:02:03,420
+Và có một lý do rất đặc biệt để nhìn hồng ngoại
+
+57
+00:02:03,420 --> 00:02:04,940
+vũ trụ đang giãn nở
+
+58
+00:02:04,940 --> 00:02:07,220
+Ánh sáng đi qua hàng tỷ năm bị kéo dài ra
+
+59
+00:02:07,220 --> 00:02:08,020
+từ ánh sáng xanh
+
+60
+00:02:08,020 --> 00:02:11,540
+thành đỏ rồi thành hồng ngoại mà mắt người không nhìn thấy
+
+61
+00:02:12,320 --> 00:02:14,760
+Ánh sáng còn cần thời gian để đi tới chúng ta
+
+62
+00:02:14,760 --> 00:02:15,820
+Nhìn càng xa
+
+63
+00:02:15,820 --> 00:02:18,300
+là nhìn càng sâu về quá khứ
+
+64
+00:02:18,300 --> 00:02:20,380
+Đám thiên hà trong bức ảnh đầu tiên trông như nó của
+
+65
+00:02:20,380 --> 00:02:22,780
+bốn tỷ sáu trăm triệu năm trước
+
+66
+00:02:22,780 --> 00:02:24,300
+Còn những chấm đỏ mờ nhất phía sau
+
+67
+00:02:24,300 --> 00:02:27,040
+là ánh sáng đã đi hơn mười ba tỷ năm
+
+68
+00:02:27,820 --> 00:02:30,060
+Các nhà thiên văn đo độ xa bằng một con số tên
+
+69
+00:02:30,060 --> 00:02:31,580
+là z độ lệch đỏ
+
+70
+00:02:31,580 --> 00:02:34,000
+Một thiên hà có z bằng mười bốn nghĩa là ánh sáng
+
+71
+00:02:34,000 --> 00:02:37,440
+của nó đã bị kéo dài khoảng mười lăm lần trên đường đi
+
+72
+00:02:37,440 --> 00:02:38,580
+Con số z càng lớn
+
+73
+00:02:38,580 --> 00:02:39,260
+thiên hà càng xa
+
+74
+00:02:39,260 --> 00:02:41,500
+và ta càng nhìn thấy nó trẻ hơn
+
+75
+00:02:42,280 --> 00:02:43,360
+Theo hiểu biết trước đây
+
+76
+00:02:43,360 --> 00:02:46,360
+những thiên hà đầu tiên phải nhỏ bé và mờ nhạt
+
+77
+00:02:46,360 --> 00:02:48,720
+Giống như một thị trấn mới lập thì chỉ có vài ngôi
+
+78
+00:02:48,720 --> 00:02:52,140
+nhà phải mất hàng tỷ năm mới thành thành phố
+
+79
+00:02:52,140 --> 00:02:54,720
+Vũ trụ mới vài trăm triệu tuổi thì lấy đâu ra thời
+
+80
+00:02:54,720 --> 00:02:56,920
+gian xây những thiên hà khổng lồ
+
+81
+00:02:57,700 --> 00:03:00,380
+Tháng hai năm 2023
+
+82
+00:03:00,380 --> 00:03:03,320
+một nhóm nhà thiên văn công bố sáu ứng viên thiên hà
+
+83
+00:03:03,320 --> 00:03:06,880
+chỉ khoảng năm đến bảy trăm triệu năm sau vụ nổ lớn
+
+84
+00:03:06,880 --> 00:03:09,420
+Ước tính ban đầu cho thấy vài thiên hà nặng gần bằng
+
+85
+00:03:09,420 --> 00:03:11,160
+cả dải Ngân Hà ngày nay
+
+86
+00:03:11,160 --> 00:03:12,860
+Báo chí đặt cho chúng một cái tên
+
+87
+00:03:12,860 --> 00:03:14,940
+những kẻ phá vũ trụ
+
+88
+00:03:15,710 --> 00:03:18,350
+Nhưng khoa học không dừng ở tiêu đề báo
+
+89
+00:03:18,350 --> 00:03:19,210
+Khi đo kỹ hơn
+
+90
+00:03:19,210 --> 00:03:21,790
+nhiều ứng viên hoá ra nhỏ hơn ước tính
+
+91
+00:03:21,790 --> 00:03:23,370
+Một phần ánh sáng của chúng không đến từ sao
+
+92
+00:03:23,370 --> 00:03:26,190
+mà từ một hố đen đang nuốt khí ở giữa
+
+93
+00:03:26,190 --> 00:03:27,090
+Câu hỏi nhỏ lại
+
+94
+00:03:27,090 --> 00:03:28,590
+Nhưng không biến mất
+
+95
+00:03:28,590 --> 00:03:29,610
+Và Webb càng nhìn sâu
+
+96
+00:03:29,610 --> 00:03:31,830
+nó càng thấy nhiều thứ lạ hơn
+
+97
+00:03:32,610 --> 00:03:35,690
+Và có cả những lần chính Webb bị lừa
+
+98
+00:03:35,690 --> 00:03:41,350
+Năm 2022 một ứng viên tên CEERS-93316 từng được báo là thiên
+
+99
+00:03:41,350 --> 00:03:42,430
+hà xa nhất
+
+100
+00:03:42,430 --> 00:03:44,970
+chỉ hai trăm năm mươi triệu năm sau vụ nổ lớn
+
+101
+00:03:44,970 --> 00:03:46,530
+Nhưng khi đo phổ ánh sáng
+
+102
+00:03:46,530 --> 00:03:49,130
+các nhà khoa học phát hiện nó gần hơn rất nhiều
+
+103
+00:03:49,130 --> 00:03:52,050
+bụi và khí đỏ đã khiến nó trông như ở xa
+
+104
+00:03:52,050 --> 00:03:54,250
+Vì thế một kỷ lục chỉ được công nhận khi có phổ
+
+105
+00:03:54,250 --> 00:03:55,610
+ánh sáng xác nhận
+
+106
+00:03:56,380 --> 00:04:03,040
+Năm 2024 Webb xác nhận một thiên hà tên JADES-GS-z14-0
+
+107
+00:04:03,040 --> 00:04:05,060
+Ánh sáng của nó rời đi chỉ khoảng hai trăm chín mươi
+
+108
+00:04:05,060 --> 00:04:07,060
+triệu năm sau vụ nổ lớn
+
+109
+00:04:07,060 --> 00:04:09,900
+khi vũ trụ mới khoảng hai phần trăm tuổi hiện nay
+
+110
+00:04:09,900 --> 00:04:11,660
+Nó không phải một đốm mờ
+
+111
+00:04:11,660 --> 00:04:13,720
+Nó rộng khoảng một nghìn sáu trăm năm ánh sáng
+
+112
+00:04:13,720 --> 00:04:15,800
+và sáng một cách bất thường
+
+113
+00:04:16,570 --> 00:04:18,510
+Rồi đến điều lạ nhất
+
+114
+00:04:18,510 --> 00:04:22,270
+Năm 2025 kính vô tuyến ALMA ở Chile tìm thấy oxy trong
+
+115
+00:04:22,270 --> 00:04:23,510
+thiên hà ấy
+
+116
+00:04:23,510 --> 00:04:25,310
+Oxy chỉ sinh ra trong lòng những ngôi sao
+
+117
+00:04:25,310 --> 00:04:27,670
+rồi được tung ra khi chúng chết
+
+118
+00:04:27,670 --> 00:04:30,290
+Nghĩa là chưa đầy ba trăm triệu năm sau vụ nổ lớn
+
+119
+00:04:30,290 --> 00:04:32,270
+đã có cả một thế hệ sao kịp sinh ra
+
+120
+00:04:32,270 --> 00:04:34,030
+sống và chết ở đó
+
+121
+00:04:34,800 --> 00:04:36,660
+Cũng năm 2025
+
+122
+00:04:36,660 --> 00:04:37,920
+một thiên hà khác
+
+123
+00:04:37,920 --> 00:04:39,860
+MoM-z14 phá kỷ lục
+
+124
+00:04:39,860 --> 00:04:42,900
+khoảng hai trăm tám mươi triệu năm sau vụ nổ lớn
+
+125
+00:04:42,900 --> 00:04:44,700
+Mỗi lần Webb nhìn sâu hơn
+
+126
+00:04:44,700 --> 00:04:46,460
+những thiên hà sáng rực vẫn ở đó
+
+127
+00:04:46,460 --> 00:04:48,180
+sớm hơn mọi dự đoán
+
+128
+00:04:48,180 --> 00:04:50,500
+Như thể vũ trụ sơ khai sinh sao nhanh hơn nhiều so
+
+129
+00:04:50,500 --> 00:04:52,180
+với những gì chúng ta tưởng
+
+130
+00:04:52,950 --> 00:04:55,240
+Thử nén cả lịch sử vũ trụ vào một ngày hai mươi
+
+131
+00:04:55,240 --> 00:04:57,410
+tư giờ bắt đầu lúc nửa đêm
+
+132
+00:04:57,410 --> 00:05:00,730
+Thiên hà kỷ lục của Webb xuất hiện lúc khoảng nửa giờ sáng
+
+133
+00:05:00,730 --> 00:05:03,250
+Trái Đất ra đời lúc hơn bốn giờ chiều
+
+134
+00:05:03,250 --> 00:05:06,750
+Còn loài người xuất hiện chưa tới hai giây trước nửa đêm hôm sau
+
+135
+00:05:07,530 --> 00:05:10,510
+Rồi Webb tìm thấy một thứ không ai đặt tên trước
+
+136
+00:05:10,510 --> 00:05:12,190
+những chấm đỏ nhỏ
+
+137
+00:05:12,190 --> 00:05:12,750
+Chúng nhỏ gọn
+
+138
+00:05:12,750 --> 00:05:15,450
+đỏ xuất hiện nhiều trong khoảng một tỷ năm đầu của vũ
+
+139
+00:05:15,450 --> 00:05:17,470
+trụ rồi biến mất dần
+
+140
+00:05:17,470 --> 00:05:19,870
+Các nhà khoa học vẫn chưa biết chúng là gì
+
+141
+00:05:20,650 --> 00:05:22,490
+Nếu đó là những thiên hà đầy sao
+
+142
+00:05:22,490 --> 00:05:23,630
+thì chúng quá đặc
+
+143
+00:05:23,630 --> 00:05:25,230
+quá nặng so với kích thước
+
+144
+00:05:25,230 --> 00:05:26,770
+Nếu đó là hố đen đang nuốt khí
+
+145
+00:05:26,770 --> 00:05:29,610
+thì lẽ ra chúng phải phát ra tia X rất mạnh
+
+146
+00:05:29,610 --> 00:05:31,430
+Nhưng gần như không có
+
+147
+00:05:31,430 --> 00:05:32,630
+Giả thuyết mới nhất
+
+148
+00:05:32,630 --> 00:05:35,010
+đó là những hố đen bị bọc trong một lớp khí dày
+
+149
+00:05:35,010 --> 00:05:37,630
+đặc như một ngôi sao khổng lồ chưa từng thấy
+
+150
+00:05:37,630 --> 00:05:39,130
+Chưa ai chắc chắn
+
+151
+00:05:39,910 --> 00:05:41,710
+Và chúng không hề hiếm
+
+152
+00:05:41,710 --> 00:05:44,290
+Webb đã tìm thấy hàng trăm chấm đỏ như thế
+
+153
+00:05:44,290 --> 00:05:46,090
+Rồi khi vũ trụ được khoảng một tỷ rưỡi tuổi
+
+154
+00:05:46,090 --> 00:05:47,630
+chúng gần như biến mất
+
+155
+00:05:47,630 --> 00:05:49,210
+Chúng đã trở thành thứ gì
+
+156
+00:05:49,210 --> 00:05:51,210
+Có lẽ là lõi của những thiên hà lớn ngày nay
+
+157
+00:05:51,210 --> 00:05:53,530
+kể cả dải Ngân Hà của chúng ta
+
+158
+00:05:53,530 --> 00:05:55,290
+Đó vẫn là một câu hỏi mở
+
+159
+00:05:56,040 --> 00:05:57,700
+Ở tập về hố đen lớn nhất
+
+160
+00:05:57,700 --> 00:05:59,540
+chúng ta để lại một câu hỏi
+
+161
+00:05:59,540 --> 00:06:01,840
+làm sao hố đen kịp lớn tới hàng chục tỷ lần Mặt
+
+162
+00:06:01,840 --> 00:06:03,640
+Trời khi vũ trụ còn trẻ
+
+163
+00:06:03,640 --> 00:06:07,740
+Năm 2023 kính tia X Chandra và kính Webb cùng nhìn vào
+
+164
+00:06:07,740 --> 00:06:10,000
+một chấm sáng tên UHZ1
+
+165
+00:06:10,000 --> 00:06:12,200
+Ở đó có một hố đen nặng khoảng mười đến một trăm
+
+166
+00:06:12,200 --> 00:06:13,300
+triệu lần Mặt Trời
+
+167
+00:06:13,300 --> 00:06:16,300
+chỉ bốn trăm bảy mươi triệu năm sau vụ nổ lớn
+
+168
+00:06:17,080 --> 00:06:19,940
+Một hố đen bình thường sinh ra từ một ngôi sao chết
+
+169
+00:06:19,940 --> 00:06:22,360
+chỉ nặng vài chục lần Mặt Trời
+
+170
+00:06:22,360 --> 00:06:23,980
+Dù nuốt khí nhanh nhất có thể
+
+171
+00:06:23,980 --> 00:06:26,240
+nó cũng khó lớn tới chục triệu lần Mặt Trời trong thời
+
+172
+00:06:26,240 --> 00:06:27,580
+gian ngắn như vậy
+
+173
+00:06:27,600 --> 00:06:30,400
+Nên các nhà khoa học cho rằng UHZ1 bắt đầu từ một
+
+174
+00:06:30,400 --> 00:06:31,680
+hạt giống nặng
+
+175
+00:06:31,680 --> 00:06:34,480
+cả một đám khí khổng lồ sụp thẳng thành hố đen
+
+176
+00:06:34,480 --> 00:06:36,280
+bỏ qua bước làm ngôi sao
+
+177
+00:06:37,050 --> 00:06:39,990
+Webb còn bắt được một hố đen khác đang lớn
+
+178
+00:06:39,990 --> 00:06:41,750
+trong thiên hà GN-z11
+
+179
+00:06:41,750 --> 00:06:45,130
+khoảng bốn trăm ba mươi triệu năm sau vụ nổ lớn
+
+180
+00:06:45,130 --> 00:06:47,270
+Nó nặng khoảng một triệu sáu trăm nghìn lần Mặt Trời
+
+181
+00:06:47,270 --> 00:06:50,170
+và đang nuốt khí với tốc độ rất nhanh
+
+182
+00:06:50,170 --> 00:06:51,000
+Từng mảnh ghép một
+
+183
+00:06:51,000 --> 00:06:54,190
+Webb đang cho thấy những hố đen khổng lồ như TON 618
+
+184
+00:06:54,190 --> 00:06:55,950
+có thể đã bắt đầu sớm hơn
+
+185
+00:06:55,950 --> 00:06:58,670
+và lớn nhanh hơn chúng ta từng nghĩ
+
+186
+00:06:59,450 --> 00:07:01,510
+Giờ là câu hỏi lớn
+
+187
+00:07:01,510 --> 00:07:04,530
+những phát hiện này có làm sụp đổ thuyết Big Bang không
+
+188
+00:07:04,530 --> 00:07:05,970
+Câu trả lời ngắn gọn
+
+189
+00:07:05,970 --> 00:07:06,790
+không
+
+190
+00:07:06,790 --> 00:07:08,670
+Rất nhiều bằng chứng độc lập vẫn cho thấy vũ trụ bắt
+
+191
+00:07:08,670 --> 00:07:10,390
+đầu từ một trạng thái cực nóng
+
+192
+00:07:10,390 --> 00:07:12,670
+cực đặc khoảng mười ba phẩy tám tỷ năm trước
+
+193
+00:07:12,670 --> 00:07:14,790
+và đã giãn nở từ đó
+
+194
+00:07:15,600 --> 00:07:17,400
+Thứ bị lung lay là một chuyện khác
+
+195
+00:07:17,400 --> 00:07:18,380
+tốc độ
+
+196
+00:07:18,380 --> 00:07:20,800
+Những mô hình cũ cho rằng thiên hà và hố đen lớn
+
+197
+00:07:20,800 --> 00:07:21,730
+lên chậm rãi
+
+198
+00:07:21,730 --> 00:07:24,360
+Webb cho thấy chúng lớn nhanh hơn nhiều
+
+199
+00:07:24,360 --> 00:07:25,680
+Có thể khí thời ấy đặc hơn
+
+200
+00:07:25,680 --> 00:07:27,860
+nên sao hình thành dày hơn
+
+201
+00:07:27,860 --> 00:07:29,880
+Có thể những ngôi sao đầu tiên to hơn
+
+202
+00:07:29,880 --> 00:07:31,380
+sáng hơn ngôi sao bây giờ
+
+203
+00:07:31,380 --> 00:07:33,360
+Có thể hố đen làm thiên hà trông sáng hơn thật
+
+204
+00:07:33,360 --> 00:07:36,540
+Hoặc có thể có thứ vật lý mà chúng ta chưa biết
+
+205
+00:07:37,310 --> 00:07:40,190
+Và đó là điều kỳ lạ hơn cả câu hỏi
+
+206
+00:07:40,190 --> 00:07:41,650
+Vũ trụ không sai
+
+207
+00:07:41,650 --> 00:07:43,330
+Chỉ là nó đã làm mọi thứ nhanh hơn
+
+208
+00:07:43,330 --> 00:07:44,130
+mạnh tay hơn
+
+209
+00:07:44,130 --> 00:07:47,250
+sớm hơn so với những gì chúng ta dám tưởng tượng
+
+210
+00:07:47,250 --> 00:07:47,770
+Còn chúng ta
+
+211
+00:07:47,770 --> 00:07:50,870
+mới chỉ nhìn được những tấm ảnh đầu tiên của thời thơ ấu ấy
+
+212
+00:07:51,620 --> 00:07:53,400
+Và câu chuyện chưa kết thúc
+
+213
+00:07:53,400 --> 00:07:56,360
+Webb mang đủ nhiên liệu để làm việc khoảng hai mươi năm
+
+214
+00:07:56,360 --> 00:07:57,660
+Cuối thập kỷ này
+
+215
+00:07:57,660 --> 00:07:59,160
+Kính Cực Lớn của châu Âu
+
+216
+00:07:59,160 --> 00:08:00,540
+với gương rộng ba mươi chín mét
+
+217
+00:08:00,540 --> 00:08:02,740
+sẽ mở mắt ở sa mạc Chile
+
+218
+00:08:02,740 --> 00:08:05,000
+Những đứa trẻ sơ sinh của vũ trụ sẽ còn được nhìn
+
+219
+00:08:05,000 --> 00:08:06,240
+rõ hơn nữa
+
+220
+00:08:07,010 --> 00:08:09,150
+Hãy nhìn lại hành trình của chúng ta
+
+221
+00:08:09,150 --> 00:08:09,930
+Bức ảnh đầu tiên
+
+222
+00:08:09,930 --> 00:08:12,570
+bốn tỷ sáu trăm triệu năm về trước
+
+223
+00:08:12,570 --> 00:08:13,410
+Những kẻ phá vũ trụ
+
+224
+00:08:13,410 --> 00:08:15,450
+khoảng sáu trăm triệu năm sau vụ nổ lớn
+
+225
+00:08:15,450 --> 00:08:17,670
+Kỷ lục hai trăm tám mươi triệu năm
+
+226
+00:08:17,670 --> 00:08:18,150
+Chấm đỏ nhỏ
+
+227
+00:08:18,150 --> 00:08:19,650
+và hố đen quá sớm
+
+228
+00:08:19,650 --> 00:08:21,160
+chưa có lời giải
+
+229
+00:08:21,910 --> 00:08:24,630
+Ánh sáng mà Webb bắt được đã rời khỏi những thiên hà
+
+230
+00:08:24,630 --> 00:08:26,570
+ấy hơn mười ba tỷ năm trước
+
+231
+00:08:26,570 --> 00:08:27,930
+Khi nó bắt đầu chuyến đi
+
+232
+00:08:27,930 --> 00:08:29,450
+Mặt Trời chưa ra đời
+
+233
+00:08:29,450 --> 00:08:30,530
+Trái Đất chưa có
+
+234
+00:08:30,530 --> 00:08:31,830
+Nó bay qua cả lịch sử vũ trụ
+
+235
+00:08:31,830 --> 00:08:33,770
+để rơi vào một tấm gương vàng
+
+236
+00:08:33,770 --> 00:08:37,010
+do những sinh vật trên một hạt bụi xanh làm ra
+
+237
+00:08:38,390 --> 00:08:41,850
+Theo bạn vì sao vũ trụ sơ khai lớn nhanh đến vậy
+
+238
+00:08:41,850 --> 00:08:42,750
+khí đặc hơn
+
+239
+00:08:42,750 --> 00:08:43,690
+sao to hơn
+
+240
+00:08:43,690 --> 00:08:45,570
+nên mọi thứ chỉ đơn giản là nhanh hơn
+
+241
+00:08:45,570 --> 00:08:48,190
+hay có một thứ vật lý mà chúng ta chưa biết
+
+242
+00:08:48,190 --> 00:08:50,130
+Viết lựa chọn của bạn ở phần bình luận
+
+243
+00:08:50,900 --> 00:08:52,560
+Tập sau trên Hạt Bụi Xanh
+
+244
+00:08:52,560 --> 00:08:54,520
+Webb còn chụp được tấm ảnh này
+
+245
+00:08:54,520 --> 00:08:55,760
+Một ngôi sao đang chết
+
+246
+00:08:55,760 --> 00:08:57,900
+tung lớp vỏ của nó ra không gian
+
+247
+00:08:57,900 --> 00:08:59,040
+Khoảng năm tỷ năm nữa
+
+248
+00:08:59,040 --> 00:09:00,800
+Mặt Trời của chúng ta cũng sẽ như vậy
+
+249
+00:09:00,800 --> 00:09:01,860
+Khi Mặt Trời chết
+
+250
+00:09:01,860 --> 00:09:03,080
+Trái Đất sẽ ra sao
+
+251
+00:09:03,080 --> 00:09:05,080
+Đăng ký kênh để không bỏ lỡ

@@ -1,0 +1,672 @@
+// Tập 1 — Thánh Gióng có thật không? Truyền thuyết và sử sách nói gì
+// Nguồn đối chiếu: Việt điện u linh (Lý Tế Xuyên, 1329); Lĩnh Nam chích quái (thế kỷ 14–15);
+// Đại Việt sử ký toàn thư (Ngô Sĩ Liên, 1479); UNESCO ghi danh Hội Gióng năm 2010; nhà Ân/Thương ~1600–1046 TCN.
+import { C } from '/engine/kit.js';
+import { titleScene, bulletsScene, subscribeScene } from '/engine/templates.js';
+import * as thumbs from '/videos/003-thanh-giong-co-that-khong/thumbs.js';
+
+const IRON = '#8d939c';
+const GROUND = 880;
+
+// ---------- trợ giúp vẽ dùng trong tập ----------
+function chap(k, n, title) {
+  k.text(`Chương ${n} · ${title}`, 60, 56, { size: 34, align: 'left', color: C.gray, fx: 'fade', p: k.at(0, 0.6) });
+}
+function cap(k, text, cue, o = {}) {
+  const p = k.at(cue, o.dur ?? 1.8, 'linear');
+  const y = o.y ?? 990;
+  const b = k.text(text, k.W / 2, y, { size: o.size ?? 62, font: 'title', p, maxWidth: 1760, color: o.color ?? C.ink });
+  if (o.hl) k.highlight(k.W / 2 - b.w / 2 - 16, y - 36, b.w + 32, 72, { p: k.at(k.cue(cue, (o.dur ?? 1.8) + 0.2), 0.5), color: o.hl });
+}
+function ground(k, p = k.at(0, 0.8)) { k.line(60, GROUND, k.W - 60, GROUND, { p, width: 4 }); }
+// Gióng cưỡi ngựa sắt, tâm ở thân ngựa.
+function riding(k, x, y, size, o = {}) {
+  k.icon('horse', x, y, size, { p: o.p ?? 1, fire: o.fire ?? 0 });
+  k.icon('warrior', x - size * 0.06, y - size * 0.5, size * 0.62, { p: o.p ?? 1, rod: o.rod });
+}
+function bubble(k, x, y, w, h, tx, ty, p) {
+  k.rect(x, y, w, h, { p, fill: C.white, fillStyle: 'solid', width: 4 });
+  k.poly([[tx, ty], [x + 60, y + h - 4], [x + 130, y + h - 4]], { p, fill: C.white, fillStyle: 'solid', width: 4, seed: 901 });
+}
+function armor(k, x, y, s, p) {
+  k.group({ x, y, s }, () => {
+    k.poly([[-40, -50], [40, -50], [34, 40], [-34, 40]], { p, fill: IRON, gap: 7 });
+    k.poly([[-40, -50], [-62, -30], [-50, -10], [-40, -24]], { p, fill: IRON, gap: 7 });
+    k.poly([[40, -50], [62, -30], [50, -10], [40, -24]], { p, fill: IRON, gap: 7 });
+    for (const yy of [-28, -6, 16]) k.line(-30, yy, 30, yy, { p, width: 2 });
+  });
+}
+function pin(k, x, y, n, p) {
+  if (p <= 0) return;
+  k.group({ x, y, s: k.ease.back(p) }, () => {
+    k.path('M 0 0 Q -34 -44 -26 -70 Q -14 -96 0 -96 Q 14 -96 26 -70 Q 34 -44 0 0 Z', { fill: C.red, fillStyle: 'solid', seed: 500 + n });
+    k.text(String(n), 0, -66, { size: 40, font: 'title', color: C.white });
+  });
+}
+// Mũi giáo (kiểu Đông Sơn) — so sánh đồng và sắt.
+function spear(k, x, y, s, color, p) {
+  k.group({ x, y, s }, () => {
+    k.line(0, 90, 0, -60, { p, width: 9, stroke: C.brown });
+    k.poly([[0, -60], [-20, -100], [0, -170], [20, -100]], { p, fill: color, fillStyle: 'solid', width: 4 });
+    k.line(0, -66, 0, -150, { p, width: 2 });
+  });
+}
+
+export default {
+  meta: {
+    title: 'Thánh Gióng có thật không? Truyền thuyết và sử sách nói gì',
+    description: `Thánh Gióng có thật không? Truyền thuyết Thánh Gióng kể về cậu bé làng Phù Đổng vươn vai thành tráng sĩ, cưỡi ngựa sắt đánh giặc Ân — nhưng sử sách và khảo cổ học lại kể một câu chuyện khác.
+Trong video này, Vẽ Là Hiểu giải mã truyền thuyết: sách cổ nào chép chuyện Gióng, vì sao "giặc Ân" và "ngựa sắt" không khớp với lịch sử, và người xưa thật sự muốn gửi gắm điều gì.`,
+    footer: `📚 Nguồn tham khảo: Việt điện u linh (1329), Lĩnh Nam chích quái, Đại Việt sử ký toàn thư (1479), hồ sơ UNESCO về Hội Gióng (2010).
+🔔 Đăng ký Vẽ Là Hiểu để cùng vẽ lại truyền thuyết và lịch sử Việt.
+💬 Tập sau: Sơn Tinh – Thủy Tinh thật ra đang đánh nhau với cái gì? Đoán thử ở phần bình luận nhé!`,
+    tags: ['thánh gióng', 'truyền thuyết thánh gióng', 'thánh gióng có thật không', 'phù đổng thiên vương', 'giặc ân', 'hội gióng', 'truyền thuyết việt nam', 'lịch sử việt nam', 'sử việt', 'vẽ là hiểu'],
+    hashtags: ['thanhgiong', 'truyenthuyetvietnam', 'suviet'],
+    voice: 'vi-VN-NamMinhNeural',
+    rate: '-5%',
+    paper: '#f3e6c9',
+    music: 'assets/music/background.mp3',
+    musicVolume: 0.1,
+  },
+
+  scenes: [
+    // ---------------- Mở đầu ----------------
+    {
+      chapter: 'Mở đầu',
+      lead: 0.2,
+      say: 'Một đứa bé lên ba, {kid}chưa biết nói, chưa biết cười, cũng chẳng biết đi. Vậy mà chỉ trong chớp mắt, {giant}cậu vươn vai thành người khổng lồ, {horse}cưỡi ngựa sắt phun lửa đánh tan quân giặc. Đó là Thánh Gióng. {q}Nhưng câu chuyện ấy có thật không?',
+      draw(k) {
+        ground(k);
+        k.icon('child', 300, GROUND - 92, 200, { p: k.at('kid', 1) });
+        const g = k.at('giant', 1.4, 'back');
+        k.group({ x: 720, y: GROUND, s: 0.35 + 0.65 * g, a: k.at('giant', 0.3) }, () => k.icon('warrior', 0, -230, 480));
+        riding(k, 1350, 662, 420, { p: k.at('horse', 1.2), fire: k.at(k.cue('horse', 1), 0.6) });
+        k.icon('question', 1720, 260, 220, { p: k.at('q', 0.8, 'back') });
+        cap(k, 'Thánh Gióng có thật không?', 'q', { dur: 1.4, hl: C.yellow });
+      },
+    },
+    titleScene({
+      say: 'Hôm nay, chúng ta sẽ đi tìm câu trả lời: truyền thuyết kể gì, sử sách ghi gì, và khảo cổ học nói gì về người anh hùng làng Gióng.',
+      title: 'Thánh Gióng có thật không?',
+      subtitle: 'Truyền thuyết và sử sách nói gì · Vẽ Là Hiểu',
+      icons: [{ name: 'warrior', x: 230, y: 300, size: 260 }, { name: 'bamboo', x: 1690, y: 300, size: 260 }, { name: 'scroll', x: 300, y: 820, size: 200 }, { name: 'horse', x: 1620, y: 840, size: 260 }],
+    }),
+
+    // ---------------- Chương 1 ----------------
+    {
+      chapter: 'Truyền thuyết kể gì?',
+      say: 'Chuyện kể rằng, vào đời Hùng Vương thứ sáu, {village}ở làng Phù Đổng có một bà mẹ hiền lành, chăm chỉ làm ăn. {foot}Một hôm ra đồng, bà thấy một vết chân rất to, liền đặt bàn chân mình vào ướm thử. {back}Về nhà, bà mang thai.',
+      draw(k) {
+        chap(k, 1, 'Truyền thuyết kể gì?');
+        ground(k);
+        const pv = k.at('village', 1.6);
+        k.icon('bamboo', 180, 760, 240, { p: pv });
+        [[330, 790], [500, 810], [670, 790]].forEach(([x, y], i) => k.icon('house', x, y, 160, { p: k.seq(pv, i, 3, 0.3) }));
+        k.icon('bamboo', 820, 760, 220, { p: pv });
+        k.text('làng Phù Đổng', 500, 600, { size: 54, font: 'title', fx: 'fade', p: k.at(k.cue('village', 1), 0.6) });
+        k.icon('woman', 1120, GROUND - 120, 260, { p: k.at(k.cue('village', 1.2), 1.2) });
+        k.icon('footprint', 1560, 760, 300, { p: k.at('foot', 1.2), rotate: -0.25 });
+        k.text('vết chân khổng lồ', 1560, 520, { size: 50, color: C.brown, fx: 'fade', p: k.at(k.cue('foot', 1.4), 0.6) });
+        k.icon('heart', 1120, 520, 110, { p: k.at('back', 0.8, 'back') });
+        cap(k, 'Bà mẹ mang thai một cách kỳ lạ', 'back');
+      },
+    },
+    {
+      say: 'Mười hai tháng sau, {born}bà sinh ra một cậu bé khôi ngô. Nhưng lạ thay, {three}lên ba tuổi rồi mà cậu vẫn không biết nói, không biết cười, đặt đâu thì nằm đấy.',
+      draw(k) {
+        chap(k, 1, 'Truyền thuyết kể gì?');
+        k.icon('child', 620, 560, 340, { p: k.at('born', 1.2) });
+        for (let i = 0; i < 5; i++) k.icon('star', 620 + Math.cos(i * 1.3) * 260, 520 + Math.sin(i * 1.3) * 230, 60, { p: k.at(k.cue('born', 0.6 + i * 0.12), 0.4, 'back') });
+        k.text('3 tuổi', 1380, 220, { size: 120, font: 'title', fx: 'pop', p: k.at('three', 0.5), color: C.red });
+        ['không biết nói', 'không biết cười', 'không biết đi'].forEach((t, i) => {
+          const c = k.cue('three', 1.2 + i * 0.9);
+          k.icon('cross', 1110, 420 + i * 150, 80, { p: k.at(c, 0.5) });
+          k.text(t, 1190, 420 + i * 150, { size: 64, align: 'left', p: k.at(c, 1, 'linear') });
+        });
+      },
+    },
+    {
+      say: 'Năm ấy, {enemy}giặc Ân kéo sang xâm lược nước ta. Thế giặc rất mạnh. {king}Vua Hùng lo lắng, bèn sai sứ giả đi khắp nơi, tìm người tài giỏi cứu nước.',
+      draw(k) {
+        chap(k, 1, 'Truyền thuyết kể gì?');
+        ground(k);
+        const e = k.at('enemy', 3);
+        for (let i = 0; i < 6; i++) {
+          const x = -150 + e * (300 + (i % 3) * 170) + Math.floor(i / 3) * 90;
+          k.icon('soldier', x, GROUND - 100 - Math.floor(i / 3) * 40, 200, { seed: 600 + i });
+        }
+        k.text('Giặc Ân', 420, 330, { size: 90, font: 'title', color: C.red, fx: 'pop', p: k.at(k.cue('enemy', 0.4), 0.6) });
+        k.icon('king', 1300, GROUND - 120, 260, { p: k.at('king', 1) });
+        const w = k.at(k.cue('king', 2.2), 3, 'inOut');
+        k.group({ x: k.lerp(1450, 1760, w), y: GROUND - 95, a: k.at(k.cue('king', 2), 0.4) }, () => {
+          k.icon('person', 0, 0, 200, { fill: C.sky });
+          k.icon('scroll', 50, -10, 60);
+        });
+        k.text('sứ giả', 1640, 560, { size: 46, color: C.gray, fx: 'fade', p: k.at(k.cue('king', 2.6), 0.6) });
+        cap(k, 'Vua Hùng sai sứ giả đi tìm người tài', k.cue('king', 1.5));
+      },
+    },
+    {
+      say: 'Khi sứ giả đến làng Phù Đổng, {speak}chú bé bỗng cất tiếng nói đầu tiên: {quote}Mẹ ra mời sứ giả vào đây cho con!',
+      draw(k) {
+        chap(k, 1, 'Truyền thuyết kể gì?');
+        ground(k);
+        k.icon('woman', 420, GROUND - 120, 260, { p: k.at(0.2, 1) });
+        k.text('!', 470, 560, { size: 130, font: 'title', color: C.red, fx: 'pop', p: k.at(k.cue('speak', 1), 0.5) });
+        k.icon('child', 760, GROUND - 92, 200, { p: k.at(0.4, 1) });
+        bubble(k, 920, 260, 900, 260, 800, 640, k.at('speak', 0.8));
+        k.text('“Mẹ ra mời sứ giả vào đây cho con!”', 1370, 390, { size: 60, font: 'title', maxWidth: 820, p: k.at('quote', 2.4, 'linear') });
+      },
+    },
+    {
+      say: 'Gióng nói với sứ giả: {ask}hãy về tâu vua, rèn cho ta {h}một con ngựa sắt, {r}một cây roi sắt, {a}và một tấm áo giáp sắt. Ta sẽ phá tan lũ giặc này!',
+      draw(k) {
+        chap(k, 1, 'Truyền thuyết kể gì?');
+        k.icon('child', 220, 620, 220, {});
+        bubble(k, 340, 150, 700, 130, 260, 500, k.at('ask', 0.6));
+        k.text('Hãy tâu vua rèn cho ta…', 690, 215, { size: 54, font: 'title', p: k.at('ask', 1.6, 'linear') });
+        k.icon('horse', 800, 640, 320, { p: k.at('h', 1.2) });
+        k.line(1160, 780, 1300, 440, { p: k.at('r', 0.8), width: 14, stroke: '#4a4f57' });
+        armor(k, 1620, 620, 1.7, k.at('a', 1.2));
+        [['ngựa sắt', 800, 'h'], ['roi sắt', 1230, 'r'], ['áo giáp sắt', 1620, 'a']].forEach(([t, x, c]) => k.text(t, x, 870, { size: 58, font: 'title', p: k.at(k.cue(c, 0.4), 1, 'linear') }));
+      },
+    },
+    {
+      say: 'Từ hôm ấy, {grow}Gióng lớn nhanh như thổi. Cơm ăn mấy cũng không no, áo vừa mặc xong đã chật. {rice}Bà con cả làng vui lòng góp gạo nuôi cậu bé. {seven}Tương truyền, Gióng ăn bảy nong cơm, ba nong cà, uống một hơi cạn cả khúc sông.',
+      draw(k) {
+        chap(k, 1, 'Truyền thuyết kể gì?');
+        ground(k);
+        const g = k.at('grow', 5, 'inOut');
+        k.group({ x: 560, y: GROUND, s: 1 + g * 1.9 }, () => k.icon('child', 0, -92, 200));
+        k.line(300, GROUND, 300, 220, { p: k.at('grow', 0.8), width: 3, stroke: C.gray });
+        for (let i = 0; i <= 6; i++) k.line(285, GROUND - i * 110, 315, GROUND - i * 110, { p: k.at(k.cue('grow', 0.3 + i * 0.1), 0.3), width: 3, stroke: C.gray });
+        const houses = [1250, 1480, 1710];
+        houses.forEach((x, i) => k.icon('house', x, GROUND - 70, 140, { p: k.at(k.cue('rice', i * 0.2), 0.8) }));
+        houses.forEach((x, i) => {
+          const m = k.at(k.cue('rice', 1 + i * 0.6), 2.2, 'inOut');
+          k.icon('rice', k.lerp(x, 820 + i * 120, m), GROUND - 60 - Math.sin(m * Math.PI) * 120, 120, { p: k.at(k.cue('rice', 0.8 + i * 0.6), 0.5), fill: i === 2 ? C.purple : C.white });
+        });
+        k.text('7 nong cơm · 3 nong cà', 1440, 300, { size: 72, font: 'title', p: k.at('seven', 2, 'linear'), color: C.brown });
+        k.highlight(1080, 262, 720, 76, { p: k.at(k.cue('seven', 2.2), 0.5) });
+      },
+    },
+    {
+      say: 'Khi giặc đến chân núi Trâu, {stretch}Gióng vươn vai một cái, bỗng thành tráng sĩ cao lớn phi thường. {mount}Mặc áo giáp sắt, cầm roi sắt, Gióng nhảy lên mình ngựa. {neigh}Ngựa sắt hí vang, phun lửa, lao thẳng vào quân thù.',
+      draw(k) {
+        chap(k, 1, 'Truyền thuyết kể gì?');
+        ground(k);
+        const s = k.at('stretch', 1.2, 'back');
+        const m = k.at('mount', 0.8);
+        k.group({ x: 760, y: GROUND, s: 0.4 + 0.6 * s, a: 1 - m }, () => k.icon('warrior', 0, -250, 520, { rod: false }));
+        for (let i = 0; i < 6; i++) {
+          const a = -Math.PI / 2 + (i - 2.5) * 0.35;
+          k.line(760 + Math.cos(a) * 340, 450 + Math.sin(a) * 340, 760 + Math.cos(a) * 420, 450 + Math.sin(a) * 420, { p: k.at(k.cue('stretch', 0.4), 0.4) * (1 - m), stroke: C.orange, width: 6 });
+        }
+        const run = k.at('neigh', 3, 'in');
+        k.group({ x: run * 260, a: m }, () => riding(k, 900, 590, 560, { fire: k.at('neigh', 0.6) }));
+        for (let i = 0; i < 4; i++) k.line(380 - i * 40, 560 + i * 70, 560 - i * 40, 560 + i * 70, { p: k.at(k.cue('neigh', 0.3 + i * 0.1), 0.3), width: 5, stroke: C.gray });
+        cap(k, 'Ngựa sắt phun lửa', k.cue('neigh', 0.5), { color: C.red });
+      },
+    },
+    {
+      say: 'Gióng đánh đến đâu, giặc chết như rạ đến đó. {broke}Bỗng roi sắt gãy. {bamboo}Gióng liền nhổ những bụi tre bên đường, quật vào giặc. {flee}Quân Ân tan tác, giẫm đạp lên nhau mà chạy.',
+      draw(k) {
+        chap(k, 1, 'Truyền thuyết kể gì?');
+        ground(k);
+        const broken = k.t >= k.cue('broke');
+        riding(k, 560, 630, 480, { fire: 1, rod: k.t >= k.cue('bamboo') ? false : broken ? 'broken' : undefined });
+        k.text('Rắc!', 260, 300, { size: 100, font: 'title', color: C.red, fx: 'pop', p: k.at('broke', 0.4) });
+        const pb = k.at('bamboo', 0.8);
+        const sw = Math.sin(Math.max(0, k.t - k.cue('bamboo')) * 4) * 0.35;
+        if (pb > 0) k.group({ x: 820, y: 380, r: -0.5 + sw, a: pb }, () => k.icon('bamboo', 110, -60, 300, { seed: 77 }));
+        const f = k.at('flee', 2.5);
+        for (let i = 0; i < 6; i++) {
+          const x = 1200 + (i % 3) * 190 + f * (200 + i * 60);
+          k.icon('soldier', x, GROUND - 100 - Math.floor(i / 3) * 40, 200, { rotate: f * (i % 2 ? 0.9 : -0.5), seed: 700 + i });
+        }
+        cap(k, 'Roi sắt gãy, Gióng nhổ tre đánh giặc', 'bamboo');
+      },
+    },
+    {
+      say: 'Đánh tan giặc, {soc}Gióng một mình một ngựa lên đỉnh núi Sóc, {armor}cởi áo giáp sắt bỏ lại, {fly}rồi cả người lẫn ngựa từ từ bay lên trời.',
+      draw(k) {
+        chap(k, 1, 'Truyền thuyết kể gì?');
+        k.icon('mountain', 1240, 700, 720, { p: k.at(0, 1.2), fill: '#7f9b5a' });
+        k.text('núi Sóc', 1720, 640, { size: 56, font: 'title', fx: 'fade', p: k.at('soc', 0.6) });
+        const up = k.at('soc', 2.8, 'inOut');
+        const fly = k.at('fly', 4, 'inOut');
+        const x = k.lerp(k.lerp(260, 1150, up), 1560, fly), y = k.lerp(k.lerp(800, 420, up), -120, fly);
+        armor(k, 1230, 490, 0.7, k.at('armor', 0.8));
+        for (let i = 0; i < 12; i++) {
+          const t = i / 12;
+          if (t < fly) k.dot(k.lerp(1150, 1560, t), k.lerp(420, -120, t), 5, C.gray, 0.6);
+        }
+        k.icon('cloud', 1500, 180, 260, { p: k.at('fly', 1) });
+        k.icon('cloud', 1760, 380, 180, { p: k.at(k.cue('fly', 0.4), 1) });
+        k.group({ a: 1 - k.at(k.cue('fly', 3.2), 0.8) }, () => riding(k, x, y, 260 - fly * 120, { fire: 0.6, rod: false }));
+        cap(k, 'Gióng bay về trời', 'fly');
+      },
+    },
+    {
+      say: 'Nhớ ơn người anh hùng, {title}vua Hùng phong Gióng là Phù Đổng Thiên Vương, và lập đền thờ ngay tại quê nhà.',
+      draw(k) {
+        chap(k, 1, 'Truyền thuyết kể gì?');
+        ground(k);
+        k.icon('king', 420, GROUND - 120, 260, { p: k.at(0.2, 1) });
+        k.icon('temple', 1180, 700, 460, { p: k.at(k.cue('title', 1.4), 1.4) });
+        const b = k.text('Phù Đổng Thiên Vương', 1180, 230, { size: 100, font: 'title', p: k.at('title', 2, 'linear'), color: C.red });
+        k.underline(1180 - b.w / 2, 300, b.w, { p: k.at(k.cue('title', 2.2), 0.5) });
+      },
+    },
+
+    // ---------------- Chương 2 ----------------
+    {
+      chapter: 'Dấu vết còn lại',
+      say: 'Điều thú vị là, truyền thuyết này không chỉ nằm trên trang sách. {mark}Đến nay, người dân vẫn chỉ cho nhau những dấu vết mà họ tin là do Gióng để lại.',
+      draw(k) {
+        chap(k, 2, 'Dấu vết còn lại');
+        ground(k);
+        k.icon('bamboo', 360, 760, 260, { p: k.at(0.3, 1), stroke: '#b8962a', leaf: '#e3c45a' });
+        [[860, 840], [1000, 800], [1140, 840]].forEach(([x, y], i) => k.ellipse(x, y, 150, 50, { p: k.at(0.6 + i * 0.2, 0.6), fill: C.sky, stroke: C.blue, gap: 8 }));
+        k.icon('house', 1600, 800, 170, { p: k.at(1, 0.8) });
+        k.icon('fire', 1660, 690, 120, { p: k.at(1.4, 0.6) });
+        pin(k, 360, 560, 1, k.at('mark', 0.5));
+        pin(k, 1000, 700, 2, k.at(k.cue('mark', 0.4), 0.5));
+        pin(k, 1600, 580, 3, k.at(k.cue('mark', 0.8), 0.5));
+        cap(k, 'Dấu vết của Gióng?', k.cue('mark', 1));
+      },
+    },
+    {
+      say: '{tre}Những bụi tre đằng ngà có màu vàng óng, tương truyền vì bị lửa ngựa sắt thiêu cháy. {ao}Những ao hồ nối tiếp nhau là dấu chân ngựa sắt. {chay}Và có một làng bị lửa ngựa đốt cháy, về sau gọi là làng Cháy.',
+      draw(k) {
+        chap(k, 2, 'Dấu vết còn lại');
+        const panel = (x, label, cue, art) => {
+          const p = k.at(cue, 1);
+          k.rect(x - 270, 170, 540, 640, { p, width: 4, rough: 1.4 });
+          art(k.at(k.cue(cue, 0.4), 1.4));
+          k.text(label, x, 900, { size: 56, font: 'title', p: k.at(k.cue(cue, 0.6), 1.2, 'linear') });
+        };
+        panel(330, 'tre đằng ngà', 'tre', (p) => k.icon('bamboo', 330, 500, 380, { p, stroke: '#b8962a', leaf: '#e3c45a' }));
+        panel(960, 'ao = vết chân ngựa', 'ao', (p) => {
+          [[850, 300], [960, 450], [1070, 600]].forEach(([x, y], i) => {
+            const q = k.seq(p, i, 3, 0.3);
+            k.ellipse(x, y, 170, 70, { p: q, fill: C.sky, stroke: C.blue, gap: 8 });
+            k.path(`M ${x - 16} ${y + 14} Q ${x - 22} ${y - 18} ${x} ${y - 18} Q ${x + 22} ${y - 18} ${x + 16} ${y + 14}`, { p: q, width: 6 });
+          });
+        });
+        panel(1590, 'làng Cháy', 'chay', (p) => { k.icon('house', 1590, 560, 260, { p }); k.icon('fire', 1660, 380, 180, { p }); });
+      },
+    },
+    {
+      say: 'Nếu mở bản đồ Hà Nội hôm nay, {phu}ta vẫn tìm thấy làng Phù Đổng, nơi Gióng sinh ra, bên bờ sông Đuống. {soc2}Còn núi Sóc, nơi Gióng bay về trời, nằm ở phía bắc thành phố. {km}Hai nơi cách nhau chừng ba mươi cây số, và ở cả hai nơi đều có đền thờ Gióng.',
+      draw(k) {
+        chap(k, 2, 'Dấu vết còn lại');
+        k.curve([[260, 160], [650, 460], [900, 720], [1150, 950], [1350, 1060]], { p: k.at(0.2, 1.4), stroke: C.blue, width: 14, rough: 0.6 });
+        k.text('sông Hồng', 400, 420, { size: 44, color: C.blue, fx: 'fade', p: k.at(1, 0.6) });
+        k.curve([[700, 515], [1100, 590], [1450, 570], [1800, 610]], { p: k.at(0.8, 1.2), stroke: C.blue, width: 9, rough: 0.6 });
+        k.text('sông Đuống', 1640, 540, { size: 44, color: C.blue, fx: 'fade', p: k.at(1.4, 0.6) });
+        k.dot(560, 840, 12, C.ink, k.at(1.2, 0.4));
+        k.text('trung tâm Hà Nội', 560, 900, { size: 40, color: C.gray, fx: 'fade', p: k.at(1.4, 0.6) });
+        k.icon('temple', 1220, 700, 140, { p: k.at('phu', 0.8) });
+        pin(k, 1220, 640, 1, k.at('phu', 0.5));
+        k.text('làng Phù Đổng', 1220, 800, { size: 50, font: 'title', p: k.at(k.cue('phu', 0.4), 1, 'linear') });
+        k.icon('mountain', 640, 200, 200, { p: k.at('soc2', 0.8), fill: '#7f9b5a' });
+        pin(k, 640, 150, 2, k.at(k.cue('soc2', 0.3), 0.5));
+        k.text('núi Sóc', 860, 220, { size: 50, font: 'title', align: 'left', p: k.at(k.cue('soc2', 0.6), 1, 'linear') });
+        const pd = k.at('km', 1.4, 'linear');
+        for (let i = 0; i <= 18; i++) if (i / 18 <= pd) k.dot(k.lerp(1180, 690, i / 18), k.lerp(600, 250, i / 18), 6, C.red);
+        k.text('≈ 30 km', 1050, 380, { size: 70, font: 'title', color: C.red, fx: 'pop', p: k.at(k.cue('km', 1.2), 0.5), outline: C.white });
+        k.text('(sơ đồ, không theo tỉ lệ)', 1700, 1030, { size: 32, color: C.gray, fx: 'fade', p: k.at(1.5, 0.6) });
+      },
+    },
+    {
+      say: 'Trong tín ngưỡng dân gian, {four}Gióng còn được xếp vào hàng Tứ bất tử, bốn vị thánh bất tử của người Việt, {list}cùng với Tản Viên Sơn Thánh, Chử Đồng Tử, và Thánh Mẫu Liễu Hạnh. {next}Mà Tản Viên Sơn Thánh, chính là Sơn Tinh, nhân vật chính của tập sau.',
+      draw(k) {
+        chap(k, 2, 'Dấu vết còn lại');
+        k.text('Tứ bất tử', 960, 150, { size: 100, font: 'title', p: k.at('four', 1.2, 'linear'), color: C.red });
+        const saints = [['warrior', 'Thánh Gióng', 'four'], ['mountain', 'Tản Viên Sơn Thánh', 'list'], ['person', 'Chử Đồng Tử', 'list'], ['woman', 'Thánh Mẫu Liễu Hạnh', 'list']];
+        saints.forEach(([ic, name, c], i) => {
+          const x = 300 + i * 440;
+          const cue = c === 'list' ? k.cue('list', (i - 1) * 1.4) : k.cue('four', 0.6);
+          k.circle(x, 520, 170, { p: k.at(cue, 0.8), fill: '#fbf3e0', fillStyle: 'solid', width: 5 });
+          k.icon(ic, x, 520, 230, { p: k.at(k.cue(cue, 0.3), 1), fill: ic === 'mountain' ? '#7f9b5a' : undefined });
+          k.text(name, x, 760, { size: 48, font: 'title', maxWidth: 400, p: k.at(k.cue(cue, 0.5), 1.2, 'linear') });
+        });
+        k.circle(740, 520, 190, { p: k.at('next', 0.8), stroke: C.red, width: 8, rough: 1.6 });
+        k.text('= Sơn Tinh · tập sau!', 740, 900, { size: 60, font: 'title', color: C.red, p: k.at(k.cue('next', 0.8), 1.4, 'linear') });
+      },
+    },
+    {
+      say: 'Mỗi năm, {festival}làng Phù Đổng và đền Sóc lại mở hội Gióng, diễn lại trận đánh năm xưa như một vở kịch dân gian khổng lồ. {unesco}Năm 2010, Hội Gióng được UNESCO ghi danh là Di sản văn hóa phi vật thể đại diện của nhân loại.',
+      draw(k) {
+        chap(k, 2, 'Dấu vết còn lại');
+        ground(k);
+        k.icon('temple', 760, 640, 440, { p: k.at('festival', 1.4) });
+        [300, 1220].forEach((x, i) => {
+          const p = k.at(k.cue('festival', 1 + i * 0.3), 0.8);
+          k.line(x, GROUND, x, 360, { p, width: 5, stroke: C.brown });
+          const wv = Math.sin(k.gt * 3 + i) * 14;
+          k.poly([[x, 360], [x + 150, 380 + wv], [x, 450]], { p, fill: i ? C.yellow : C.red, fillStyle: 'solid', seed: 800 + i });
+        });
+        k.icon('drum', 470, 800, 170, { p: k.at(k.cue('festival', 1.6), 0.8) });
+        for (let i = 0; i < 5; i++) k.icon('person', 950 + i * 70, GROUND - 46, 100, { p: k.at(k.cue('festival', 2 + i * 0.15), 0.6), seed: 820 + i });
+        const pu = k.at('unesco', 0.8, 'back');
+        k.circle(1580, 380, 190, { p: pu, fill: C.white, fillStyle: 'solid', width: 6, stroke: C.blue });
+        k.text('UNESCO', 1580, 340, { size: 70, font: 'title', color: C.blue, fx: 'fade', p: pu });
+        k.text('2010', 1580, 430, { size: 80, font: 'title', fx: 'fade', p: pu });
+        cap(k, 'Di sản văn hóa phi vật thể của nhân loại', k.cue('unesco', 1.5), { size: 56 });
+      },
+    },
+
+    // ---------------- Chương 3 ----------------
+    {
+      chapter: 'Sử sách ghi gì?',
+      say: 'Vậy còn sử sách thì sao? {old}Câu chuyện Gióng được chép lại trong nhiều cuốn sách cổ. {vdul}Sớm nhất là Việt điện u linh, soạn năm 1329, thời nhà Trần.',
+      draw(k) {
+        chap(k, 3, 'Sử sách ghi gì?');
+        k.icon('scroll', 620, 520, 420, { p: k.at('old', 1.2) });
+        k.text('Việt điện u linh', 1260, 400, { size: 90, font: 'title', p: k.at('vdul', 1.6, 'linear') });
+        k.text('soạn năm 1329 · thời Trần', 1260, 520, { size: 60, color: C.red, p: k.at(k.cue('vdul', 1.8), 1.4, 'linear') });
+        k.text('Lý Tế Xuyên', 1260, 620, { size: 50, color: C.gray, fx: 'fade', p: k.at(k.cue('vdul', 2.6), 0.6) });
+      },
+    },
+    {
+      say: '{lnck}Sau đó là Lĩnh Nam chích quái, một tập truyện cổ được biên soạn khoảng thế kỷ mười bốn, mười lăm. {toan}Và đặc biệt, bộ chính sử Đại Việt sử ký toàn thư, hoàn thành năm 1479, cũng chép chuyện Phù Đổng vào đời Hùng Vương thứ sáu.',
+      draw(k) {
+        chap(k, 3, 'Sử sách ghi gì?');
+        [['Việt điện u linh', '1329', 0], ['Lĩnh Nam chích quái', 'thế kỷ 14–15', 'lnck'], ['Đại Việt sử ký toàn thư', '1479', 'toan']].forEach(([n, y, c], i) => {
+          const x = 380 + i * 580;
+          const p = k.at(c, 1);
+          k.icon('scroll', x, 430, 300, { p });
+          k.text(n, x, 680, { size: 50, font: 'title', p: k.at(typeof c === 'number' ? c : k.cue(c, 0.4), 1.2, 'linear'), maxWidth: 520 });
+          k.text(y, x, 770, { size: 56, color: C.red, fx: 'fade', p: k.at(typeof c === 'number' ? c + 0.6 : k.cue(c, 1), 0.6) });
+        });
+        k.text('chính sử', 1540, 200, { size: 60, font: 'title', color: C.white, fx: 'pop', p: k.at(k.cue('toan', 1.6), 0.5), outline: C.red, outlineWidth: 14 });
+      },
+    },
+    {
+      say: 'Cũng theo Việt điện u linh, {ly}vua Lý Thái Tổ đã phong Gióng là Xung Thiên Thần Vương. {thousand}Nghĩa là từ khoảng một nghìn năm trước, triều đình đã thờ Gióng như một vị thần bảo hộ đất nước.',
+      draw(k) {
+        chap(k, 3, 'Sử sách ghi gì?');
+        ground(k);
+        k.icon('king', 520, GROUND - 120, 280, { p: k.at(0.3, 1), fill: '#e8b84a' });
+        k.text('Lý Thái Tổ', 520, 560, { size: 54, font: 'title', fx: 'fade', p: k.at(0.8, 0.6) });
+        k.icon('temple', 1320, 700, 440, { p: k.at('ly', 1.4) });
+        const b = k.text('Xung Thiên Thần Vương', 1320, 260, { size: 90, font: 'title', color: C.red, p: k.at(k.cue('ly', 0.8), 1.8, 'linear') });
+        k.underline(1320 - b.w / 2, 330, b.w, { p: k.at(k.cue('ly', 2.8), 0.5) });
+        cap(k, 'Được thờ từ khoảng 1.000 năm trước', 'thousand');
+      },
+    },
+    {
+      say: 'Nhưng hãy để ý {gap}một điều: những cuốn sách này đều được viết ra khoảng hai nghìn rưỡi năm sau thời điểm câu chuyện diễn ra. {oral}Trước đó, truyện Gióng chỉ được truyền miệng, từ đời này sang đời khác.',
+      draw(k) {
+        chap(k, 3, 'Sử sách ghi gì?');
+        const y = 560;
+        k.arrow(140, y, 1800, y, { p: k.at(0.2, 1.2), width: 5 });
+        k.text('Thời Hùng Vương', 260, y + 80, { size: 50, font: 'title', fx: 'fade', p: k.at(0.8, 0.6) });
+        k.text('(theo truyền thuyết)', 260, y + 140, { size: 40, color: C.gray, fx: 'fade', p: k.at(1, 0.6) });
+        k.icon('scroll', 1640, y - 130, 160, { p: k.at(1.2, 0.8) });
+        k.text('1329', 1640, y + 80, { size: 56, font: 'title', color: C.red, fx: 'fade', p: k.at(1.4, 0.6) });
+        const pg = k.at('gap', 1.2);
+        k.curve([[260, y - 60], [950, y - 230], [1640, y - 60]], { p: pg, stroke: C.red, width: 5 });
+        k.text('≈ 2.500 năm', 950, 230, { size: 90, font: 'title', color: C.red, fx: 'pop', p: k.at(k.cue('gap', 1), 0.5) });
+        for (let i = 0; i < 6; i++) {
+          const x = 560 + i * 200;
+          const p = k.at(k.cue('oral', i * 0.35), 0.6);
+          k.icon('person', x, y + 200, 110, { p, seed: 840 + i });
+          if (i < 5) k.arrow(x + 40, y + 140, x + 160, y + 140, { p: k.at(k.cue('oral', i * 0.35 + 0.3), 0.4), width: 3, head: 12, stroke: C.gray });
+        }
+        cap(k, 'Hơn hai nghìn năm truyền miệng', k.cue('oral', 1), { y: 1010 });
+      },
+    },
+
+    // ---------------- Chương 4 ----------------
+    {
+      chapter: 'Những điểm vô lý',
+      say: 'Và khi đặt câu chuyện cạnh khoa học lịch sử, {odd}ta bắt đầu thấy vài điểm rất lạ. {an}Điểm lạ thứ nhất: giặc Ân.',
+      draw(k) {
+        chap(k, 4, 'Những điểm vô lý');
+        k.icon('question', 960, 400, 340, { p: k.at('odd', 0.8, 'back') });
+        k.text('Điểm lạ #1: Giặc Ân', 960, 760, { size: 96, font: 'title', color: C.red, p: k.at('an', 1.4, 'linear') });
+      },
+    },
+    {
+      say: 'Nhà Ân, hay nhà Thương, {china}là một triều đại cổ của Trung Quốc, tồn tại khoảng từ năm 1600 đến năm 1046 trước Công nguyên. {capital}Kinh đô thời cuối của họ nằm ở vùng An Dương ngày nay, {dist}cách Hà Nội gần hai nghìn cây số.',
+      draw(k) {
+        chap(k, 4, 'Những điểm vô lý');
+        const A = [1500, 240], B = [520, 820];
+        k.text('Nhà Ân (Thương)', 1690, 400, { size: 60, font: 'title', p: k.at('china', 1.2, 'linear'), color: C.red });
+        k.text('~1600 – 1046 TCN', 1690, 480, { size: 54, fx: 'fade', p: k.at(k.cue('china', 1.4), 0.6) });
+        k.icon('temple', A[0], A[1] - 40, 160, { p: k.at('capital', 1), fill: '#5d6470' });
+        k.text('An Dương', A[0] + 230, A[1] - 30, { size: 46, align: 'left', fx: 'fade', p: k.at(k.cue('capital', 0.8), 0.6) });
+        k.icon('house', B[0], B[1] - 30, 140, { p: k.at(0.3, 0.8) });
+        k.text('Phù Đổng (Hà Nội)', B[0], B[1] + 80, { size: 46, fx: 'fade', p: k.at(0.6, 0.6) });
+        [[820, 640], [1000, 560], [1180, 460], [900, 420], [1260, 640]].forEach(([x, y], i) => k.icon('mountain', x, y, 130, { p: k.at(k.cue('capital', 1 + i * 0.15), 0.6), fill: '#9aa86c' }));
+        k.curve([[1350, 760], [1200, 860], [980, 900], [700, 950]], { p: k.at(k.cue('capital', 1.2), 1), stroke: C.blue, width: 5 });
+        const pd = k.at('dist', 1.4, 'linear');
+        for (let i = 0; i <= 30; i++) if (i / 30 <= pd) k.dot(k.lerp(B[0] + 60, A[0] - 80, i / 30), k.lerp(B[1] - 60, A[1] + 40, i / 30), 6, C.red);
+        k.text('≈ 2.000 km', 1180, 760, { size: 90, font: 'title', color: C.red, fx: 'pop', p: k.at(k.cue('dist', 1.2), 0.5), outline: C.white });
+      },
+    },
+    {
+      say: 'Ở thời ấy, hành quân hai nghìn cây số qua núi rừng là chuyện cực kỳ gian nan. {noproof}Đến nay, giới sử học chưa tìm thấy bằng chứng nào cho thấy quân nhà Thương từng tiến xuống tận đồng bằng sông Hồng.',
+      draw(k) {
+        chap(k, 4, 'Những điểm vô lý');
+        const path = [[120, 820], [420, 700], [700, 790], [980, 620], [1260, 720], [1560, 560], [1820, 620]];
+        k.curve(path, { p: k.at(0.2, 2, 'linear'), width: 4, stroke: C.brown });
+        [[420, 640], [980, 560], [1560, 500]].forEach(([x, y], i) => k.icon('mountain', x, y, 220, { p: k.at(0.4 + i * 0.3, 0.8), fill: '#9aa86c' }));
+        const w = (k.t * 0.06) % 1;
+        const seg = Math.min(path.length - 2, Math.floor(w * (path.length - 1))), f = w * (path.length - 1) - seg;
+        k.icon('soldier', k.lerp(path[seg][0], path[seg + 1][0], f), k.lerp(path[seg][1], path[seg + 1][1], f) - 90, 160, { seed: 901 });
+        k.icon('eye', 760, 290, 180, { p: k.at('noproof', 0.8) });
+        k.icon('cross', 960, 290, 120, { p: k.at(k.cue('noproof', 0.6), 0.6) });
+        k.text('Chưa có bằng chứng', 1350, 290, { size: 70, font: 'title', color: C.red, p: k.at(k.cue('noproof', 0.8), 1.4, 'linear') });
+      },
+    },
+    {
+      say: 'Điểm lạ thứ hai {iron}còn thú vị hơn: ngựa sắt, roi sắt, áo giáp sắt. {bronze}Vào thời nhà Ân, cư dân trên đất Việt mới đang ở thời đại đồ đồng. {dongson}Đồ sắt chỉ bắt đầu xuất hiện vào thời văn hóa Đông Sơn, muộn hơn hàng trăm năm.',
+      draw(k) {
+        chap(k, 4, 'Những điểm vô lý');
+        k.text('Điểm lạ #2: Đồ sắt', 960, 140, { size: 80, font: 'title', color: C.red, p: k.at('iron', 1.4, 'linear') });
+        const X = (yr) => 200 + ((yr + 2000) / 2000) * 1520;
+        k.line(X(-2000), 760, X(0), 760, { p: k.at(0.3, 1), width: 4 });
+        [[-2000, '2000 TCN'], [-1500, '1500'], [-1000, '1000'], [-500, '500'], [0, 'Công nguyên']].forEach(([yr, t]) => {
+          k.line(X(yr), 745, X(yr), 775, { p: k.at(0.8, 0.4), width: 3 });
+          k.text(t, X(yr), 820, { size: 38, color: C.gray, fx: 'fade', p: k.at(0.9, 0.5) });
+        });
+        const pa = k.at(k.cue('iron', 1.6), 0.8);
+        k.rect(X(-1600), 330, X(-1046) - X(-1600), 70, { p: pa, fill: C.red, fillStyle: 'solid', stroke: 'none' });
+        k.text('Nhà Ân', (X(-1600) + X(-1046)) / 2, 365, { size: 44, font: 'title', color: C.white, fx: 'fade', p: pa });
+        const pb = k.at('bronze', 1.4, 'linear');
+        k.rect(X(-2000), 560, (X(-500) - X(-2000)) * pb, 80, { p: pb > 0 ? 1 : 0, fill: '#b5893c', stroke: 'none', gap: 8, seed: 951 });
+        k.text('Đồ đồng', X(-1250), 600, { size: 50, font: 'title', fx: 'fade', p: k.at(k.cue('bronze', 1.2), 0.6) });
+        const pi = k.at('dongson', 1.2, 'linear');
+        k.rect(X(-500), 560, (X(0) - X(-500)) * pi, 80, { p: pi > 0 ? 1 : 0, fill: '#6f757e', stroke: 'none', gap: 8, seed: 952 });
+        k.text('Đồ sắt', X(-250), 600, { size: 50, font: 'title', fx: 'fade', p: k.at(k.cue('dongson', 1), 0.6) });
+        k.icon('drum', X(-250), 450, 130, { p: k.at(k.cue('dongson', 1.2), 0.8) });
+        k.arrow(X(-1046) + 20, 410, X(-500) - 10, 540, { p: k.at(k.cue('dongson', 2), 0.8), stroke: C.red, width: 4, bend: 0.2 });
+        k.text('hàng trăm năm', X(-760), 430, { size: 44, color: C.red, fx: 'fade', p: k.at(k.cue('dongson', 2.6), 0.6) });
+      },
+    },
+    {
+      say: 'Nói cách khác, {impossible}nếu trận đánh thật sự xảy ra vào thời nhà Ân, thì trên đất Việt khi ấy chưa có người thợ nào biết rèn sắt, để làm ra ngựa sắt cho Gióng.',
+      draw(k) {
+        chap(k, 4, 'Những điểm vô lý');
+        ground(k);
+        const pa = k.at(0.3, 1);
+        k.poly([[300, 760], [620, 760], [580, 700], [700, 640], [360, 640], [300, 700]], { p: pa, fill: '#4a4f57', gap: 7 });
+        k.rect(400, 760, 120, 120, { p: pa, fill: '#4a4f57', gap: 7 });
+        k.group({ x: 640, y: 460, r: -0.5 + Math.sin(k.t * 3) * 0.15 }, () => {
+          k.line(0, 0, 0, 200, { p: pa, width: 9, stroke: C.brown });
+          k.rect(-50, -30, 100, 50, { p: pa, fill: '#4a4f57', fillStyle: 'solid' });
+        });
+        k.icon('horse', 1300, 640, 460, { p: k.at(0.6, 1.2) });
+        k.icon('cross', 1300, 600, 380, { p: k.at('impossible', 0.8) });
+        cap(k, 'Chưa có thợ rèn sắt — chưa thể có ngựa sắt', k.cue('impossible', 1.5), { color: C.red, size: 56 });
+      },
+    },
+
+    {
+      say: 'Điểm lạ thứ ba {foot3}nằm ngay ở đầu câu chuyện: mẹ Gióng ướm chân vào một vết chân khổng lồ, rồi mang thai. {china2}Điều thú vị là, sách Kinh Thi của Trung Quốc cũng kể rằng, bà Khương Nguyên giẫm lên dấu chân của thần, rồi sinh ra Hậu Tắc, ông tổ nghề nông của nhà Chu.',
+      draw(k) {
+        chap(k, 4, 'Những điểm vô lý');
+        k.text('Điểm lạ #3: Vết chân khổng lồ', 960, 140, { size: 80, font: 'title', color: C.red, p: k.at('foot3', 1.6, 'linear') });
+        ground(k, k.at(0.3, 0.8));
+        k.icon('woman', 420, GROUND - 120, 240, { p: k.at(k.cue('foot3', 1), 1) });
+        k.icon('footprint', 640, 760, 220, { p: k.at(k.cue('foot3', 1.6), 1), rotate: -0.2 });
+        k.text('Mẹ Gióng · Việt Nam', 520, 420, { size: 50, font: 'title', p: k.at(k.cue('foot3', 2.4), 1, 'linear') });
+        k.text('≈', 960, 650, { size: 160, font: 'title', fx: 'pop', p: k.at('china2', 0.5), color: C.red });
+        k.icon('woman', 1280, GROUND - 120, 240, { p: k.at(k.cue('china2', 0.4), 1), fill: C.purple, hat: '#c9a2e8' });
+        k.icon('footprint', 1500, 760, 220, { p: k.at(k.cue('china2', 1), 1), rotate: 0.2 });
+        k.text('Bà Khương Nguyên · Kinh Thi', 1390, 420, { size: 50, font: 'title', p: k.at(k.cue('china2', 1.4), 1.2, 'linear') });
+        k.text('→ sinh Hậu Tắc', 1390, 500, { size: 44, color: C.gray, fx: 'fade', p: k.at(k.cue('china2', 4), 0.6) });
+      },
+    },
+    {
+      say: 'Các nhà nghiên cứu gọi đây là {motif}mô típ sinh nở thần kỳ. {many}Rất nhiều dân tộc kể rằng người anh hùng của họ ra đời một cách khác thường, {why}như một cách nói: người này không bình thường, mà do trời đất gửi xuống.',
+      draw(k) {
+        chap(k, 4, 'Những điểm vô lý');
+        k.text('Mô típ “sinh nở thần kỳ”', 960, 150, { size: 84, font: 'title', p: k.at('motif', 1.6, 'linear') });
+        k.icon('earth', 960, 580, 320, { p: k.at(k.cue('motif', 0.8), 1.2) });
+        for (let i = 0; i < 6; i++) {
+          const a = -Math.PI / 2 + (i / 6) * Math.PI * 2;
+          const x = 960 + Math.cos(a) * 420, y = 580 + Math.sin(a) * 300;
+          const p = k.at(k.cue('many', i * 0.3), 0.7);
+          k.icon('child', x, y, 120, { p, fill: [C.red, C.blue, C.green, C.orange, C.purple, C.pink][i], seed: 960 + i });
+          k.icon('star', x + 60, y - 60, 50, { p: k.at(k.cue('many', 0.3 + i * 0.3), 0.4, 'back') });
+        }
+        k.icon('sun', 1650, 220, 160, { p: k.at('why', 0.8) });
+        cap(k, 'Người anh hùng do trời đất gửi xuống', 'why');
+      },
+    },
+
+    // ---------------- Chương 5 ----------------
+    {
+      chapter: 'Vậy Gióng là ai?',
+      say: 'Vậy có phải người xưa bịa chuyện? {no}Không hẳn. Các nhà nghiên cứu cho rằng, {memory}truyền thuyết giống như một chiếc hộp ký ức, nơi nhiều thời kỳ khác nhau được gói chung vào một câu chuyện.',
+      draw(k) {
+        chap(k, 5, 'Vậy Gióng là ai?');
+        k.text('Không hẳn!', 960, 220, { size: 100, font: 'title', fx: 'pop', p: k.at('no', 0.5), color: C.green });
+        const pb = k.at('memory', 1);
+        k.rect(700, 560, 520, 300, { p: pb, fill: '#d9b77a', gap: 9 });
+        k.poly([[680, 560], [1240, 560], [1200, 500], [720, 500]], { p: pb, fill: '#c99a5b', fillStyle: 'solid' });
+        k.text('Hộp ký ức', 960, 720, { size: 64, font: 'title', fx: 'fade', p: pb });
+        [['drum', 260, 380], ['horse', 1660, 380], ['bamboo', 300, 820], ['scroll', 1640, 820]].forEach(([n, x, y], i) => {
+          const m = k.at(k.cue('memory', 1.2 + i * 0.5), 1.4, 'inOut');
+          k.icon(n, k.lerp(x, 960, m), k.lerp(y, 530, m), 200 * (1 - 0.55 * m), { p: k.at(k.cue('memory', 0.6 + i * 0.3), 0.6) });
+        });
+      },
+    },
+    {
+      say: '{c1}Cách hiểu thứ nhất: ngựa sắt và roi sắt có thể là ký ức về thời người Việt bắt đầu biết dùng đồ sắt. {power}Với người xưa, thứ kim loại cứng hơn đồng ấy chẳng khác nào một sức mạnh thần kỳ.',
+      draw(k) {
+        chap(k, 5, 'Vậy Gióng là ai?');
+        k.text('Cách hiểu 1: ký ức về thời đồ sắt', 960, 150, { size: 72, font: 'title', p: k.at('c1', 1.8, 'linear') });
+        spear(k, 620, 640, 2, '#b5893c', k.at(k.cue('c1', 1), 1));
+        spear(k, 1300, 640, 2, '#6f757e', k.at(k.cue('c1', 1.6), 1));
+        k.text('Đồng', 620, 900, { size: 64, font: 'title', fx: 'fade', p: k.at(k.cue('c1', 1.4), 0.6), color: '#9a6d1e' });
+        k.text('Sắt', 1300, 900, { size: 64, font: 'title', fx: 'fade', p: k.at(k.cue('c1', 2), 0.6) });
+        for (let i = 0; i < 6; i++) k.icon('star', 1300 + Math.cos(i) * 230, 520 + Math.sin(i * 1.7) * 200, 60, { p: k.at(k.cue('power', 0.3 + i * 0.15), 0.4, 'back') });
+        k.text('= sức mạnh thần kỳ', 1560, 300, { size: 54, color: C.red, p: k.at(k.cue('power', 1.2), 1.4, 'linear') });
+      },
+    },
+    {
+      say: '{c2}Cách hiểu thứ hai: hãy nhìn cách Gióng lớn lên. {pot}Cả làng góp từng nong cơm, nong cà để nuôi cậu bé. {all}Gióng vươn vai đứng dậy, chính là sức mạnh của cả cộng đồng khi đất nước bị đe dọa.',
+      draw(k) {
+        chap(k, 5, 'Vậy Gióng là ai?');
+        k.text('Cách hiểu 2: sức mạnh cộng đồng', 960, 150, { size: 72, font: 'title', p: k.at('c2', 1.8, 'linear') });
+        k.icon('warrior', 960, 560, 460, { p: k.at('all', 1.2) });
+        for (let i = 0; i < 8; i++) {
+          const a = Math.PI * (0.05 + (i / 7) * 0.9);
+          const x = 960 - Math.cos(a) * 720, y = 600 + Math.sin(a) * 300 - 80;
+          k.icon('person', x, y, 110, { p: k.at(k.cue('pot', i * 0.15), 0.6), seed: 860 + i });
+          k.icon('rice', x, y + 80, 70, { p: k.at(k.cue('pot', 0.4 + i * 0.15), 0.5), fill: i % 3 ? C.white : C.purple });
+          k.arrow(x + (960 - x) * 0.18, y - 20, x + (960 - x) * 0.62, y + (560 - y) * 0.6 - 20, { p: k.at(k.cue('all', 0.6 + i * 0.1), 0.5), stroke: C.orange, width: 4, head: 14 });
+        }
+      },
+    },
+    {
+      say: '{c3}Cách hiểu thứ ba: khi roi sắt gãy, Gióng nhổ tre đánh giặc. {tre}Cây tre, thứ có ở mọi làng quê, nhắc rằng người bình thường cũng có thể đứng lên giữ nước, bằng chính những gì mình có.',
+      draw(k) {
+        chap(k, 5, 'Vậy Gióng là ai?');
+        k.text('Cách hiểu 3: vũ khí của người bình thường', 960, 150, { size: 68, font: 'title', p: k.at('c3', 2, 'linear') });
+        ground(k);
+        k.line(420, 560, 520, 380, { p: k.at(k.cue('c3', 1), 0.6), width: 14, stroke: '#4a4f57' });
+        k.line(540, 350, 640, 170 + 120, { p: k.at(k.cue('c3', 1.3), 0.6), width: 14, stroke: '#4a4f57' });
+        k.text('roi sắt gãy', 520, 650, { size: 50, fx: 'fade', p: k.at(k.cue('c3', 1.6), 0.6) });
+        k.icon('bamboo', 1100, 520, 340, { p: k.at(k.cue('c3', 2), 1) });
+        for (let i = 0; i < 9; i++) k.icon('bamboo', 160 + i * 200, 800, 150, { p: k.at(k.cue('tre', i * 0.15), 0.6), seed: 880 + i });
+        k.text('lũy tre làng', 1560, 560, { size: 56, font: 'title', color: C.green, fx: 'fade', p: k.at(k.cue('tre', 1.6), 0.6) });
+      },
+    },
+    {
+      say: 'Còn chuyện Gióng bay về trời? {leave}Đánh giặc xong, Gióng không nhận thưởng, không làm vua, mà lặng lẽ ra đi. {hero}Đó là hình mẫu người anh hùng mà người Việt ngưỡng mộ: làm xong việc lớn, rồi trở về với đất trời.',
+      draw(k) {
+        chap(k, 5, 'Vậy Gióng là ai?');
+        const f = k.at('leave', 5, 'inOut');
+        k.icon('cloud', 1300, 220, 300, { p: k.at(0.2, 1) });
+        k.icon('cloud', 1650, 420, 200, { p: k.at(0.5, 1) });
+        riding(k, k.lerp(500, 1350, f), k.lerp(780, 260, f), 340 - f * 120, { fire: 0.5, rod: false });
+        k.group({ x: 500, y: 330 }, () => {
+          k.poly([[-60, 40], [-60, -10], [-30, 15], [0, -30], [30, 15], [60, -10], [60, 40]], { p: k.at(k.cue('leave', 1), 0.8), fill: C.yellow, fillStyle: 'solid', stroke: C.orange, width: 4 });
+        });
+        k.icon('cross', 500, 330, 150, { p: k.at(k.cue('leave', 1.6), 0.6) });
+        k.text('không nhận thưởng', 500, 470, { size: 50, fx: 'fade', p: k.at(k.cue('leave', 2), 0.6) });
+        cap(k, 'Làm xong việc lớn, rồi lặng lẽ ra đi', 'hero');
+      },
+    },
+
+    // ---------------- Kết luận ----------------
+    {
+      chapter: 'Vậy Gióng có thật không?',
+      say: 'Vậy rốt cuộc, Thánh Gióng có thật không? {person}Có lẽ chưa từng có một cậu bé ba tuổi nào thật sự vươn vai thành người khổng lồ. {real}Nhưng những cuộc chiến giữ làng, giữ nước của tổ tiên ta, thì hoàn toàn có thật.',
+      draw(k) {
+        chap(k, 6, 'Vậy Gióng có thật không?');
+        k.line(960, 200, 960, 900, { p: k.at(0.2, 0.8), width: 3, stroke: C.gray });
+        k.icon('child', 380, 560, 220, { p: k.at('person', 0.8) });
+        k.group({ a: 0.5 }, () => k.icon('warrior', 640, 500, 340, { p: k.at(k.cue('person', 0.6), 1) }));
+        k.icon('cross', 520, 520, 300, { p: k.at(k.cue('person', 2.4), 0.6) });
+        k.text('cậu bé hoá khổng lồ', 500, 820, { size: 50, fx: 'fade', p: k.at(k.cue('person', 2), 0.6) });
+        [[1200, 620], [1380, 620], [1560, 620], [1740, 620]].forEach(([x, y], i) => k.icon(i % 2 ? 'soldier' : 'person', x, y, 180, { p: k.at(k.cue('real', i * 0.2), 0.8), fill: i % 2 ? C.green : undefined, seed: 900 + i }));
+        k.icon('house', 1470, 420, 150, { p: k.at(k.cue('real', 0.8), 0.8) });
+        k.icon('check', 1470, 250, 200, { p: k.at(k.cue('real', 2), 0.6) });
+        k.text('cuộc chiến giữ nước', 1470, 820, { size: 50, fx: 'fade', p: k.at(k.cue('real', 1.6), 0.6) });
+      },
+    },
+    {
+      say: '{story}Truyện Gióng là cách người Việt cổ ghi nhớ những cuộc chiến ấy, khi chưa có chữ viết để chép sử. {alive}Và hàng nghìn năm sau, câu chuyện vẫn sống trong lễ hội, trong lũy tre làng, và trong lời kể cho con cháu mỗi ngày.',
+      draw(k) {
+        chap(k, 6, 'Vậy Gióng có thật không?');
+        ground(k);
+        k.icon('woman', 520, GROUND - 120, 260, { p: k.at('story', 1), fill: '#7a5a3a' });
+        [760, 900, 1040].forEach((x, i) => k.icon('child', x, GROUND - 70, 150, { p: k.at(k.cue('story', 0.6 + i * 0.2), 0.8), fill: [C.red, C.blue, C.green][i], seed: 920 + i }));
+        bubble(k, 620, 170, 640, 260, 560, 600, k.at(k.cue('story', 1.4), 0.6));
+        riding(k, 800, 330, 180, { p: k.at(k.cue('story', 2), 1.2), fire: 0.5 });
+        k.icon('bamboo', 1120, 300, 170, { p: k.at(k.cue('story', 2.6), 1) });
+        k.icon('temple', 1550, 720, 300, { p: k.at('alive', 1) });
+        k.icon('drum', 1700, 380, 150, { p: k.at(k.cue('alive', 0.8), 0.8) });
+        k.icon('bamboo', 1800, 760, 200, { p: k.at(k.cue('alive', 1.4), 0.8) });
+      },
+    },
+
+    bulletsScene({
+      chapter: 'Tóm tắt',
+      say: 'Tóm lại: {a}truyện Gióng được chép vào sách từ thế kỷ mười bốn, sau một thời gian rất dài truyền miệng. {b}Giặc Ân và ngựa sắt không khớp với lịch sử và khảo cổ học. {c}Nhưng câu chuyện lưu giữ những ký ức thật: thời đồ sắt, sức mạnh cộng đồng, và tinh thần giữ nước.',
+      title: 'Tóm tắt',
+      items: [
+        { text: 'Chép vào sách từ năm 1329, sau rất lâu truyền miệng', cue: 'a', icon: 'scroll' },
+        { text: 'Giặc Ân, ngựa sắt: không khớp lịch sử', cue: 'b', icon: 'question' },
+        { text: 'Nhưng giữ ký ức thật về tinh thần giữ nước', cue: 'c', icon: 'heart' },
+      ],
+    }),
+    subscribeScene({
+      say: 'Tập sau, chúng ta sẽ giải mã một truyền thuyết khác: {q}Sơn Tinh và Thủy Tinh, thật ra đang đánh nhau với cái gì? Bạn đoán thử ở phần bình luận nhé. {sub}Và nhớ đăng ký kênh Vẽ Là Hiểu, để cùng vẽ lại truyền thuyết và lịch sử Việt!',
+      question: 'Sơn Tinh – Thủy Tinh thật ra đánh nhau với cái gì?',
+      channel: 'Vẽ Là Hiểu',
+      tail: 1.5,
+    }),
+  ],
+
+  // Mẫu A (kịch tính). Các mẫu khác để thử A/B: thumbs.js → node scripts/thumbs.mjs <slug>
+  thumbnail: thumbs.a,
+};

@@ -1,0 +1,1177 @@
+{
+  "at": "2026-10-29T15:22:24.163Z",
+  "units": 408,
+  "results": [
+    {
+      "id": "ma-co-that",
+      "name": "Ma có thật không",
+      "seeds": [
+        "ma có thật không"
+      ],
+      "suggestions": [
+        "ma có thật không",
+        "ma có thật không việt hương",
+        "ma xó có thật không",
+        "ma lai có thật không",
+        "con ma có thật không",
+        "phim ma có thật không",
+        "ma da có thật không",
+        "ma quỷ có thật không",
+        "nhân mã có thật không",
+        "ma sói có thật không"
+      ],
+      "queries": [
+        {
+          "q": "ma có thật không",
+          "metrics": {
+            "n": 25,
+            "medianViews": 932133,
+            "medianViewsPerDay": 1200.967047619495,
+            "recentStrong": 8,
+            "smallWins": 5,
+            "outlier": 3.738300925925926,
+            "bigShare": 0.16666666666666666,
+            "channels": 23,
+            "medianAgeDays": 809.4026407754629,
+            "shortsShare": 0.36,
+            "medianDurationMin": 9.533333333333333
+          },
+          "videos": [
+            {
+              "id": "LhAqLwlU87s",
+              "title": "#shorts Có ma dưới gầm giường nhà tôi #ghost #spirituality #tamlinh #xomtrocoma #devil #huyenbi",
+              "channel": "Xóm Trọ Có Ma",
+              "channelId": "UCPIfYLGpUd3Vds8Ic2aG0dg",
+              "subs": 10200,
+              "views": 14144482,
+              "ageDays": 902.4495852199074,
+              "duration": 13
+            },
+            {
+              "id": "cCU-66nD2xU",
+              "title": "Có Ma 👻 Thật Không Nhỉ??? #shorts #chiuc #chiuctv",
+              "channel": "Chiuc",
+              "channelId": "UCf9PC0KKih6brSdD8QntmBw",
+              "subs": 1510000,
+              "views": 11608454,
+              "ageDays": 570.1597356828704,
+              "duration": 46
+            },
+            {
+              "id": "9GU1Mbb1yvI",
+              "title": "Bùa Ngải Có Thật Không? | Mặt Nạ Huyền Bí",
+              "channel": "MNHB",
+              "channelId": "UCAG70uLyvnKqAjRLw_ZQx1g",
+              "subs": 264000,
+              "views": 11222951,
+              "ageDays": 1454.5154185532408,
+              "duration": 18
+            },
+            {
+              "id": "j836S2ogmJE",
+              "title": "Truyện ma có thật 89 #truyenmacothat #khangai",
+              "channel": "Tiểu Khang",
+              "channelId": "UCGbMmsoQmHGWp3DFWOgKxfA",
+              "subs": 73200,
+              "views": 9333403,
+              "ageDays": 292.4294926273148,
+              "duration": 38
+            },
+            {
+              "id": "db5gvlEn2TI",
+              "title": "Hiện Tượng Vong Nhập Ở Việt Nam - Truyện Tâm Linh Có Thật",
+              "channel": "Truyện Ma Mỗi Ngày",
+              "channelId": "UCEK4uLb7epaZf0B51N6Fk6g",
+              "subs": 20400,
+              "views": 5289161,
+              "ageDays": 1274.1402680902777,
+              "duration": 19
+            },
+            {
+              "id": "n4u8YlktUYY",
+              "title": "[Có Thật] Liều mạng \"Săn Ma\" Trong Ngôi Làng Búp Bê Ma Ám | Trưởng Thôn Review Phim",
+              "channel": "Trưởng Thôn Review",
+              "channelId": "UCkfDvuBsadkiFe9X6KeIJkA",
+              "subs": 216000,
+              "views": 3606064,
+              "ageDays": 244.22406438657407,
+              "duration": 8
+            },
+            {
+              "id": "dPU_x8vbCqQ",
+              "title": "7 Vụ Việc Tâm Linh Có Thật",
+              "channel": "Mây 7",
+              "channelId": "UCjNLkaDjoU8mOnxXGhpOPsQ",
+              "subs": 344000,
+              "views": 2048362,
+              "ageDays": 186.47389077546296,
+              "duration": 1638
+            },
+            {
+              "id": "MlxexHZ_7Jo",
+              "title": "Ma có thật không? Phân tích theo Khoa Học",
+              "channel": "KIẾN THỨC THÚ VỊ Official",
+              "channelId": "UCfUbRhr13XdumUFsFg9iMfA",
+              "subs": 2730000,
+              "views": 1736867,
+              "ageDays": 1446.2236940162038,
+              "duration": 572
+            },
+            {
+              "id": "mNR29AQKAXQ",
+              "title": "Những vụ án ma quỷ hoàn toàn có thật (hoặc không)",
+              "channel": "Vui Vẻ",
+              "channelId": "UCw0YZ5HG7zOJsV3ZMRZZwvA",
+              "subs": 1270000,
+              "views": 1528924,
+              "ageDays": 336.1394463310185,
+              "duration": 1759
+            },
+            {
+              "id": "8PnjmzNzTdA",
+              "title": "Camera ghi lại hình ảnh Bóng ma lúc nửa đêm",
+              "channel": "Anh Mộc",
+              "channelId": "UCuinGyBcjB_ZoiiBygCxz_g",
+              "subs": 1120,
+              "views": 1445414,
+              "ageDays": 1904.9930111458334,
+              "duration": 16
+            },
+            {
+              "id": "JEJi8cOLzGQ",
+              "title": "6 Video Gặp Ma Có Thật Được Ghi Lại?",
+              "channel": "Thỏ Đêm",
+              "channelId": "UCkZR1o_dFprXM16Wesx2Q3w",
+              "subs": 199000,
+              "views": 1282558,
+              "ageDays": 232.25512920138888,
+              "duration": 940
+            },
+            {
+              "id": "CqogCptKlFU",
+              "title": "Ma co that khong - Tran Thanh ft Viet Huong ft Hoai Tam [Official]",
+              "channel": "TranThanhSACVIET",
+              "channelId": "UC9e7Q2YlpOuTF8jdnAJC2cg",
+              "subs": null,
+              "views": 998973,
+              "ageDays": 5138.297050497686,
+              "duration": 4336
+            },
+            {
+              "id": "ccmKJivK4S0",
+              "title": "[Có Thật] Cuốn Băng Kinh Dị, Nghi Lễ Cấm, Không Ai Dám Xem Hết | Trưởng Thôn Review Phim",
+              "channel": "Trưởng Thôn Review",
+              "channelId": "UCkfDvuBsadkiFe9X6KeIJkA",
+              "subs": 216000,
+              "views": 932133,
+              "ageDays": 230.2231153125,
+              "duration": 942
+            },
+            {
+              "id": "9r6viIuW_rQ",
+              "title": "[Có Thật] Nhóm Học Sinh \"Đi Săn Ma\" Và Cái kết Kinh Dị | Trưởng Thôn Review Phim",
+              "channel": "Trưởng Thôn Review",
+              "channelId": "UCkfDvuBsadkiFe9X6KeIJkA",
+              "subs": 216000,
+              "views": 682813,
+              "ageDays": 257.2236014236111,
+              "duration": 875
+            },
+            {
+              "id": "3653i2ecqCc",
+              "title": "KINH THÁNH NÓI GÌ VỀ MA QUỶ?",
+              "channel": "BLV Anh Quân Discovery",
+              "channelId": "UCvckir3Kq2WThY3k_34ZGNw",
+              "subs": 672000,
+              "views": 439747,
+              "ageDays": 1262.4204069791667,
+              "duration": 639
+            },
+            {
+              "id": "8fGwlbYoyaA",
+              "title": "Ma có thật không?,video quay thấy ma !",
+              "channel": "Săn Ma vlog",
+              "channelId": "UCZwOHm6ES4mxxMO2gRRkBTg",
+              "subs": 269,
+              "views": 246310,
+              "ageDays": 1868.9840065162036,
+              "duration": 15
+            },
+            {
+              "id": "QrqCRGLJ0aQ",
+              "title": "5 Câu Chuyện Nhà Ma Có Thật Ở Sài Gòn | Truyện Ma Kinh Dị",
+              "channel": "Bóng Tối Thứ 13",
+              "channelId": "UCdFJn-BSPmESkHwVUQnokfA",
+              "subs": 3140,
+              "views": 204769,
+              "ageDays": 235.16483984953703,
+              "duration": 13667
+            },
+            {
+              "id": "rHCmxWpgCmc",
+              "title": "MA Thật Trả Lời Trực Tiếp Tại Sao Nhìn Thấy MA?  - Hiểu Rõ Về MA Trong 30 Phút | Thế Giới Cổ Đại",
+              "channel": "Thế Giới Cổ Đại",
+              "channelId": "UCu35GwnNTL4GWrOslV3EIUg",
+              "subs": 435000,
+              "views": 151676,
+              "ageDays": 395.14027966435185,
+              "duration": 1915
+            },
+            {
+              "id": "RZ18Gcjyfco",
+              "title": "Ma là có thật",
+              "channel": "Có thể bạn chưa biết",
+              "channelId": "UC9F4-O3QV-zmv1wtT5x2iPA",
+              "subs": 2040000,
+              "views": 143906,
+              "ageDays": 1008.5153954050926,
+              "duration": 16
+            },
+            {
+              "id": "xwHc-Qkemg4",
+              "title": "Cảnh báo: Sự thật 10 Video Chứng Minh Ma Quỷ Là Có 100% - Chuyện lạ có thật [Top Tube 13]",
+              "channel": "Top Tube",
+              "channelId": "UCPJO6kSmc37sBk0f36JhJdQ",
+              "subs": 66800,
+              "views": 110277,
+              "ageDays": 3937.4948977199074,
+              "duration": 636
+            },
+            {
+              "id": "cyzaULocOTo",
+              "title": "Ma có thật không? Người chết không thành ma thì thành cái gì? Tiến sĩ Vũ Thế Khanh",
+              "channel": "Tùng Phạm",
+              "channelId": "UCS7hBvuPxkHgseEsyXSg8TQ",
+              "subs": 87200,
+              "views": 55684,
+              "ageDays": 1791.0987634606481,
+              "duration": 537
+            },
+            {
+              "id": "fY_S2f4wCcM",
+              "title": "Ma quỷ có thực sự tồn tại hay chỉ là ảo giác? - Vạn vật giác ngộ",
+              "channel": "Vạn Vật Giác Ngộ",
+              "channelId": "UC1LHhsB4Qh60R7mmLLLyQeA",
+              "subs": 106000,
+              "views": 12138,
+              "ageDays": 1098.0815296643518,
+              "duration": 1216
+            },
+            {
+              "id": "x30iwT69lhA",
+              "title": "ĐỪNG BAO GIỜ CẮM ĐŨA VÀO CHÉN CƠM! – Chuyện Ma Có Thật Tập 155 | Mai Chí Hiếu",
+              "channel": "Truyện Ma Mai Chí Hiếu",
+              "channelId": "UCjI-oKb4omBxVGbAAqTOTFQ",
+              "subs": 22500,
+              "views": 9075,
+              "ageDays": 1,
+              "duration": 1285
+            },
+            {
+              "id": "fPaKvo9o3xA",
+              "title": "Ma - hồn ma có thật hay không??? #phatgiao #maquy#linhhon #tamlinh",
+              "channel": "Thích Di Quảng",
+              "channelId": "UCmQxbOz2DiZNneUZFn0LRaA",
+              "subs": 13700,
+              "views": 7662,
+              "ageDays": 809.4026407754629,
+              "duration": 61
+            },
+            {
+              "id": "Oo2IvxhQH3k",
+              "title": "“Ma” có thật không? Khoa học nói gì? - Có cách nào để gặp được ma không?",
+              "channel": "Nghe Khoa Học",
+              "channelId": "UCXXYS3QvOSmABKHbOzeB6KA",
+              "subs": 301,
+              "views": 1138,
+              "ageDays": 470.7323629976852,
+              "duration": 408
+            }
+          ]
+        }
+      ],
+      "metrics": {
+        "n": 25,
+        "medianViews": 932133,
+        "medianViewsPerDay": 1200.967047619495,
+        "recentStrong": 8,
+        "smallWins": 5,
+        "outlier": 3.738300925925926,
+        "bigShare": 0.16666666666666666,
+        "channels": 23,
+        "medianAgeDays": 809.4026407754629,
+        "shortsShare": 0.36,
+        "medianDurationMin": 9.533333333333333
+      },
+      "score": 85
+    },
+    {
+      "id": "ma-dat",
+      "name": "Ma dắt / ma giấu",
+      "seeds": [
+        "bị ma dắt"
+      ],
+      "suggestions": [
+        "bị ma dắt",
+        "bị ma dắt vào nghĩa địa",
+        "sang vlog bị ma dắt",
+        "xe ôm vlog bị ma dắt",
+        "bị ma dẫn đường"
+      ],
+      "queries": [
+        {
+          "q": "bị ma dắt",
+          "metrics": {
+            "n": 25,
+            "medianViews": 88489,
+            "medianViewsPerDay": 351.3984011653663,
+            "recentStrong": 9,
+            "smallWins": 2,
+            "outlier": 0.39075471698113207,
+            "bigShare": 0.2,
+            "channels": 25,
+            "medianAgeDays": 272.23494635416665,
+            "shortsShare": 0.28,
+            "medianDurationMin": 44.666666666666664
+          },
+          "videos": [
+            {
+              "id": "Ps0MY5_SuWg",
+              "title": "Săn Ma Nhưng Bị \"Ma Giấu\" Trong Bệnh Viện Hoang Ba Vì [Tập 40-Phần2]",
+              "channel": "Challenge Me - Hãy Thách Thức Tôi",
+              "channelId": "UCkG3QIDOyl6HF7EYudJ3JJg",
+              "subs": 4320000,
+              "views": 9153918,
+              "ageDays": 2886.9748769097223,
+              "duration": 3318
+            },
+            {
+              "id": "IbUOPKuM90E",
+              "title": "Đi đêm lắm có ngày gặp ma #funny #tintucdoday #tintuc #tinnong24h #chaydichochi #sontungmtp",
+              "channel": "Tôm Tít Review",
+              "channelId": "UCQb0cmbi_lcaSvFBsIv0kpg",
+              "subs": 5160,
+              "views": 7301411,
+              "ageDays": 490.62588385416666,
+              "duration": 19
+            },
+            {
+              "id": "BK9rpq8rOG4",
+              "title": "Khi CẦU THANG bị MA nhập?",
+              "channel": "Nhìn Qua Lăng Kính",
+              "channelId": "UCiqJESbVeDBoJDFv57ifBHg",
+              "subs": 124000,
+              "views": 3872264,
+              "ageDays": 556.2236500578704,
+              "duration": 14
+            },
+            {
+              "id": "tuYFTPiJOYk",
+              "title": "Thợ xây bị lăng mạ - mỹ nữ tổng giám đốc dắt con: 'Anh ấy là chồng tôi, thừa kế đế chế chúng tôi!'",
+              "channel": "Vũ trụ phim",
+              "channelId": "UCrrQiXo-jQt_vOEuHDMrxeA",
+              "subs": 528000,
+              "views": 1932851,
+              "ageDays": 174.2227472800926,
+              "duration": 7645
+            },
+            {
+              "id": "dR7piUMCPxQ",
+              "title": "Vẽ Tô Gà TV bị Ma ám khi chơi Minecraft | Drawing",
+              "channel": "Huy Art Drawing",
+              "channelId": "UCIWMuNj_aVdjvplIIcl_QTw",
+              "subs": 974000,
+              "views": 1886309,
+              "ageDays": 272.23494635416665,
+              "duration": 56
+            },
+            {
+              "id": "HTDIFmk-bB0",
+              "title": "Lần Đầu Tiên Đi Phượt BỊ M.A DẮT HƠN 300KM Và CÁI KẾT - Xe Ôm Vlog",
+              "channel": "Xe Ôm Vlog",
+              "channelId": "UCtd4BKomHThXDldbtrDQZHw",
+              "subs": 1160000,
+              "views": 677293,
+              "ageDays": 2025.1821454282408,
+              "duration": 1232
+            },
+            {
+              "id": "tC5Es4gIy-M",
+              "title": "[ Tập 1514 ] BỊ MA CHE MẮT - Chuyện Tâm Linh",
+              "channel": "MYSU - Thy Thanh Pham",
+              "channelId": "UCLQzP5h6kdHZo7KRxumC_sw",
+              "subs": 1380000,
+              "views": 286281,
+              "ageDays": 1281.9078514467592,
+              "duration": 2181
+            },
+            {
+              "id": "AMeCZH932ko",
+              "title": "Sửa Phanh Đĩa Xe Máy Bị Bó Cứng(Hao Xăng,Dắt Nặng,Máy Gầm)",
+              "channel": "Yêu Thương Phủ Giầy",
+              "channelId": "UCrTRA--QHLk8EDLzNThbvoA",
+              "subs": 160000,
+              "views": 232065,
+              "ageDays": 2151.1435921875,
+              "duration": 968
+            },
+            {
+              "id": "59i56k7VFOg",
+              "title": "Thật Sợ Với Câu Chuyện Ma: Ma Dắt Tháng 7 - Ma Nhập Người Vợ MC Đình Soạn Kể",
+              "channel": "HẺM Truyện Ma",
+              "channelId": "UCpnZwzQZ2TLyHBoE8CmLliA",
+              "subs": 1500000,
+              "views": 199368,
+              "ageDays": 1144.046694039352,
+              "duration": 4271
+            },
+            {
+              "id": "MXXtNpDHssU",
+              "title": "15 GIỜ THỎA MÃN | Con Rể Bị Coi Thường - Nào Ngờ Là Đệ Nhất Ma Đế Bất Bại Cả Vạn Năm",
+              "channel": "Thảo Lác ",
+              "channelId": "UCT6QDt-BndIHyzL_E5eza2Q",
+              "subs": 219000,
+              "views": 197386,
+              "ageDays": 8.450143113425925,
+              "duration": 54230
+            },
+            {
+              "id": "svOEddRugWM",
+              "title": "Anh chàng bị ma nhập ban ngày, thật đáng sợ",
+              "channel": "Tường Tinh Tế",
+              "channelId": "UCS7RRZGkDwMzfUvkDEnagFg",
+              "subs": 520000,
+              "views": 116444,
+              "ageDays": 331.37316394675923,
+              "duration": 15
+            },
+            {
+              "id": "5KkcGmBudhs",
+              "title": "Ma Tôn Ở Ẩn, Nữ Đế Dắt Con Tìm Tận Cửa full trọn bộ",
+              "channel": "Bánh Cuốn Review",
+              "channelId": "UCpTq204v5437q-TOK98kFpA",
+              "subs": 542000,
+              "views": 92273,
+              "ageDays": 181.30208755787038,
+              "duration": 7712
+            },
+            {
+              "id": "dIvnyiJKJCg",
+              "title": "[TẬP 1546] Chuyện Ma Có Thật : NGƯỜI MÙ BỊ MA DẮT",
+              "channel": "Chuyện Ma Vũ Mập",
+              "channelId": "UC9cTTLH7G6YVpjvDdb0O6Sg",
+              "subs": 675000,
+              "views": 88489,
+              "ageDays": 954.9427820023149,
+              "duration": 3785
+            },
+            {
+              "id": "JF-aXi8aNek",
+              "title": "CÁI BÓNG ĐEN DƯỚI VŨNG NƯỚC || Kinh Hoàng Ma Dắt Biển Đêm & 2 Dấu Tay In Hằn Trên Áo",
+              "channel": "Cô Bé Hà Nội ",
+              "channelId": "UCf_ThrhqhRmQpiicVaYOzDA",
+              "subs": 85600,
+              "views": 80105,
+              "ageDays": 268.43214542824074,
+              "duration": 3133
+            },
+            {
+              "id": "ERvWRVSBNU4",
+              "title": "Ma Nữ Dắt Con Tìm Đến, Đại Sư Huynh Bị Ép Thành Bố Bất Đắc Dĩ?",
+              "channel": "Yến Nhi Review",
+              "channelId": "UCW8v6sBiipUZE3ld-3QEOZQ",
+              "subs": 34600,
+              "views": 77154,
+              "ageDays": 370.5152241319444,
+              "duration": 32561
+            },
+            {
+              "id": "KImRZrMQPWs",
+              "title": "Cô gái thợ trang điểm bị ma dắt vào nghĩa địa #madat",
+              "channel": "Huy Đặng",
+              "channelId": "UCUIqqltHYZIUymmnybBT58A",
+              "subs": 705,
+              "views": 41808,
+              "ageDays": 714.0900620949074,
+              "duration": 60
+            },
+            {
+              "id": "LKlkUp4M0bQ",
+              "title": "Mai bị Trang dắt mũi tới mức tin CHỒNG & CHÁU GÁI NUÔI vô điều kiện | BÓNG MA HẠNH PHÚC #shorts",
+              "channel": "Phim Việt Trên THVL",
+              "channelId": "UCU8ptieiGkrK6_oUheP7cQA",
+              "subs": 937000,
+              "views": 36066,
+              "ageDays": 2.2966824652777778,
+              "duration": 178
+            },
+            {
+              "id": "iQTX57mkAmA",
+              "title": "Phát hiện người mẹ bị ma dắt vào rừng",
+              "channel": "Vy Bánh Bao",
+              "channelId": "UCYlAD7V07-_QuIYMTrxwaeA",
+              "subs": 5760000,
+              "views": 34275,
+              "ageDays": 1.1381292245370371,
+              "duration": 70
+            },
+            {
+              "id": "dhaacDWBD_0",
+              "title": "Đã đang quê mà còn bị chồng yêu chọc nữa 🤣",
+              "channel": "FPT Play Show",
+              "channelId": "UCGC6SLmjAk3wXWEtOoAsdCw",
+              "subs": 337000,
+              "views": 27082,
+              "ageDays": 1.4735227430555555,
+              "duration": 13
+            },
+            {
+              "id": "oZoWjuxe7-w",
+              "title": "Live: Truyện ma thính giả: Đi phượt vùng cao bị ma dắt, ma giấu  #chuyenma #tamlinh #truyendemkhuya",
+              "channel": "Bí ẩn Radio",
+              "channelId": "UCjS6kygujmi4P_DyBis_1CA",
+              "subs": 126000,
+              "views": 10198,
+              "ageDays": 23.403210243055554,
+              "duration": 7206
+            },
+            {
+              "id": "3Z6TwnkQ8XI",
+              "title": "Tính dắt chiếc xe mà bị phát hiện",
+              "channel": "Anh Thế Review",
+              "channelId": "UC1Ko1CMqH6ZOHlbs2ME1FdA",
+              "subs": 32000,
+              "views": 10105,
+              "ageDays": 3.5101546875,
+              "duration": 30
+            },
+            {
+              "id": "FIbacDC8ykw",
+              "title": "TẬP 1836: BỊ MA DẮT RA Ổ RẮN ĐỘC | TẬP 1/2 | HÀN BẢO KỂ",
+              "channel": "Chuyện Ma Hàn Bảo Kể",
+              "channelId": "UCfD-88sEJSnKBLle_pmwM7w",
+              "subs": 147000,
+              "views": 9149,
+              "ageDays": 64.14022413194445,
+              "duration": 3051
+            },
+            {
+              "id": "ckBXjszMdbQ",
+              "title": "Chuyện Ma - TÀI XẾ BỊ MA DẮT VÀO NGHĨA ĐỊA - [ Tập 958 ]",
+              "channel": "CHUYỆN MA THIÊN NHƯ ",
+              "channelId": "UCjaKyOjpXYBc7CDHObxUE1g",
+              "subs": 77900,
+              "views": 7334,
+              "ageDays": 377.0775505208333,
+              "duration": 2680
+            },
+            {
+              "id": "pEDnc1H75fo",
+              "title": "Ông bà gánh còng lưng chàng trai bị ma dắt | Bạn gửi chuyện - Qụa Đen kể",
+              "channel": "Quạ Đen",
+              "channelId": "UC1OJG4JmltaQxVUYxArcGWw",
+              "subs": 3010,
+              "views": 4842,
+              "ageDays": 187.05620792824075,
+              "duration": 2783
+            },
+            {
+              "id": "8BeY4iZdwMI",
+              "title": "Tập 78 -  BỊ MA DẮT TRONG RỪNG ĐẮK NÔNG | Quỷ Học Channel",
+              "channel": "Quỷ Học Channel",
+              "channelId": "UCH7xOZBG0ZwzazaSTlbEPKQ",
+              "subs": 5300,
+              "views": 2071,
+              "ageDays": 85.09886996527777,
+              "duration": 3304
+            }
+          ]
+        }
+      ],
+      "metrics": {
+        "n": 25,
+        "medianViews": 88489,
+        "medianViewsPerDay": 351.3984011653663,
+        "recentStrong": 9,
+        "smallWins": 2,
+        "outlier": 0.39075471698113207,
+        "bigShare": 0.2,
+        "channels": 25,
+        "medianAgeDays": 272.23494635416665,
+        "shortsShare": 0.28,
+        "medianDurationMin": 44.666666666666664
+      },
+      "score": 55
+    },
+    {
+      "id": "ma-troi",
+      "name": "Ma trơi",
+      "seeds": [
+        "ma trơi"
+      ],
+      "suggestions": [
+        "ma trơi",
+        "ma trơi là gì",
+        "ma trơi xuất hiện",
+        "ma trơi là hiện tượng gì",
+        "ma trơi như thế nào",
+        "ma trơi ngoài đời",
+        "ma trơi bibimbap",
+        "ma trơi đá",
+        "brand ma trơi cháy phố",
+        "lửa ma trơi"
+      ],
+      "queries": [
+        {
+          "q": "ma trơi",
+          "metrics": {
+            "n": 25,
+            "medianViews": 175910,
+            "medianViewsPerDay": 109.24184934152208,
+            "recentStrong": 1,
+            "smallWins": 1,
+            "outlier": 0.6674011194029851,
+            "bigShare": 0.32,
+            "channels": 24,
+            "medianAgeDays": 1055.026048113426,
+            "shortsShare": 0.36,
+            "medianDurationMin": 2.033333333333333
+          },
+          "videos": [
+            {
+              "id": "lKuPF_SCqQE",
+              "title": "Cô Bé Chơi Năm Mười Vào Ban Đêm | Sheep #shorts",
+              "channel": "Sheep",
+              "channelId": "UCj_LC4oQW2nEr9X4XPs2uFw",
+              "subs": 5720000,
+              "views": 6499410,
+              "ageDays": 676.3731661689815,
+              "duration": 72
+            },
+            {
+              "id": "0E_Ls5UZgDk",
+              "title": "Top 10 vật dụng trong nhà ma q u ỷ rất thích trú mà bạn nên biết.#top10 #shorts",
+              "channel": "T1000 wiki",
+              "channelId": "UCe43UwyffEIWKu0_JmVg5tg",
+              "subs": 1020000,
+              "views": 3849750,
+              "ageDays": 502.20303885416666,
+              "duration": 39
+            },
+            {
+              "id": "_5VSz-IMO5E",
+              "title": "HIHA THỬ THÁCH 3H ĐÊM CHƠI MA LAI HIHA AUT TRONG MINECRAFT * HIHA AUT MA LAI 😱",
+              "channel": "Oops Hiha",
+              "channelId": "UCtT5uP2WIGxyP0MYCC_ZHtQ",
+              "subs": 7280000,
+              "views": 3724845,
+              "ageDays": 546.1717194097222,
+              "duration": 935
+            },
+            {
+              "id": "exqTDbqcUoI",
+              "title": "Trời tối, trời tối mình đi cháy phố... Doạ Ma Max Hài | Còi TV.",
+              "channel": "Gió Thu Chill",
+              "channelId": "UCwf4iaWJlG-xPt7no5Uznaw",
+              "subs": 2010,
+              "views": 1422928,
+              "ageDays": 1583.9159439467592,
+              "duration": 48
+            },
+            {
+              "id": "cEvoMlt0hCs",
+              "title": "Trải nghiệm đáng sợ khi chơi nhà ma 😫  #Dukie #matnahuyenbi #Chuyenma #kinhdi #shorts",
+              "channel": "Mặt Nạ Huyền Bí",
+              "channelId": "UCf3oqmI6OTU2_OsB6R-_7NA",
+              "subs": 560000,
+              "views": 1292415,
+              "ageDays": 974.1914300578703,
+              "duration": 24
+            },
+            {
+              "id": "zpSDxLl6Pgc",
+              "title": "Ma trơi #2 - mời các bạn xem full trên kênh",
+              "channel": "NHH TV",
+              "channelId": "UCi79270HC0z42olDLZox0iw",
+              "subs": 980000,
+              "views": 1242676,
+              "ageDays": 770.2230967245371,
+              "duration": 60
+            },
+            {
+              "id": "OoTwdGUDuOc",
+              "title": "Đi đêm về 'TƯỞNG GẶP MA TRƠI', cô gái sợ đỏ mặt cho đến khi nó 'TIẾN LẠI GẦN' | Tin Nhanh 3 Phút",
+              "channel": "TIN NHANH 3 PHÚT",
+              "channelId": "UCZkUq9FCPbKpo6jzZdz3cZw",
+              "subs": 1740000,
+              "views": 1134901,
+              "ageDays": 1175.1300990393518,
+              "duration": 122
+            },
+            {
+              "id": "7SFMIFsv4Qk",
+              "title": "Giải mã hiện tượng \"Lửa Ma Trơi\" #tomtatnhanh #reviewnhanh #quytrinhsanxuat #khampha #kienthuc",
+              "channel": "Tiếng Cười Kiến Thức",
+              "channelId": "UC0raWDVsHywdFReCdFXcZ6Q",
+              "subs": 447000,
+              "views": 1068844,
+              "ageDays": 603.0987680208333,
+              "duration": 68
+            },
+            {
+              "id": "TOwsRjuaIKo",
+              "title": "TNB - Danh Lại Xanh Mặt Khi Gặp Phải Ma Trơi Bay  Vèo Vèo | Kiếp Nạn, 3 Ngày Liên Tiếp Của Danh",
+              "channel": "Thanh Nhã Vlog",
+              "channelId": "UCrMYMdk6wfWBZ2qKGJMww4g",
+              "subs": 1460000,
+              "views": 531444,
+              "ageDays": 743.1403420949074,
+              "duration": 1069
+            },
+            {
+              "id": "D9aUs8q_zeI",
+              "title": "Phim Hoạt Hình - MA TRƠI - Nhân Tài Đại Việt - Kỹ Năng Sống",
+              "channel": "Xưởng Phim Hoạt Hình",
+              "channelId": "UCY2SRXe4hzc2wy2cFnbyu6A",
+              "subs": 536000,
+              "views": 357727,
+              "ageDays": 1874.473733298611,
+              "duration": 496
+            },
+            {
+              "id": "LWScnxfNl34",
+              "title": "Ma Trơi - Tập 1 II Ma Trơi Nơi Trường Học II TG Thảo Trang II Truyện Ma Bắp Đọc",
+              "channel": "Bibimbap Bắp",
+              "channelId": "UCz9EKTfkli-d60xidsIhyxA",
+              "subs": 1790000,
+              "views": 245871,
+              "ageDays": 1700.519196261574,
+              "duration": 2477
+            },
+            {
+              "id": "_4n8nVi8GH8",
+              "title": "Ma Trơi | Truyện Ma Dân Gian Hay | Nguyễn Huy | Thảo Trang - Series Tết Âm Hồn",
+              "channel": "Đất Đồng Radio - Truyện ma Nguyễn Huy",
+              "channelId": "UClZp4zxzAYD2cstZPK2jjvA",
+              "subs": 971000,
+              "views": 181367,
+              "ageDays": 1995.0986985763889,
+              "duration": 4581
+            },
+            {
+              "id": "pW29O8syaDQ",
+              "title": "MA TRƠI | CHUYỆN NỘI KỂ | Truyện Ngắn",
+              "channel": "Truyện của Emma",
+              "channelId": "UCgytV4KxfjU9jbBtpwQJ7ig",
+              "subs": 267000,
+              "views": 175910,
+              "ageDays": 1610.2803189467593,
+              "duration": 198
+            },
+            {
+              "id": "Aog71HtpvMw",
+              "title": "Ma Trơi - Tập 2/Hết II Ma Trơi Nơi Trường Học II TG Thảo Trang II Truyện Ma Bắp Đọc",
+              "channel": "Bibimbap Bắp",
+              "channelId": "UCz9EKTfkli-d60xidsIhyxA",
+              "subs": 1790000,
+              "views": 154141,
+              "ageDays": 1699.5192194097222,
+              "duration": 2654
+            },
+            {
+              "id": "h5sSte-9flY",
+              "title": "Giải Thích Hiện Tượng: \" Ma trơi \" 📚 Mr. Skeleton Thí Nghiệm",
+              "channel": "Mr.Skeleton Thí Nghiệm",
+              "channelId": "UCmtZSIs4mtTrKsM-BAh2cCw",
+              "subs": 86100,
+              "views": 79160,
+              "ageDays": 1929.113085150463,
+              "duration": 168
+            },
+            {
+              "id": "zGi_g_esNTY",
+              "title": "Thầy Khoan Trấn Bãi Ma Trơi — Cây Cọc Thứ Bảy Đóng Vào Một Mạng Người",
+              "channel": "HẺM Truyện Ma",
+              "channelId": "UCpnZwzQZ2TLyHBoE8CmLliA",
+              "subs": 1500000,
+              "views": 70463,
+              "ageDays": 109.04670783564815,
+              "duration": 4283
+            },
+            {
+              "id": "xmGXdk60vUY",
+              "title": "Các Loại Ma Ở Việt Nam 🇻🇳 | Ma Trơi #creepy #horror #horrorstories #ghost #truyenma #vietnam",
+              "channel": "Truyện Mi Kể ",
+              "channelId": "UC0XhCXj_fV-CDPybhONya7g",
+              "subs": 138000,
+              "views": 31764,
+              "ageDays": 493.33368700231483,
+              "duration": 50
+            },
+            {
+              "id": "-zzIS1B6ilE",
+              "title": "Ma Trơi và bí ẩn \"sởn gai ốc\" #shorts",
+              "channel": "Lưu Trữ Kiến Thức",
+              "channelId": "UCpnnl44MDv1GYLGa2q1YZvw",
+              "subs": 17400,
+              "views": 22210,
+              "ageDays": 1383.431071261574,
+              "duration": 21
+            },
+            {
+              "id": "vHno5kdRUHo",
+              "title": "Ma trơi",
+              "channel": "Huy",
+              "channelId": "UCrnlqmW12yvpNKmMpymtJcA",
+              "subs": 326,
+              "views": 19009,
+              "ageDays": 1055.026048113426,
+              "duration": 8
+            },
+            {
+              "id": "AtNhZp-yGG8",
+              "title": "Ma trơi có thật không?  #hoahocthuvi",
+              "channel": "Hóa Học Không Khó (Cô Pha)",
+              "channelId": "UCfUBGXWGrwO4Y_-Cvk1KPvw",
+              "subs": 2470,
+              "views": 11123,
+              "ageDays": 394.0338143171296,
+              "duration": 35
+            },
+            {
+              "id": "f5GS7nx4_AQ",
+              "title": "Ma chơi",
+              "channel": "Manh Nobita",
+              "channelId": "UC6M_aTu7v92FbApMFp0AFIQ",
+              "subs": 125,
+              "views": 10442,
+              "ageDays": 1476.410585150463,
+              "duration": 23
+            },
+            {
+              "id": "McKcD_sffS8",
+              "title": "Ma Trơi Là Gì? Giải Thích Hiện Tượng Ma Chơi Trong 3 Phút | Giải Pháp Và Sáng Tạo",
+              "channel": "Giải Pháp Và Sáng Tạo",
+              "channelId": "UChkqMublNqzoSV55BRweiTQ",
+              "subs": 34800,
+              "views": 4387,
+              "ageDays": 1118.355423113426,
+              "duration": 188
+            },
+            {
+              "id": "QZphOWAsau8",
+              "title": "Ma Trơi Là Gì? Bí Ẩn Hiện Tượng Gặp Ma Trơi - Cùng MC Đình Soạn Vén Màn Bí Ẩn",
+              "channel": "Ế Ồ Review",
+              "channelId": "UCYTg42XI77RjqBfN-She7Yg",
+              "subs": 44400,
+              "views": 3992,
+              "ageDays": 2081.1091383912035,
+              "duration": 661
+            },
+            {
+              "id": "EFWrAMRaOrM",
+              "title": "Ma trơi là gì? Tia chớp trong bong bóng có thể là lời giải #shorts #hientuongbian  #khoahọctựnhiên",
+              "channel": "Vạn Tượng Ký",
+              "channelId": "UCsI4Db8aSqlMyJRWUXqt_Jw",
+              "subs": 396,
+              "views": 1102,
+              "ageDays": 46.05702033564815,
+              "duration": 64
+            },
+            {
+              "id": "8NphswF6_eM",
+              "title": "Ma Trơi Có Thật Không? Tại Sao Càng Hoảng Sợ Bỏ Chạy, Ma Trơi Càng Đuổi Theo Bạn?",
+              "channel": "Sử & Đời",
+              "channelId": "UCj5K4bc3S95zk5-duiQDnzA",
+              "subs": 4720,
+              "views": 229,
+              "ageDays": 207.18208978009258,
+              "duration": 1203
+            }
+          ]
+        }
+      ],
+      "metrics": {
+        "n": 25,
+        "medianViews": 175910,
+        "medianViewsPerDay": 109.24184934152208,
+        "recentStrong": 1,
+        "smallWins": 1,
+        "outlier": 0.6674011194029851,
+        "bigShare": 0.32,
+        "channels": 24,
+        "medianAgeDays": 1055.026048113426,
+        "shortsShare": 0.36,
+        "medianDurationMin": 2.033333333333333
+      },
+      "score": 46
+    },
+    {
+      "id": "bong-de",
+      "name": "Bóng đè",
+      "seeds": [
+        "bóng đè là gì"
+      ],
+      "suggestions": [
+        "bóng đè là gì",
+        "bóng đè là gì có thật không",
+        "bị bóng đè là gì",
+        "bóng đè là sao"
+      ],
+      "queries": [
+        {
+          "q": "bóng đè là gì",
+          "metrics": {
+            "n": 22,
+            "medianViews": 17917,
+            "medianViewsPerDay": 20.008978749188692,
+            "recentStrong": 3,
+            "smallWins": 0,
+            "outlier": 0.23105251089199724,
+            "bigShare": 0.13636363636363635,
+            "channels": 22,
+            "medianAgeDays": 802.1229603472223,
+            "shortsShare": 0.2727272727272727,
+            "medianDurationMin": 4.833333333333333
+          },
+          "videos": [
+            {
+              "id": "FgYBNyLgkss",
+              "title": "Khám phá bí ẩn hiện tượng Bóng đè",
+              "channel": "KIẾN THỨC THÚ VỊ Official",
+              "channelId": "UCfUbRhr13XdumUFsFg9iMfA",
+              "subs": 2730000,
+              "views": 5722413,
+              "ageDays": 2396.161224236111,
+              "duration": 306
+            },
+            {
+              "id": "l8BJprI4nkw",
+              "title": "Cách Xử Lý Khi Bị Bóng Đè| Phong Thuỷ Tâm Khoa",
+              "channel": "Phong Thuỷ Tâm Khoa",
+              "channelId": "UCXtAOS2rb3c4MGeDcu1fULQ",
+              "subs": 277000,
+              "views": 981259,
+              "ageDays": 1898.0985737731482,
+              "duration": 45
+            },
+            {
+              "id": "pyUDjwSmdns",
+              "title": "Bóng đè là gì? Có thật không?",
+              "channel": "Vẽ Chuyện",
+              "channelId": "UCWLGU3Q0rbRNfTA4kNNpquQ",
+              "subs": 165000,
+              "views": 407471,
+              "ageDays": 760.1058885879629,
+              "duration": 373
+            },
+            {
+              "id": "YJZIwGs3X8Y",
+              "title": "Tại sao chúng ta lại bị bóng đè?",
+              "channel": "Bệnh viện ĐKQT Vinmec",
+              "channelId": "UCuqtKp77ZbFRUFLq05-ddkw",
+              "subs": 747000,
+              "views": 127073,
+              "ageDays": 1506.1194534027777,
+              "duration": 290
+            },
+            {
+              "id": "9S2BacMTpQg",
+              "title": "Bị bóng đè khi ngủ: nguyên nhân và cách khắc phục | Thầy Thích Trúc Thái Minh",
+              "channel": "Thầy Thích Trúc Thái Minh",
+              "channelId": "UCVxXqKctjgo_GPlA7gEHkUQ",
+              "subs": 628000,
+              "views": 102822,
+              "ageDays": 1855.140437199074,
+              "duration": 493
+            },
+            {
+              "id": "3SLgEpNkYVM",
+              "title": "#598. Bị Bóng Đè (Ma Đè) là gì?",
+              "channel": "Dr. Wynn Tran Official",
+              "channelId": "UC_kSOy981Lct-JHkCcpgsZg",
+              "subs": 842000,
+              "views": 80805,
+              "ageDays": 40.587427939814816,
+              "duration": 2665
+            },
+            {
+              "id": "2Unw0yY5gmM",
+              "title": "Bóng Đè Là Gì? Cách Thoát Khỏi Tê Liệt Khi Ngủ Trong Vài Giây",
+              "channel": "Hiểu biết mỗi ngày",
+              "channelId": "UCfHf3Nkw3PlSRI66yDChAwQ",
+              "subs": 2000000,
+              "views": 52949,
+              "ageDays": 244.223863125,
+              "duration": 22
+            },
+            {
+              "id": "fn3Czh2Tm8I",
+              "title": "9 CHIÊU ĐÁNH THỨC BẢN THÂN KHI BỊ BÓNG ĐÈ | NGUYÊN NGỌC | SỐNG ĐẸP RADIO",
+              "channel": "KTN Sống Đẹp",
+              "channelId": "UCt5435NEOLzxR40mHVvj9VQ",
+              "subs": 245000,
+              "views": 48800,
+              "ageDays": 2063.0569302546296,
+              "duration": 290
+            },
+            {
+              "id": "IlXsUMU9NmQ",
+              "title": "Sự thật \"Bóng đè \" là gì?.Vì sao bị bóng đè #CamCara",
+              "channel": "Cam Cara",
+              "channelId": "UCxw2yK6iLS--SwoTd0db9ew",
+              "subs": 111,
+              "views": 27048,
+              "ageDays": 377.0229834953704,
+              "duration": 65
+            },
+            {
+              "id": "ubF2s16dclw",
+              "title": "Sự Thật Về Bóng Đè: Kẻ Đè Ngực Bạn Lúc 3h Sáng Là Ai?",
+              "channel": "Hồ Sơ Nhân Loại",
+              "channelId": "UC4VyeZPfiCLURaERlOHUf-g",
+              "subs": 57200,
+              "views": 24238,
+              "ageDays": 192.66098118055555,
+              "duration": 1289
+            },
+            {
+              "id": "lVGEGHuhGnw",
+              "title": "Cách để thoát khỏi tình trạng bóng đè",
+              "channel": "Tuệ Y Đường",
+              "channelId": "UCHXRlUOGYAT9kkXGCcSQDZg",
+              "subs": 51000,
+              "views": 23459,
+              "ageDays": 1493.1193608101853,
+              "duration": 53
+            },
+            {
+              "id": "gQHAn2D1MMA",
+              "title": "Vì sao bạn bị BÓNG ĐÈ khi đang ngủ?",
+              "channel": "Ủa Tại Sao",
+              "channelId": "UCGIEv3pu2GUCjNATnvFUZnQ",
+              "subs": 64100,
+              "views": 12375,
+              "ageDays": 26.18202284722222,
+              "duration": 517
+            },
+            {
+              "id": "huoWwy-xg4M",
+              "title": "Tại sao chúng ta lại bị bóng đè? | Bác Sĩ Trần Minh",
+              "channel": "BÁC SĨ TRẦN MINH OFFICIAL",
+              "channelId": "UC-c1TX2LiWJmhm6duI5Rd-w",
+              "subs": 318000,
+              "views": 10215,
+              "ageDays": 844.1400321064815,
+              "duration": 117
+            },
+            {
+              "id": "JmivJ4Et7VA",
+              "title": "Tại Sao bị BÓNG ĐÈ lại Hay nhìn thấy MA ? TRI THỨC Official",
+              "channel": "TRI THỨC Official",
+              "channelId": "UCI1YNVCDQ74vl6KV6gxA0HA",
+              "subs": 12300,
+              "views": 8247,
+              "ageDays": 1919.0362936805554,
+              "duration": 292
+            },
+            {
+              "id": "5N47T4rcCT0",
+              "title": "Vì sao bạn sợ hãi không dám ngủ khi bị bóng đè?",
+              "channel": "Video AloBacsi",
+              "channelId": "UCAgehYjUxNc7vHpf3F06mXQ",
+              "subs": 1700000,
+              "views": 7876,
+              "ageDays": 1362.5672311805556,
+              "duration": 180
+            },
+            {
+              "id": "IAB02QuYYMA",
+              "title": "BỊ BÓNG ĐÈ LÀ GÌ? TÌM HIỂU NGUYÊN NHÂN VÀ CÁCH ĐIỀU TRỊ - Kiến Thức Cần Biết | Kienthuccanbiet.com",
+              "channel": "KIẾN THỨC CẦN BIẾT",
+              "channelId": "UCX9Bj6jipMc4gMUHreOxlVw",
+              "subs": 14800,
+              "views": 6591,
+              "ageDays": 2364.682127013889,
+              "duration": 535
+            },
+            {
+              "id": "YmEz8E_BCUg",
+              "title": "Tại sao bạn bị BÓNG ĐÈ ? | DS.Hoài #health #chiase #chamsocsuckhoe",
+              "channel": "Dược Sỹ Hoài",
+              "channelId": "UCcgBvnGIxw2GFvcuQ4DorSg",
+              "subs": 16200,
+              "views": 1900,
+              "ageDays": 1187.0919186805556,
+              "duration": 56
+            },
+            {
+              "id": "J13HxTdLjlQ",
+              "title": "Bóng Đè Là Gì? Giải Mã Khoa Học Về Ác Mộng Vong Nữ Trấn Yểm (Giải Mã Bí Ẩn)",
+              "channel": "Giải mã bí ẩn",
+              "channelId": "UCidymjA_L47Rpz2UzINPdXA",
+              "subs": 219,
+              "views": 1045,
+              "ageDays": 417.99348118055553,
+              "duration": 138
+            },
+            {
+              "id": "UodCansVvJg",
+              "title": "Bóng đè là gì? Sự thật khoa học rợn người đằng sau cơn ác mộng",
+              "channel": "Tuyết Nguyệt Dạ Ảnh",
+              "channelId": "UCR3DXk-2o3GyFOUuvp-RnzQ",
+              "subs": 1350,
+              "views": 885,
+              "ageDays": 54.08299506944444,
+              "duration": 41
+            },
+            {
+              "id": "rw8lHBonPbk",
+              "title": "Hiện tượng bóng đè khi ngủ là gì? Cách để khắc chế bóng đè như thế nào?",
+              "channel": "Bác Minh Chia Sẻ",
+              "channelId": "UCA-SzGk12QRzNensKiHc1nQ",
+              "subs": 2670,
+              "views": 702,
+              "ageDays": 691.4526709953703,
+              "duration": 360
+            },
+            {
+              "id": "9rL8a2jO2eQ",
+              "title": "Bóng Đè Là Gì? Khi Bạn Tỉnh Nhưng Cơ Thể Chưa Tỉnh",
+              "channel": "Moris Biết Tuốt",
+              "channelId": "UCecBdN8uQO2a3TfLm2EjTgA",
+              "subs": 29,
+              "views": 127,
+              "ageDays": 54.150784421296294,
+              "duration": 409
+            },
+            {
+              "id": "2ha17pRxRxA",
+              "title": "Bóng Đè Là Gì? Vì Sao Tỉnh Táo Mà Không Cử Động Được Khi Ngủ? | Sự Thật Khoa Học, Không Phải Tâm Lin",
+              "channel": "15s Khoẻ Mỗi Ngày ",
+              "channelId": "UCTIrn42kpddOOu-ZdOghP8g",
+              "subs": 3140,
+              "views": 46,
+              "ageDays": 33.430425625,
+              "duration": 36
+            }
+          ]
+        }
+      ],
+      "metrics": {
+        "n": 22,
+        "medianViews": 17917,
+        "medianViewsPerDay": 20.008978749188692,
+        "recentStrong": 3,
+        "smallWins": 0,
+        "outlier": 0.23105251089199724,
+        "bigShare": 0.13636363636363635,
+        "channels": 22,
+        "medianAgeDays": 802.1229603472223,
+        "shortsShare": 0.2727272727272727,
+        "medianDurationMin": 4.833333333333333
+      },
+      "score": 30
+    }
+  ]
+}

@@ -1,0 +1,4237 @@
+{
+  "at": "2026-11-13T02:45:38.223Z",
+  "units": 1428,
+  "results": [
+    {
+      "id": "nhap-trang",
+      "name": "Quỷ nhập tràng",
+      "seeds": [
+        "quỷ nhập tràng"
+      ],
+      "suggestions": [
+        "quỷ nhập tràng",
+        "quỷ nhập tràng 2",
+        "quỷ nhập tràng 1",
+        "quỷ nhập tràng phần 1",
+        "quỷ nhâp tràng phần 2",
+        "quỷ nhập tràng 2 review",
+        "quỷ nhập tràng 3",
+        "quỷ nhập tràng review",
+        "quỷ nhập tràng tập 1",
+        "quỷ nhập tràng 2 full"
+      ],
+      "queries": [
+        {
+          "q": "quỷ nhập tràng",
+          "metrics": {
+            "n": 25,
+            "medianViews": 76525,
+            "medianViewsPerDay": 408.51914189575416,
+            "recentStrong": 12,
+            "smallWins": 9,
+            "outlier": 2.9660852713178296,
+            "bigShare": 0,
+            "channels": 22,
+            "medianAgeDays": 176.98988601851852,
+            "shortsShare": 0.08,
+            "medianDurationMin": 51.25
+          },
+          "videos": [
+            {
+              "id": "dM8Wig_9z5c",
+              "title": "Quỷ Nhập Tràng - Truyền Thuyết Có Thật Đáng Sợ Nhất Việt Nam |Quạc Review Phim|",
+              "channel": "Quạc Review",
+              "channelId": "UCJDSSOk54NWIJZUKqc0g1RA",
+              "subs": 574000,
+              "views": 706820,
+              "ageDays": 237.61411055555556,
+              "duration": 1153
+            },
+            {
+              "id": "0GLKNCpv0nc",
+              "title": "Review Phim: QUỶ NHẬP TRÀNG (Tà Thuật Mượn Xác Kinh Dị Nhất Việt Nam)",
+              "channel": "Creepy Talker",
+              "channelId": "UCbRVgLl-BNcQdPlhVN3gEmA",
+              "subs": 16500,
+              "views": 633171,
+              "ageDays": 40.87288370370371,
+              "duration": 1080
+            },
+            {
+              "id": "HfRi43CfFrY",
+              "title": "Truyện Ma: Quỷ Nhập Tràng - Câu Chuyện Về GỌI HỒN ĐÊM LÀNG CỔ Mc Đình Soạn Kể SỢ",
+              "channel": "Truyện Đình Soạn",
+              "channelId": "UCreRFNywHGrkRvixVkc_gUQ",
+              "subs": 740000,
+              "views": 434490,
+              "ageDays": 1063.5731730555556,
+              "duration": 4221
+            },
+            {
+              "id": "EPuONxXnPoo",
+              "title": "TẤT TẦN TẬT DIỄN BIẾN 2 PHẦN PHIM QUỶ NHẬP TRÀNG",
+              "channel": "W2W Movie",
+              "channelId": "UCRyS_3HKtXlV-M4KC5E6i6Q",
+              "subs": 638000,
+              "views": 301107,
+              "ageDays": 209.67724712962962,
+              "duration": 2204
+            },
+            {
+              "id": "BKcjiT4nmP0",
+              "title": "Quỷ Nhập Tràng phần 2 - Full #phimchieurap #phimhay #phimma #phimkinhdi #phimvietnam",
+              "channel": "Phuc Review",
+              "channelId": "UCdVpgp8f1YWjDnFKWcdhe3Q",
+              "subs": 327,
+              "views": 219422,
+              "ageDays": 72.6486475925926,
+              "duration": 7597
+            },
+            {
+              "id": "oNxirqer0kk",
+              "title": "TẬP 248: QUỶ NHẬP TRÀNG Ở LÀNG HƯƠNG XÁ || CHUYỆN MA CÓ THẬT || NGUYỄN NGUYỄN",
+              "channel": "Nguyễn Nguyễn - Chuyện Ma Có Thật",
+              "channelId": "UCJ9u5ypf1-qyU61KVH5Sb1Q",
+              "subs": 323000,
+              "views": 183651,
+              "ageDays": 1412.5315063888888,
+              "duration": 4327
+            },
+            {
+              "id": "le9NGE3RvX8",
+              "title": "Review Phim : Quỷ Nhập Tràng 2 (Full) - Liệu Có Rùng Rợn Và Kinh Dị Hơn Phần 1 Không?",
+              "channel": "Linh Miu Review",
+              "channelId": "UC-mn9WZT-wFR6svWHUdCTUQ",
+              "subs": 14400,
+              "views": 143570,
+              "ageDays": 76.65650638888889,
+              "duration": 1429
+            },
+            {
+              "id": "_ob-n5uaMs0",
+              "title": "Quỷ nhập tràng | Linh miêu | phim chiếu rạp hay nhất 2025",
+              "channel": "L.M.Trọng ",
+              "channelId": "UCw6PYcsYzqUHsJZ2HiVRu1g",
+              "subs": 995,
+              "views": 134970,
+              "ageDays": 480.63490916666666,
+              "duration": 6561
+            },
+            {
+              "id": "WyDzEPjpyOk",
+              "title": "Quỷ Nhập Tràng",
+              "channel": "Trường Minh Ký",
+              "channelId": "UC9R4zX7vtuSS03VP52noJRA",
+              "subs": 7870,
+              "views": 122569,
+              "ageDays": 1538.5458119444445,
+              "duration": 18
+            },
+            {
+              "id": "rpbZuEHVt04",
+              "title": "Tổng hợp tất cả các poster của Quỷ Nhập Tràng 2 cùng Minh Như & em gái Mỹ Ngọc",
+              "channel": "CGV Cinemas Vietnam",
+              "channelId": "UCu9QjEfQFbO4-x5toCFACrA",
+              "subs": 784000,
+              "views": 114462,
+              "ageDays": 248.86446935185185,
+              "duration": 26
+            },
+            {
+              "id": "hGV0Oeo-pdk",
+              "title": "Quỷ Nhập Tràng: Chôn Ba Lần Xác Vẫn Về Bến Mỗi Sáng | Truyện Ma MC Đình Soạn Kể",
+              "channel": "Truyện Đình Soạn",
+              "channelId": "UCreRFNywHGrkRvixVkc_gUQ",
+              "subs": 740000,
+              "views": 90905,
+              "ageDays": 78.57321935185185,
+              "duration": 3946
+            },
+            {
+              "id": "ztiUQXMGLMU",
+              "title": "QUỶ NHẬP TRÀNG | Đêm Con Mèo Nhảy Qua X.ác Bà Tôi | Nam Dị Lục Quyển 6",
+              "channel": "Nam Dị Lục",
+              "channelId": "UCH6WF_62FlE0fwdYf10_IGQ",
+              "subs": 5140,
+              "views": 86837,
+              "ageDays": 42.49154111111111,
+              "duration": 1265
+            },
+            {
+              "id": "fKkNY6PMuqI",
+              "title": "[Review Phim] Truyền Thuyết Quỷ Nhập Tràng Đáng Sợ Nhất Việt Nam || Quỷ Nhập Tràng (2025)",
+              "channel": "GPhong Review Phim",
+              "channelId": "UCC348nRZpQsPC87qIbc7dgg",
+              "subs": 25800,
+              "views": 76525,
+              "ageDays": 95.67745546296297,
+              "duration": 643
+            },
+            {
+              "id": "obJBo4N_qso",
+              "title": "REVIEW PHIM: QUỶ NHẬP TRÀNG 1 - DỰA TRÊN CÂU CHUYỆN CÓ THẬT",
+              "channel": "CITY PHIM",
+              "channelId": "UCVE1J_14adxsak85kyDy2wg",
+              "subs": 3920,
+              "views": 67819,
+              "ageDays": 149.62936518518518,
+              "duration": 1045
+            },
+            {
+              "id": "mKlfNYEsIII",
+              "title": "QUỶ NHẬP TRÀNG 2 | 1ST TRAILER - DỰ KIẾN KHỞI CHIẾU 06.03.2026",
+              "channel": "Lotte Cinema Viet Nam",
+              "channelId": "UCr__VyDUO2iqUtgtpS4iDBA",
+              "subs": 100000,
+              "views": 60711,
+              "ageDays": 321.9658350925926,
+              "duration": 101
+            },
+            {
+              "id": "NLHZQ1wgtK8",
+              "title": "QUỶ NHẬP TRÀNG Phần 2 –Khi Người Chết Trở Lại, Cơn Ác Mộng Kinh Hoàng Bắt Đầu! | Phim Chiếu Rạp 2026",
+              "channel": "thichthivo",
+              "channelId": "UC-8zlqR7VZ_2tDDDQts-vnQ",
+              "subs": 1660,
+              "views": 32271,
+              "ageDays": 35.89039527777778,
+              "duration": 7594
+            },
+            {
+              "id": "AlTg-LDGMj4",
+              "title": "TRUYỆN MA : QUỶ NHẬP TRÀNG | KỂ TRUYỆN MA ĐÌNH SOẠN SỢ HÃI",
+              "channel": "TRUYỆN MC ĐÌNH SOẠN HAY",
+              "channelId": "UCZM_4B5RpLsmzRUuGCatDHA",
+              "subs": 67,
+              "views": 21434,
+              "ageDays": 637.5315526851851,
+              "duration": 4717
+            },
+            {
+              "id": "2PhbzqX_PEg",
+              "title": "QUỶ NHẬP TRÀNG - Truyện ma kinh dị Trần Thy diễn đọc",
+              "channel": "Xóm Truyện Ma",
+              "channelId": "UCT9lBJqLVqp7dy89vM61yVg",
+              "subs": 313000,
+              "views": 18753,
+              "ageDays": 6.531517962962963,
+              "duration": 7579
+            },
+            {
+              "id": "2zx2UF6yYtc",
+              "title": "TẬP 1841: QUỶ NHẬP TRÀNG LÀ CÓ THẬT | HÀN BẢO KỂ",
+              "channel": "Chuyện Ma Hàn Bảo Kể",
+              "channelId": "UCfD-88sEJSnKBLle_pmwM7w",
+              "subs": 147000,
+              "views": 17894,
+              "ageDays": 69.61490916666666,
+              "duration": 2901
+            },
+            {
+              "id": "2m1KMltVlIw",
+              "title": "TRUYỆN MA KINH DỊ MỚI | ĐÁM TANG QUỶ NHẬP TRÀNG || CHUYỆN MA ĐÌNH SOẠN KỂ HAY VÀ MỚI NHẤT 2026",
+              "channel": "Chuyện Ma Hay Nhất Việt Nam",
+              "channelId": "UCe_1_NJNm-1ZALX3REnNTYA",
+              "subs": 3440,
+              "views": 16847,
+              "ageDays": 183.63571935185186,
+              "duration": 4171
+            },
+            {
+              "id": "OwrdIXw1gMU",
+              "title": "Phim chiếu rạp hay nhất 2025 : Quỷ Nhập Tràng - Cut phần 1 ",
+              "channel": "Huỳnh Đức Garnet ",
+              "channelId": "UCKEIwJ4vV9GmMIuZQ_JzsEg",
+              "subs": 1620,
+              "views": 11476,
+              "ageDays": 33.581853611111114,
+              "duration": 1176
+            },
+            {
+              "id": "8Va_cVU8diY",
+              "title": "Truyện ma Đình Soạn mới nhất 2026：TUYỂN TẬP QUỶ NHẬP TRÀNG HAY NHẤT",
+              "channel": "Truyện Ma Đình Soạn",
+              "channelId": "UCTkITLJjzXf0eS072Nm1Ssg",
+              "subs": 5810,
+              "views": 11299,
+              "ageDays": 262.07309203703704,
+              "duration": 4022
+            },
+            {
+              "id": "U7BbwyrrAMo",
+              "title": "TRUYỆN MA KINH DỊ MỚI | QUỶ NHẬP TRÀNG CHẾT TRẺ || CHUYỆN MA ĐÌNH SOẠN KỂ HAY VÀ MỚI NHẤT 2026",
+              "channel": "Chuyện Ma Hay Nhất Việt Nam",
+              "channelId": "UCe_1_NJNm-1ZALX3REnNTYA",
+              "subs": 3440,
+              "views": 8231,
+              "ageDays": 176.98988601851852,
+              "duration": 3910
+            },
+            {
+              "id": "uv8n1h9C1yU",
+              "title": "CHUYỆN MA KINH DỊ MỚI | NGƯỜI CHẾT QUỶ NHẬP TRÀNG || Truyện Ma Đình Soạn Hay Và Sợ Nhất 2025",
+              "channel": "Chuyện Ma Hay Nhất Việt Nam",
+              "channelId": "UCe_1_NJNm-1ZALX3REnNTYA",
+              "subs": 3440,
+              "views": 8181,
+              "ageDays": 314.63571935185183,
+              "duration": 3075
+            },
+            {
+              "id": "6ODE-DrCsNs",
+              "title": "Quỷ nhập tràng 2025",
+              "channel": "Kenunused channel 1",
+              "channelId": "UC3SaaJGZ7rrEM3a2Qo-gb5w",
+              "subs": 4,
+              "views": 3943,
+              "ageDays": 11.967953148148148,
+              "duration": 7311
+            }
+          ]
+        }
+      ],
+      "metrics": {
+        "n": 25,
+        "medianViews": 76525,
+        "medianViewsPerDay": 408.51914189575416,
+        "recentStrong": 12,
+        "smallWins": 9,
+        "outlier": 2.9660852713178296,
+        "bigShare": 0,
+        "channels": 22,
+        "medianAgeDays": 176.98988601851852,
+        "shortsShare": 0.08,
+        "medianDurationMin": 51.25
+      },
+      "score": 85
+    },
+    {
+      "id": "ma-xo",
+      "name": "Ma xó",
+      "seeds": [
+        "ma xó"
+      ],
+      "suggestions": [
+        "ma xó",
+        "ma xó tập 1",
+        "ma xó phim",
+        "ma xó trailer",
+        "ma xó review",
+        "ma xó là gì",
+        "ma xó chú ba duy",
+        "ma xó review phim",
+        "ma xó ost",
+        "ma xó tây bắc"
+      ],
+      "queries": [
+        {
+          "q": "ma xó",
+          "metrics": {
+            "n": 25,
+            "medianViews": 168645,
+            "medianViewsPerDay": 1463.0977308421075,
+            "recentStrong": 19,
+            "smallWins": 7,
+            "outlier": 1.60971615720524,
+            "bigShare": 0.2,
+            "channels": 19,
+            "medianAgeDays": 157.6616380324074,
+            "shortsShare": 0.2,
+            "medianDurationMin": 9.966666666666667
+          },
+          "videos": [
+            {
+              "id": "rdL9N-JZEUE",
+              "title": "Ma là có thật",
+              "channel": "Hoàng đưa tin",
+              "channelId": "UC5cRWTK9a81kSq2WmkObCGg",
+              "subs": 1020000,
+              "views": 8156411,
+              "ageDays": 391.9126334027778,
+              "duration": 11
+            },
+            {
+              "id": "AsbGnHy3zh8",
+              "title": "Ngôi làng nuôi MA XÓ trong QUAN TÀI, thanh niên quay cận cảnh khiến ai cũng SỢ HÃI | Tin Việt Độc Lạ",
+              "channel": "Tin Việt Độc Lạ",
+              "channelId": "UCSN7HBUc-mATNEfbsFyHrAw",
+              "subs": 416000,
+              "views": 1846248,
+              "ageDays": 1104.6347283101852,
+              "duration": 125
+            },
+            {
+              "id": "BTo23ZCJu6E",
+              "title": "MA XÓ - MAIN TRAILER | KHỞI CHIẾU: 05.06.2026",
+              "channel": "CGV Cinemas Vietnam",
+              "channelId": "UCu9QjEfQFbO4-x5toCFACrA",
+              "subs": 784000,
+              "views": 717656,
+              "ageDays": 184.61469358796296,
+              "duration": 107
+            },
+            {
+              "id": "SlKF66rqc7M",
+              "title": "Phim Ma Miền Tây 2026 - CÚNG CƠM MA XÓ - Phim Ma Mới Hay Nhất 2026 - Phim Ma Việt Nam",
+              "channel": "Phim Việt AMC",
+              "channelId": "UCFRKDrZnQXE9KAjA9fc9XBQ",
+              "subs": 83500,
+              "views": 475768,
+              "ageDays": 145.61493664351852,
+              "duration": 2991
+            },
+            {
+              "id": "ZdzF7FJ1N10",
+              "title": "Review Phim Ma Xó: Sai Lầm Luyện Tà Thuật Trả Giá Bằng Mạng Sống Cả Gia Đình",
+              "channel": "Góc Thước Phim",
+              "channelId": "UCbYvc5AzlxqIaBALFNpoAjg",
+              "subs": 282,
+              "views": 369743,
+              "ageDays": 48.35442738425926,
+              "duration": 976
+            },
+            {
+              "id": "y9UmyNlC_g0",
+              "title": "Chuyến đi làm thuê trên bản - Ma xó Kỳ Truyện",
+              "channel": "Khuất mặt Kỳ Truyện",
+              "channelId": "UCYLno7MAM5OMNULbCcoyNjw",
+              "subs": 47300,
+              "views": 334021,
+              "ageDays": 69.50498293981481,
+              "duration": 725
+            },
+            {
+              "id": "s8RsSnkNoEE",
+              "title": "MA XÓ - TEASER TRAILER | DỰ KIẾN KHỞI CHIẾU: 05.06.2026",
+              "channel": "CGV Cinemas Vietnam",
+              "channelId": "UCu9QjEfQFbO4-x5toCFACrA",
+              "subs": 784000,
+              "views": 332446,
+              "ageDays": 211.90608247685185,
+              "duration": 78
+            },
+            {
+              "id": "dRTYaT31xhg",
+              "title": "Ma xó teaser #tinnguyen #haihuoc #shorts",
+              "channel": "Tín Nguyễn Official",
+              "channelId": "UCyNhkbys1EjIeRukSM79p0g",
+              "subs": 2850000,
+              "views": 318914,
+              "ageDays": 174.79148756944446,
+              "duration": 33
+            },
+            {
+              "id": "BWRzoUOnBSg",
+              "title": "Ma xó | Teaser #tinnguyen #maxo #teaser",
+              "channel": "Tín Nguyễn Official",
+              "channelId": "UCyNhkbys1EjIeRukSM79p0g",
+              "subs": 2850000,
+              "views": 306690,
+              "ageDays": 209.61689266203703,
+              "duration": 18
+            },
+            {
+              "id": "MOQ7jXSG0Us",
+              "title": "REVIEW PHIM MA XÓ | THỎA MÃN VỚI TRỌN BỘ NGUỒN GỐC & SỨC MẠNH MA XÓ !",
+              "channel": "W2W Movie",
+              "channelId": "UCRyS_3HKtXlV-M4KC5E6i6Q",
+              "subs": 638000,
+              "views": 293085,
+              "ageDays": 161.6772746064815,
+              "duration": 766
+            },
+            {
+              "id": "TwCyxBeXfJQ",
+              "title": "Dưa Leo review : Ma xó",
+              "channel": "Dưa Leo",
+              "channelId": "UCpdQX3whRd61cgzjBXISFRQ",
+              "subs": 1020000,
+              "views": 267296,
+              "ageDays": 159.90660331018518,
+              "duration": 729
+            },
+            {
+              "id": "GIcIfONZFIw",
+              "title": "GIẢI MÃ CÁC CHI TIẾT TRONG PHIM MA XÓ",
+              "channel": "W2W Movie",
+              "channelId": "UCRyS_3HKtXlV-M4KC5E6i6Q",
+              "subs": 638000,
+              "views": 180611,
+              "ageDays": 157.6616380324074,
+              "duration": 703
+            },
+            {
+              "id": "gDix-D9zLl4",
+              "title": "Series từ điển ma xó",
+              "channel": "Khen Phim",
+              "channelId": "UCDq7YVH2o070-B4iE9mOFbQ",
+              "subs": 26000,
+              "views": 168645,
+              "ageDays": 203.53056164351852,
+              "duration": 32
+            },
+            {
+              "id": "MOvI3giii48",
+              "title": "Tóm Tắt Phim ​⁠Ma Xó @Cimhorror",
+              "channel": "Cim Horror ",
+              "channelId": "UCmJ9uFeFLFc8pZtXBPjP8kA",
+              "subs": 1120,
+              "views": 135107,
+              "ageDays": 154.78017969907407,
+              "duration": 79
+            },
+            {
+              "id": "TK6GealHma4",
+              "title": "Đọc Truyện Ma: THẦY TÀ LUYỆN MA XÓ -  CẢI MỆNH Kéo Theo Lời Nguyền NGHIỆP BÁO Khôn Lường",
+              "channel": "HẺM Truyện Ma",
+              "channelId": "UCpnZwzQZ2TLyHBoE8CmLliA",
+              "subs": 1500000,
+              "views": 134828,
+              "ageDays": 771.520955162037,
+              "duration": 5448
+            },
+            {
+              "id": "r9IN1eCFRq8",
+              "title": "Best cut Ma Xó: Màn bẻ cong người đầy ám ảnh của Tín Nguyễn",
+              "channel": "Khen Phim",
+              "channelId": "UCDq7YVH2o070-B4iE9mOFbQ",
+              "subs": 26000,
+              "views": 101161,
+              "ageDays": 148.61468201388888,
+              "duration": 74
+            },
+            {
+              "id": "Dt8qXNyByv8",
+              "title": "Truyền Thuyết Dân Gian Về ' MA XÓ ' Đáng Sợ Nhất Việt Nam - Review Phim Kinh Dị",
+              "channel": "Linh Miu Review",
+              "channelId": "UC-mn9WZT-wFR6svWHUdCTUQ",
+              "subs": 14400,
+              "views": 100551,
+              "ageDays": 257.6563139583333,
+              "duration": 1334
+            },
+            {
+              "id": "SyfxM4rudlg",
+              "title": "MA XÓ - FIRST LOOK TRAILER | DỰ KIẾN KHỞI CHIẾU: 06.2026",
+              "channel": "CGV Cinemas Vietnam",
+              "channelId": "UCu9QjEfQFbO4-x5toCFACrA",
+              "subs": 784000,
+              "views": 95388,
+              "ageDays": 224.61447368055556,
+              "duration": 43
+            },
+            {
+              "id": "RGMRK9McX8o",
+              "title": "REVIEW CHI TIẾT PHIM MA XÓ | MA XÓ NƯỚC MÌNH VẤT VẢ !",
+              "channel": "W2W Horror",
+              "channelId": "UC8V39HPFu8JGmOW4GrSlKew",
+              "subs": 150000,
+              "views": 84569,
+              "ageDays": 155.9065107175926,
+              "duration": 598
+            },
+            {
+              "id": "tF5tOuHczuw",
+              "title": "Tao là mày, mày là tao! - Quỷ mượn xác [ MA XÓ] | Truyện ma Đình Soạn | Ngõ âm dương",
+              "channel": "Ngõ Âm Dương",
+              "channelId": "UCgVtK8nJqUXSxXHf6vYXH_A",
+              "subs": 783,
+              "views": 81354,
+              "ageDays": 49.573269976851854,
+              "duration": 5409
+            },
+            {
+              "id": "SQ_AgvGmvCw",
+              "title": "Ma Việt Nam đã bớt xà lơ, nhưng...(Review Ma Xó)",
+              "channel": "Kiểm Định Phim 9.0",
+              "channelId": "UClw-M92fmkx7c3q3KQSBBww",
+              "subs": 52200,
+              "views": 77099,
+              "ageDays": 151.9899482175926,
+              "duration": 552
+            },
+            {
+              "id": "gozOWvU9GrA",
+              "title": "Review Phim Ma Xó - Hồn Ma Đầu Tiên Của Việt Nam Đi Xuất Khẩu Lao Động Nhiều Nước Nhất",
+              "channel": "Linh Miu Review",
+              "channelId": "UC-mn9WZT-wFR6svWHUdCTUQ",
+              "subs": 14400,
+              "views": 71019,
+              "ageDays": 39.645839421296294,
+              "duration": 1106
+            },
+            {
+              "id": "uDPGmcCXW00",
+              "title": "Tuyệt Đối Đừng Rước Thứ Này Về Nhà Nếu Còn Muốn Giữ Mạng | HƠI HỒI HỘP REVIEW",
+              "channel": "HƠI HỒI HỘP REVIEW",
+              "channelId": "UCAu20j03gB6v1YORG-kxHXg",
+              "subs": 9160,
+              "views": 14745,
+              "ageDays": 19.69788803240741,
+              "duration": 1229
+            },
+            {
+              "id": "73STaxuV2ks",
+              "title": "PHIM MA XÓ - LYRICS VIDEO - OST TỘI LỖI CỦA CON",
+              "channel": "856 Pictures",
+              "channelId": "UCHHGCKbFbO9nlyjZQlh9nlw",
+              "subs": 22,
+              "views": 12746,
+              "ageDays": 155.43073525462964,
+              "duration": 169
+            },
+            {
+              "id": "ikoXG3ZlSOI",
+              "title": "TỤC NUÔI MA XÓ - Truyện Ma Việt Nam Rùng Rợn Thời Chiến",
+              "channel": "Nhật Ký Cõi Âm",
+              "channelId": "UCulH74z_T-IGuIlv_w92lCg",
+              "subs": 19300,
+              "views": 11391,
+              "ageDays": 9.53159173611111,
+              "duration": 4325
+            }
+          ]
+        }
+      ],
+      "metrics": {
+        "n": 25,
+        "medianViews": 168645,
+        "medianViewsPerDay": 1463.0977308421075,
+        "recentStrong": 19,
+        "smallWins": 7,
+        "outlier": 1.60971615720524,
+        "bigShare": 0.2,
+        "channels": 19,
+        "medianAgeDays": 157.6616380324074,
+        "shortsShare": 0.2,
+        "medianDurationMin": 9.966666666666667
+      },
+      "score": 83
+    },
+    {
+      "id": "kumanthong",
+      "name": "Nuôi kumanthong",
+      "seeds": [
+        "kumanthong"
+      ],
+      "suggestions": [
+        "kumanthong",
+        "kumanthong thailand",
+        "kumanthong ác quỷ dẫn đường",
+        "kumanthong nhật bản",
+        "kumanthong tiktok",
+        "kumanthong gỡ bùa cứu ân nhân",
+        "kumanthong 5in",
+        "kumanthong bằng giấy",
+        "kumanthong thailand phim",
+        "kumanthong dễ thương"
+      ],
+      "queries": [
+        {
+          "q": "kumanthong",
+          "metrics": {
+            "n": 25,
+            "medianViews": 181927,
+            "medianViewsPerDay": 553.9606287407704,
+            "recentStrong": 8,
+            "smallWins": 7,
+            "outlier": 1.7579775280898877,
+            "bigShare": 0.28,
+            "channels": 21,
+            "medianAgeDays": 639.6141741319444,
+            "shortsShare": 0.28,
+            "medianDurationMin": 2.533333333333333
+          },
+          "videos": [
+            {
+              "id": "o62ThONpwbY",
+              "title": "Nuôi búp bê KUMANTHONG, cô gái trẻ 'BỊ VONG NHẬP' ngay trên sóng livestream | Tin Nhanh 3 Phút",
+              "channel": "TIN NHANH 3 PHÚT",
+              "channelId": "UCZkUq9FCPbKpo6jzZdz3cZw",
+              "subs": 1760000,
+              "views": 1713463,
+              "ageDays": 639.6141741319444,
+              "duration": 530
+            },
+            {
+              "id": "kC0GqqfFZKk",
+              "title": "[Review Phim] Mang nhầm Kumanthong về nuôi như con ruột | Vong Nhi Cúp Bế (2025)",
+              "channel": "Cafiha Review",
+              "channelId": "UC10kQd3U7vLdZBjBJxyEAMg",
+              "subs": 237000,
+              "views": 1355539,
+              "ageDays": 329.9478083912037,
+              "duration": 1264
+            },
+            {
+              "id": "GMJMjwt9bZI",
+              "title": "Nhiều người nuôi Kumanthong vì sợ nên không dám bỏ | VTV24",
+              "channel": "VTV24",
+              "channelId": "UCabsTV34JwALXKGMqHpvUiA",
+              "subs": 7010000,
+              "views": 1268475,
+              "ageDays": 2792.528595428241,
+              "duration": 131
+            },
+            {
+              "id": "7aNufsw74Bc",
+              "title": "CHUYỆN MA CHÚ 3 DUY | TẬP 352: KUMANTHONG GỠ BÙA CỨU ÂN NHÂN",
+              "channel": "CHUYỆN MA CHÚ 3 DUY",
+              "channelId": "UCOoPlGpHO_HceMssbuIB8-w",
+              "subs": 1840000,
+              "views": 1068482,
+              "ageDays": 1054.817704224537,
+              "duration": 2727
+            },
+            {
+              "id": "BnkUbLxqV6E",
+              "title": "Cô Gái Thỉnh Kumanthong Chỉ Để Sát Hại Những Người Đã Hại Mình - Review Phim Ma - Thiên Thần Hộ Mệnh",
+              "channel": "Dos Review",
+              "channelId": "UCEq8Cyhv05ZhuxPUa49NpOA",
+              "subs": 9970,
+              "views": 985616,
+              "ageDays": 468.6045907986111,
+              "duration": 700
+            },
+            {
+              "id": "An2fFijdi58",
+              "title": "Làm sao để bỏ một Kuman Thong ? #shorts",
+              "channel": "Từ Điển Lịch Sử",
+              "channelId": "UCdgaollH1RP8LsyvUrsRKQw",
+              "subs": 120000,
+              "views": 910116,
+              "ageDays": 1612.0056208912038,
+              "duration": 26
+            },
+            {
+              "id": "kn5NV2_3wzw",
+              "title": "Nuôi búp bê 1 năm, phát hiện là KUMANTHONG - Chủ mừng rỡ chăm NHƯ CON khiến CĐM tái mặt | Tin Độc Lạ",
+              "channel": "Tin Việt Độc Lạ",
+              "channelId": "UCSN7HBUc-mATNEfbsFyHrAw",
+              "subs": 416000,
+              "views": 903823,
+              "ageDays": 696.9682250578704,
+              "duration": 152
+            },
+            {
+              "id": "GlUZfRC7mEo",
+              "title": "TRƯƠNG THỤ LÂM THÁCH THỨC NUÔI KUMANTHONG: DỊ ĐOAN HAY CÓ THẬT?",
+              "channel": "Trần Văn Xuân",
+              "channelId": "UCqjRmOifBgonV_VCIZ984fQ",
+              "subs": 33100,
+              "views": 685665,
+              "ageDays": 126.44960237268519,
+              "duration": 112
+            },
+            {
+              "id": "FkF8t2ANEK8",
+              "title": "Phát hiện 8 học sinh ở Lâm Đồng nuôi và thờ cúng 'BÚP BÊ KUMANTHONG' | Tin Nhanh Official",
+              "channel": "TIN NHANH OFFICIAL",
+              "channelId": "UCt2klw8USX9WRX5nCX9y4QA",
+              "subs": 1210000,
+              "views": 440430,
+              "ageDays": 416.59394265046296,
+              "duration": 101
+            },
+            {
+              "id": "3az3JM_wQMo",
+              "title": "Bảo bối à em thik bên nào =) #tamlinhthai #kumanthong",
+              "channel": "xuka_⁠_⁠_⁠_⁠_⁠_⁠_⁠_⁠_シ",
+              "channelId": "UCMhiAv-u5RWUGgmW8sKmfBA",
+              "subs": 1160,
+              "views": 364024,
+              "ageDays": 342.8885722800926,
+              "duration": 13
+            },
+            {
+              "id": "Dqiqi3dA23g",
+              "title": "Tập 77: BÚP BÊ KUMAN THONG - Bùa Quỷ Linh Nhi || Nguyễn Nguyễn || Chuyện có thật",
+              "channel": "Nguyễn Nguyễn - Chuyện Ma Có Thật",
+              "channelId": "UCJ9u5ypf1-qyU61KVH5Sb1Q",
+              "subs": 323000,
+              "views": 310817,
+              "ageDays": 2126.0315236689817,
+              "duration": 4309
+            },
+            {
+              "id": "uJDHLTJLZhM",
+              "title": "Cô gái 'NUÔI KUMANTHONG' trong nhà tận 71 con bị công an phát hiện",
+              "channel": "TIN 3 PHÚT",
+              "channelId": "UCqFTi1Xzf115w-z1NID0g7g",
+              "subs": 1690000,
+              "views": 302395,
+              "ageDays": 2045.9899148726852,
+              "duration": 81
+            },
+            {
+              "id": "TifFba1t9TE",
+              "title": "Mang BÚP BÊ KUMANTHONG đi học, nữ sinh khiến DÂN TÌNH DẬY SÓNG vì chuyện tâm linh | Tin Nhanh 3 Phút",
+              "channel": "TIN NHANH 3 PHÚT",
+              "channelId": "UCZkUq9FCPbKpo6jzZdz3cZw",
+              "subs": 1760000,
+              "views": 181927,
+              "ageDays": 789.6661070023148,
+              "duration": 134
+            },
+            {
+              "id": "Jo6d9PyHrHg",
+              "title": "KUMANTHONG | TẬP 1/3 | Truyện ma tâm linh dân gian hay | Nguyễn Huy | TG Thụy Du",
+              "channel": "Đất Đồng Radio - Truyện ma Nguyễn Huy",
+              "channelId": "UClZp4zxzAYD2cstZPK2jjvA",
+              "subs": 975000,
+              "views": 173800,
+              "ageDays": 2042.8960838541666,
+              "duration": 4318
+            },
+            {
+              "id": "eXv80tXefCo",
+              "title": "Cô chủ shop đem đi cầm búp bê Kumanthong, ba hôm sau nó tự ngồi chờ | Tập 1 | Tiệm cầm đồ cuối hẻm",
+              "channel": "Bách Quỷ Dân Gian",
+              "channelId": "UCOxco5RGQJNrBCFVtD8kOKg",
+              "subs": 13200,
+              "views": 152502,
+              "ageDays": 15.690019039351851,
+              "duration": 1607
+            },
+            {
+              "id": "VNjcULxoth8",
+              "title": "kumanthong 22in,#youtubeshorts #capcut #kuman",
+              "channel": "Kem sửa",
+              "channelId": "UCFNRZBYeq2mKuVukBpychhw",
+              "subs": 355,
+              "views": 130707,
+              "ageDays": 331.55764635416665,
+              "duration": 10
+            },
+            {
+              "id": "AYwqCgIDreM",
+              "title": "PHÁT HIỆN CON GÁI NUÔI KUMANTHONG VÀ BÙA ĐEN TRONG TỬ QUẦN BÁO",
+              "channel": "TNEWS.24H",
+              "channelId": "UCC436BYW_sbolGNCyV1WTKQ",
+              "subs": 4070,
+              "views": 120592,
+              "ageDays": 684.5140468171296,
+              "duration": 51
+            },
+            {
+              "id": "7z5BoEsZV_U",
+              "title": "Truyện Ma: KUMANTHONG LẤY MẠNG  - NHẶT ĐỒ MA Về Nhà Thờ Cúng MC Đình Soạn diễn đọc rợn",
+              "channel": "Truyện Đình Soạn",
+              "channelId": "UCreRFNywHGrkRvixVkc_gUQ",
+              "subs": 740000,
+              "views": 114754,
+              "ageDays": 771.5730514467592,
+              "duration": 3671
+            },
+            {
+              "id": "k-k4DJaxdMQ",
+              "title": "Bùa Kumanthong Trong Phòng Trọ: Búp Bê Đòi Bú Lúc 2 Giờ | Đình Soạn kể",
+              "channel": "Truyện Đình Soạn",
+              "channelId": "UCreRFNywHGrkRvixVkc_gUQ",
+              "subs": 740000,
+              "views": 62974,
+              "ageDays": 125.57328292824074,
+              "duration": 3983
+            },
+            {
+              "id": "gWOd9hAPnT4",
+              "title": "Thâm nhập cơ sở tàng trữ  búp bê ma Kumanthong | VTC14",
+              "channel": "KÊNH VTC14",
+              "channelId": "UCinkijG72G87sn-mtaFJTbA",
+              "subs": 3420000,
+              "views": 52456,
+              "ageDays": 2061.0485144097224,
+              "duration": 649
+            },
+            {
+              "id": "_YJQ3_QfPXw",
+              "title": "TRUYỆN MA | BÚP BÊ KUMANTHONG  - Chuyện Ma Kinh Dị Sự Thật Về Bùa Ngải Thái Lan",
+              "channel": "ĐÓM Radio",
+              "channelId": "UCLxcT5DNgKZCIkAn6sOZJ7g",
+              "subs": 17800,
+              "views": 31292,
+              "ageDays": 1221.5732482060184,
+              "duration": 4027
+            },
+            {
+              "id": "CdoljwHdO7k",
+              "title": "@thien_oii  #kumanthong #xh #kuman #cute",
+              "channel": "meo?",
+              "channelId": "UClHRaViOjnz4t2SucoqaXFQ",
+              "subs": 407,
+              "views": 31217,
+              "ageDays": 11.977935706018519,
+              "duration": 14
+            },
+            {
+              "id": "ktOzwZf34Yc",
+              "title": "NỖI ÁM ẢNH MANG TÊN KUMANTHONG",
+              "channel": "Chú 3 Duy Soi Án",
+              "channelId": "UCVECVRgCyheYN1hwWP7ZBow",
+              "subs": 30600,
+              "views": 21585,
+              "ageDays": 27.677322280092593,
+              "duration": 1018
+            },
+            {
+              "id": "OBA-sWhh6Uk",
+              "title": "kuman tiếp nhé 💓 #capcup #kumanthong #xuhuongyoutube",
+              "channel": "Kem sửa",
+              "channelId": "UCFNRZBYeq2mKuVukBpychhw",
+              "subs": 355,
+              "views": 12893,
+              "ageDays": 40.80030839120371,
+              "duration": 13
+            },
+            {
+              "id": "xW7h3OTDcD8",
+              "title": "cre@namichanh04 #kumanthong #cute #kumanprai #xh #baby",
+              "channel": "meo?",
+              "channelId": "UClHRaViOjnz4t2SucoqaXFQ",
+              "subs": 407,
+              "views": 9224,
+              "ageDays": 16.65100283564815,
+              "duration": 20
+            }
+          ]
+        }
+      ],
+      "metrics": {
+        "n": 25,
+        "medianViews": 181927,
+        "medianViewsPerDay": 553.9606287407704,
+        "recentStrong": 8,
+        "smallWins": 7,
+        "outlier": 1.7579775280898877,
+        "bigShare": 0.28,
+        "channels": 21,
+        "medianAgeDays": 639.6141741319444,
+        "shortsShare": 0.28,
+        "medianDurationMin": 2.533333333333333
+      },
+      "score": 77
+    },
+    {
+      "id": "lo-ban",
+      "name": "Bùa Lỗ Ban",
+      "seeds": [
+        "bùa lỗ ban"
+      ],
+      "suggestions": [
+        "bùa lỗ ban",
+        "bùa lỗ ban trấn yểm diệt môn",
+        "bùa lỗ ban là gì",
+        "bùa lỗ ban sát",
+        "bùa lỗ ban tập 1",
+        "bùa lỗ ban đình soạn",
+        "bùa lỗ ban thực hư thiện ác",
+        "bùa lỗ ban xây nhà",
+        "bùa lỗ ban tập 2",
+        "bùa lỗ ban nguyễn huy"
+      ],
+      "queries": [
+        {
+          "q": "bùa lỗ ban",
+          "metrics": {
+            "n": 25,
+            "medianViews": 155015,
+            "medianViewsPerDay": 349.72096564084626,
+            "recentStrong": 10,
+            "smallWins": 6,
+            "outlier": 1.5185813148788927,
+            "bigShare": 0.04,
+            "channels": 20,
+            "medianAgeDays": 459.57325875,
+            "shortsShare": 0.04,
+            "medianDurationMin": 62.483333333333334
+          },
+          "videos": [
+            {
+              "id": "QJTKS63_3yk",
+              "title": "CHUYỆN MA CHÚ 3 DUY | TẬP 364: BÙA THÁI ĐẤU BÙA LỖ BAN",
+              "channel": "CHUYỆN MA CHÚ 3 DUY",
+              "channelId": "UCOoPlGpHO_HceMssbuIB8-w",
+              "subs": 1840000,
+              "views": 1873605,
+              "ageDays": 1021.8212101388889,
+              "duration": 3424
+            },
+            {
+              "id": "rsujmCQ8wKw",
+              "title": "TÓM TẮT CUỘC ĐỜI LỖ BAN",
+              "channel": "SAY SỬ",
+              "channelId": "UCR08_UB9O6o-EJ9OCr2P3nQ",
+              "subs": 56000,
+              "views": 1157136,
+              "ageDays": 43.666707824074074,
+              "duration": 2279
+            },
+            {
+              "id": "coGzNnnPWEA",
+              "title": "BÙA LỖ BAN - Thực Hư Thiện Ác | Truyện tâm linh Nam Bộ | Nguyễn Huy",
+              "channel": "Đất Linh Radio",
+              "channelId": "UClNgiM5phXLHyI3FREPIpZA",
+              "subs": 385000,
+              "views": 766322,
+              "ageDays": 2395.8856893055554,
+              "duration": 4398
+            },
+            {
+              "id": "gEf-rOlqPPk",
+              "title": "[SIÊU HAY] Bùa Lỗ Ban - Truyện Ma Có Thật Mới Về Bùa Ngải Đình Soạn Kể",
+              "channel": "Truyện Đình Soạn",
+              "channelId": "UCreRFNywHGrkRvixVkc_gUQ",
+              "subs": 740000,
+              "views": 654828,
+              "ageDays": 2537.499983287037,
+              "duration": 3749
+            },
+            {
+              "id": "xS4lEGgdVCQ",
+              "title": "Ác Giả Ác Báo - Bùa Lỗ Ban Kỳ Truyện",
+              "channel": "Khuất mặt Kỳ Truyện",
+              "channelId": "UCYLno7MAM5OMNULbCcoyNjw",
+              "subs": 47300,
+              "views": 492495,
+              "ageDays": 51.501580509259256,
+              "duration": 2055
+            },
+            {
+              "id": "bJGb4qY64Ak",
+              "title": "# P2- BÙA LỖ BAN - Thực Hư Thiện Ác | Truyện tâm linh Nam Bộ | Nguyễn Huy",
+              "channel": "Đất Linh Radio",
+              "channelId": "UClNgiM5phXLHyI3FREPIpZA",
+              "subs": 385000,
+              "views": 447874,
+              "ageDays": 2391.5106661574073,
+              "duration": 4426
+            },
+            {
+              "id": "fUVsRy0Ozbg",
+              "title": "# KẾT - BÙA LỖ BAN - Thực Hư Thiện Ác | Truyện tâm linh Nam Bộ | Nguyễn Huy",
+              "channel": "Đất Linh Radio",
+              "channelId": "UClNgiM5phXLHyI3FREPIpZA",
+              "subs": 385000,
+              "views": 385977,
+              "ageDays": 2386.7809902314816,
+              "duration": 5157
+            },
+            {
+              "id": "5FASPEz9-3k",
+              "title": "[Tập 2] Bùa Lỗ Ban - Truyện Ma Có Thật Mới Về Bùa Ngải Đình Soạn Kể",
+              "channel": "Truyện Đình Soạn",
+              "channelId": "UCreRFNywHGrkRvixVkc_gUQ",
+              "subs": 740000,
+              "views": 361273,
+              "ageDays": 2536.4698906944445,
+              "duration": 4296
+            },
+            {
+              "id": "e0lhmX8f3Hg",
+              "title": "[Tập 4] Bùa Lỗ Ban - Truyện Ma Có Thật Mới Về Bùa Ngải Đình Soạn Kể",
+              "channel": "Truyện Đình Soạn",
+              "channelId": "UCreRFNywHGrkRvixVkc_gUQ",
+              "subs": 740000,
+              "views": 329917,
+              "ageDays": 2534.531534212963,
+              "duration": 4145
+            },
+            {
+              "id": "KBI_1xIbMcE",
+              "title": "Loại BÙA đáng sợ nhất Trung Hoa - Bùa Lỗ Ban Sức Mạnh Huyền Bí",
+              "channel": "Kể chuyện - Radio Suy Ngẫm",
+              "channelId": "UCLuF3W54sUcNqdPU1ohwi8g",
+              "subs": 11100,
+              "views": 292222,
+              "ageDays": 660.8982240277778,
+              "duration": 973
+            },
+            {
+              "id": "9fxs8_JBDgs",
+              "title": "Ông Út Kể Chuyện Ma\"Học Bùa Lỗ Ban Bất Ma Cả Xóm Tá Hỏa",
+              "channel": "Lang Thang Chuyện Lạ",
+              "channelId": "UCNpBybKWjtQI0lpAwmcVMxw",
+              "subs": 34400,
+              "views": 176382,
+              "ageDays": 553.634983287037,
+              "duration": 6509
+            },
+            {
+              "id": "aM2snJpi8oM",
+              "title": "Truyện Ma : Thầy Minh Giải Bùa Lỗ Ban Diệt Qủy I Truyện Ma Thầy pháp giải bùa I Mc Đình Soạn kể Sợ",
+              "channel": "Mc Đình Soạn Official",
+              "channelId": "UCpLchjRTONRBG8kpLqnnhYQ",
+              "subs": 469000,
+              "views": 158278,
+              "ageDays": 452.58367541666667,
+              "duration": 4441
+            },
+            {
+              "id": "kB6ZkdVWlVY",
+              "title": "Người Kể Chuyện: BÙA LỖ BAN SÁT - Khi Lòng Tham Gặp Ác Nghiệp | Truyện Tâm Linh Miền Tây",
+              "channel": "Người Kể Chuyện Radio",
+              "channelId": "UCfaMF5JbAWkb8GwGUBb2Mkg",
+              "subs": 2040,
+              "views": 155015,
+              "ageDays": 67.55208976851851,
+              "duration": 5499
+            },
+            {
+              "id": "OXF1ZN93ECs",
+              "title": "BÍ ẨN Bùa Lỗ Ban: Lời Nguyền Đáng Sợ Của Thợ Mộc Hay Nghệ Thuật Đòi Nợ Xưa?",
+              "channel": "GÓC MÊ SỬ",
+              "channelId": "UC856p_N1qZUwyoKI-aDV3lQ",
+              "subs": 896,
+              "views": 147550,
+              "ageDays": 214.6563374537037,
+              "duration": 1501
+            },
+            {
+              "id": "nkouS_uugAs",
+              "title": "Chuyện Ma: Bí Ẩn Bùa Lỗ Ban – Thợ Xây Yểm Bùa Biến Nhà Thành Mộ | Cô Bé Hà Nội",
+              "channel": "Cô Bé Hà Nội ",
+              "channelId": "UCf_ThrhqhRmQpiicVaYOzDA",
+              "subs": 86700,
+              "views": 131661,
+              "ageDays": 315.90659208333335,
+              "duration": 2720
+            },
+            {
+              "id": "-6tqYr1BBd4",
+              "title": "Thợ mộc ếm nhà vị bì quỵt tiền - Bùa lỗ ban kỳ truyện",
+              "channel": "Bách Quỷ Dân Gian",
+              "channelId": "UCOxco5RGQJNrBCFVtD8kOKg",
+              "subs": 13200,
+              "views": 81056,
+              "ageDays": 29.660342083333333,
+              "duration": 1712
+            },
+            {
+              "id": "_FwCsTphTds",
+              "title": "Bùa Lỗ Ban là gì? Vì sao người Trung Quốc rất sợ loại bùa chú này?",
+              "channel": "Sử Ký Kiến Thức",
+              "channelId": "UCyoNm9-OT9eoP2dKwsgEsOg",
+              "subs": 79900,
+              "views": 66852,
+              "ageDays": 799.95138375,
+              "duration": 419
+            },
+            {
+              "id": "L322kmT_rp8",
+              "title": "NGẢI ĐỘC BÙA LỖ BAN - Lời nguyền bí ẩn tại Cai Lậy | Truyện ma Lê Huy An",
+              "channel": "Truyện ma Lê Huy An",
+              "channelId": "UCITvIHOspiWXUcnJ2sZrS0A",
+              "subs": 120000,
+              "views": 52662,
+              "ageDays": 360.90659208333335,
+              "duration": 4399
+            },
+            {
+              "id": "8y0Wy4tvfGA",
+              "title": "BÙA LỖ BAN | Truyện ma Lê Huy An | Lời Nguyền Đoạt M.ạng Cháu Đích Tôn",
+              "channel": "Truyện ma Lê Huy An",
+              "channelId": "UCITvIHOspiWXUcnJ2sZrS0A",
+              "subs": 120000,
+              "views": 48111,
+              "ageDays": 459.57325875,
+              "duration": 3863
+            },
+            {
+              "id": "Z_k-5-mAz0Y",
+              "title": "GÃ THỢ XÂY VÀ BÙA LỖ BAN :Bí mật trấn yểm nền móng và cái kết phản chủ rợn tóc gáy!",
+              "channel": "Nghiệp Quả Nhân Gian",
+              "channelId": "UCHxyi678L_aQFl2xfR22n7A",
+              "subs": 1260,
+              "views": 47577,
+              "ageDays": 37.53160365740741,
+              "duration": 6911
+            },
+            {
+              "id": "XorqaENJJx8",
+              "title": "Bùa lỗ ban - Truyện kinh dị đêm khuya || Audio full",
+              "channel": "Tần Số lúc 03:00",
+              "channelId": "UCjkB9yb8Bjw6UsLdxWBosag",
+              "subs": 626,
+              "views": 45401,
+              "ageDays": 115.05224023148148,
+              "duration": 2822
+            },
+            {
+              "id": "yUMzsrytflc",
+              "title": "KINH DỊ BÙA LỖ BAN SÁT CHỦ - Chuyện tâm linh Thy kể",
+              "channel": "Xóm Ma",
+              "channelId": "UCk-HxLHDPIL3bXabdGgqNAg",
+              "subs": 106000,
+              "views": 30589,
+              "ageDays": 11.594068935185184,
+              "duration": 3143
+            },
+            {
+              "id": "6HumqMClync",
+              "title": "BÙA LỖ BAN của Thiên Hùng, diễn đọc Nam Phong & Phượng Dung",
+              "channel": "HẢI ĐỖ",
+              "channelId": "UCEikwkgG--N7TOjPNz-IVDg",
+              "subs": 8710,
+              "views": 28341,
+              "ageDays": 1066.9779693981482,
+              "duration": 13203
+            },
+            {
+              "id": "h3idFPJrVEA",
+              "title": "Bùa Lỗ Ban là gì? #shorts",
+              "channel": "Từ Điển Lịch Sử",
+              "channelId": "UCdgaollH1RP8LsyvUrsRKQw",
+              "subs": 120000,
+              "views": 26106,
+              "ageDays": 1567.0195203240742,
+              "duration": 54
+            },
+            {
+              "id": "Q8ym8tEU6GQ",
+              "title": "Bùa Lỗ Ban Chiếc Thuyền Trên Xà Nhà",
+              "channel": "Dạ Hành Dị Tạp",
+              "channelId": "UCZKGCIS9IfnnJ8r2Ril1Dag",
+              "subs": 394,
+              "views": 4918,
+              "ageDays": 2.807622175925926,
+              "duration": 1820
+            }
+          ]
+        }
+      ],
+      "metrics": {
+        "n": 25,
+        "medianViews": 155015,
+        "medianViewsPerDay": 349.72096564084626,
+        "recentStrong": 10,
+        "smallWins": 6,
+        "outlier": 1.5185813148788927,
+        "bigShare": 0.04,
+        "channels": 20,
+        "medianAgeDays": 459.57325875,
+        "shortsShare": 0.04,
+        "medianDurationMin": 62.483333333333334
+      },
+      "score": 74
+    },
+    {
+      "id": "co-hon",
+      "name": "Tháng cô hồn",
+      "seeds": [
+        "tháng cô hồn"
+      ],
+      "suggestions": [
+        "tháng cô hồn",
+        "tháng cô hồn không nên làm gì",
+        "tháng cô hồn tháng 7",
+        "tháng cô hồn 2026",
+        "tháng cô hồn kiêng gì",
+        "tháng cô hồn gãy tv",
+        "tháng cô hồn là tháng mấy",
+        "tháng cô hồn có ma",
+        "tháng cô hồn có nên cắt tóc không",
+        "tháng cô hồn nên kiêng gì"
+      ],
+      "queries": [
+        {
+          "q": "tháng cô hồn",
+          "metrics": {
+            "n": 25,
+            "medianViews": 309978,
+            "medianViewsPerDay": 1743.4037795618535,
+            "recentStrong": 9,
+            "smallWins": 2,
+            "outlier": 0.7905558475689882,
+            "bigShare": 0.24,
+            "channels": 24,
+            "medianAgeDays": 422.90658605324074,
+            "shortsShare": 0.2,
+            "medianDurationMin": 14.266666666666667
+          },
+          "videos": [
+            {
+              "id": "wiga9mmlN4U",
+              "title": "Theng | Cười Xĩu Với \"CÔ HỒN XUI XẺO\" Và \"GẶP PHẢI THẰNG LIỀU\" | Hài Ngắn Siêu Hay",
+              "channel": "Theng",
+              "channelId": "UCQ3lvanwwQ_tE_MgT1SMg2g",
+              "subs": 2230000,
+              "views": 6395226,
+              "ageDays": 815.6559379050926,
+              "duration": 644
+            },
+            {
+              "id": "UVpE0c3COSw",
+              "title": "Đi chơi vào ban đêm 'THÁNG CÔ HỒN', bé gái bị VONG LẠ NHẬP rồi theo về đến nhà | Tin Nhanh Official",
+              "channel": "TIN NHANH OFFICIAL",
+              "channelId": "UCt2klw8USX9WRX5nCX9y4QA",
+              "subs": 1210000,
+              "views": 4290489,
+              "ageDays": 807.8557990162037,
+              "duration": 348
+            },
+            {
+              "id": "6Aw9cfhDPG8",
+              "title": "Tổng Hợp Những Clip Hài Hước “ Tháng Cô Hồn Bất Ổn “ và “ Gia Đình Ác Quỷ Free F “ | Nhựt Đẩy",
+              "channel": "Nhựt Đẩy",
+              "channelId": "UC2xuCj3EWaRumIHLtFZsDTA",
+              "subs": 269000,
+              "views": 1532371,
+              "ageDays": 430.94055596064817,
+              "duration": 692
+            },
+            {
+              "id": "WcC5r_oW37E",
+              "title": "Sự Kiện Có Thật, Tết \"CÔ HỒN\" | Trưởng Thôn Review Phim",
+              "channel": "Trưởng Thôn Review",
+              "channelId": "UCkfDvuBsadkiFe9X6KeIJkA",
+              "subs": 218000,
+              "views": 1529206,
+              "ageDays": 818.9897689236111,
+              "duration": 899
+            },
+            {
+              "id": "3qw1ieueOMw",
+              "title": "Tháng 7 âm lịch, gia đình đang ngồi ăn thì thấy hiện tượng lạ. #Shorts",
+              "channel": "Tạp Hoá Người Lười",
+              "channelId": "UCG8ZcEtWAcsYY2jrKuNayUw",
+              "subs": 897000,
+              "views": 1496939,
+              "ageDays": 828.5732990162037,
+              "duration": 23
+            },
+            {
+              "id": "3cRQpmkzAmQ",
+              "title": "THÁNG CÔ HỒN | Hai Anh Em Phần 624 | Tình Huống Hài Hước",
+              "channel": "GÃY MEDIA",
+              "channelId": "UCWyvaYis1Cp_C4CYDKZg7CQ",
+              "subs": 956000,
+              "views": 1217604,
+              "ageDays": 481.65655133101853,
+              "duration": 1055
+            },
+            {
+              "id": "7-Y8i803hCE",
+              "title": "Tháng Cô Hồn Kinh Dị Của Bình Tubi #vitamintote #phd",
+              "channel": "Vitamin TỒ TỀ",
+              "channelId": "UCYk25UusmcgV72ej5dNGY1Q",
+              "subs": 99800,
+              "views": 1164815,
+              "ageDays": 89.69827586805556,
+              "duration": 19
+            },
+            {
+              "id": "AEeJ-39Qrlg",
+              "title": "Tháng cô hồn #phimhay #cuocdoitoi #giảitrí #giadinh",
+              "channel": "Phim ngắn gia đình",
+              "channelId": "UCchfIPeSgh3nG4glfHz4SHw",
+              "subs": 3120,
+              "views": 690639,
+              "ageDays": 82.91390086805555,
+              "duration": 11
+            },
+            {
+              "id": "xNYgW5CxaVw",
+              "title": "Đừng Làm Những Điều Kiêng Kị Ở Tháng Cô Hồn - Cái Kết Khiến Cả Team Phải Hối Hận !!",
+              "channel": "Anh Tóc Xoăn",
+              "channelId": "UCsSO5nG5LSI-GxAIXWUaAoA",
+              "subs": 761000,
+              "views": 601613,
+              "ageDays": 81.6915629050926,
+              "duration": 936
+            },
+            {
+              "id": "v2ZDn-Xm5Ts",
+              "title": "[CỰC HAY] Tháng Cô Hồn Đáng Sợ - Truyện Ma Có Thật Về Tháng 7 Mc Đình Soạn Kể Rợn",
+              "channel": "Truyện Đình Soạn",
+              "channelId": "UCreRFNywHGrkRvixVkc_gUQ",
+              "subs": 740000,
+              "views": 435495,
+              "ageDays": 2270.5627897569443,
+              "duration": 3792
+            },
+            {
+              "id": "ILw_qf0fdkY",
+              "title": "Điều cấm kị trong tháng cô hồn #phongthuy #tuvi #giadinh #xuhuong #cuocsong #thang7",
+              "channel": "AD Long Vũ",
+              "channelId": "UC0FCoVj61SWkVRFzVlFSZpg",
+              "subs": 16600,
+              "views": 323243,
+              "ageDays": 828.4005791087963,
+              "duration": 61
+            },
+            {
+              "id": "pZCwIdf0Fvk",
+              "title": "THÁNG CÔ HỒN LẠI ĐẾN | Đại Học Du Ký - Phần 565 | Tình Huống Hài Hước Gãy TV",
+              "channel": "GÃY TV",
+              "channelId": "UCJJlqmwyxw3OFlIYnVk-Ibg",
+              "subs": 393000,
+              "views": 312911,
+              "ageDays": 161.61487309027777,
+              "duration": 1503
+            },
+            {
+              "id": "brCB9_Y1mSA",
+              "title": "TÔI MỞ NHÀ NGHỈ NGAY THÁNG CÔ HỒN !! | Ghost Month: Motel 49",
+              "channel": "Hat Snow Player",
+              "channelId": "UCN_Zhu6FImgfqKeHUBlZcVg",
+              "subs": 2260000,
+              "views": 309978,
+              "ageDays": 24.463680960648148,
+              "duration": 5415
+            },
+            {
+              "id": "i-W6Yao-eg8",
+              "title": "Top Những Loại MA Dễ Gặp Nhất Trong Tháng 7 Cô Hồn!",
+              "channel": "NoSleep-VN",
+              "channelId": "UC6UIrlsF6_Bk--eLxKjYJrw",
+              "subs": 123000,
+              "views": 306063,
+              "ageDays": 78.61454901620371,
+              "duration": 1422
+            },
+            {
+              "id": "yik1SJRpPxc",
+              "title": "Tháng Cô Hồn Tuyệt Đối Kiêng Kỵ Những Điều Này - Ai Cũng Phải Biết",
+              "channel": "Radio Suy Ngẫm",
+              "channelId": "UCFpsN9NV8eH71B95L29UEOQ",
+              "subs": 260000,
+              "views": 272471,
+              "ageDays": 1183.614421701389,
+              "duration": 856
+            },
+            {
+              "id": "9ecOSdOlN-4",
+              "title": "🔥 Vì Sao Tháng Cô Hồn Lại Kiêng Những Điều Này và 7 Bí Ẩn Ly Kỳ Mà Bạn Chưa Biết| Kính Lúp TV",
+              "channel": "KÍNH LÚP TV",
+              "channelId": "UCfz7n22Ubj47ugJ5PgJ19CQ",
+              "subs": 2330000,
+              "views": 240835,
+              "ageDays": 439.69814855324074,
+              "duration": 1249
+            },
+            {
+              "id": "zNQqtEWyyhM",
+              "title": "Tháng CÔ HỒN tuyệt đối KIÊNG KỴ những việc này để tránh xui xẻo | VTC16",
+              "channel": "KÊNH VTC16",
+              "channelId": "UCZnhEIF8a5Uv4GMPwT6KafQ",
+              "subs": 1910000,
+              "views": 188340,
+              "ageDays": 1567.7165860532407,
+              "duration": 502
+            },
+            {
+              "id": "DM8i_YOOiOI",
+              "title": "THÁNG ‘CÔ HỒN’ CÓ GÌ PHẢI KIÊNG KỴ?",
+              "channel": "BLV Anh Quân Discovery",
+              "channelId": "UCvckir3Kq2WThY3k_34ZGNw",
+              "subs": 672000,
+              "views": 163024,
+              "ageDays": 1184.6361346643519,
+              "duration": 498
+            },
+            {
+              "id": "lP6_KTxiZ_U",
+              "title": "Tháng cô hồn gặp chuyện tâm linh #shorts",
+              "channel": "Tiểu Thạch Review",
+              "channelId": "UCTdNb1mXGKqxmzxC9VUR70w",
+              "subs": 816000,
+              "views": 152748,
+              "ageDays": 87.61481521990741,
+              "duration": 17
+            },
+            {
+              "id": "AnoMfUbV5Aw",
+              "title": "Truyện Ma Đình Soạn Mới: ĐÁM MA THÁNG CÔ HỒN – Bà Nội Hiện Hồn Gọi Cháu Vào Quan Tài",
+              "channel": "Truyện Đình Soạn",
+              "channelId": "UCreRFNywHGrkRvixVkc_gUQ",
+              "subs": 740000,
+              "views": 78426,
+              "ageDays": 422.90658605324074,
+              "duration": 3865
+            },
+            {
+              "id": "fvos4K2hTB4",
+              "title": "Ngày mai mồng 1/7: Bắt đầu tháng Cô Hồn",
+              "channel": "Điểm Tin New24h",
+              "channelId": "UCZd3jN1izbKFfl3Ey8dUC2A",
+              "subs": 390000,
+              "views": 65170,
+              "ageDays": 92.48413234953703,
+              "duration": 37
+            },
+            {
+              "id": "bkwjpr1oLk4",
+              "title": "THÁNG CÔ HỒN KHI RA ĐƯỜNG KIÊNG KỴ 3 ĐIỀU NÀY NÊN NGHE NGAY KẺO RƯỚC HỌA VÀO THÂN  ( cực hay )",
+              "channel": "TT. Thích Trúc Thái Minh",
+              "channelId": "UCrMDHvQnAcVW7YDDXjKugVA",
+              "subs": 502000,
+              "views": 47412,
+              "ageDays": 93.61460688657408,
+              "duration": 3845
+            },
+            {
+              "id": "rudonDK5cus",
+              "title": "Những điều kiêng kỵ trong tháng cô hồn năm 2026",
+              "channel": "Báo Tiền Phong News",
+              "channelId": "UCotkNLf_Y3jfbLWuSFUCSBQ",
+              "subs": 1180000,
+              "views": 10135,
+              "ageDays": 91.94759299768519,
+              "duration": 63
+            },
+            {
+              "id": "Oxp9sHviuio",
+              "title": "THÁNG 7 ÂM LỊCH THÁNG CÔ HỒN VÀ SỰ THẬT ÍT AI BIẾT ĐẾN | Thầy Thích Đạo Thịnh",
+              "channel": "Bài Giảng Hay",
+              "channelId": "UCXIf7YH5mMp4ROfrztf0k3w",
+              "subs": 183000,
+              "views": 7858,
+              "ageDays": 93.66663234953704,
+              "duration": 3852
+            },
+            {
+              "id": "9JnTZM6tkf0",
+              "title": "Tháng 7 Âm Lịch - THÁNG CÔ HỒN Và Những Sự Thật Rất Ít Người Biết | TT. Thích Đạo Thịnh",
+              "channel": "Thuyết Pháp Thích Đạo Thịnh",
+              "channelId": "UCbuPJNY3d0neS3l8C8EBguA",
+              "subs": 125000,
+              "views": 3225,
+              "ageDays": 92.61497725694444,
+              "duration": 4432
+            }
+          ]
+        }
+      ],
+      "metrics": {
+        "n": 25,
+        "medianViews": 309978,
+        "medianViewsPerDay": 1743.4037795618535,
+        "recentStrong": 9,
+        "smallWins": 2,
+        "outlier": 0.7905558475689882,
+        "bigShare": 0.24,
+        "channels": 24,
+        "medianAgeDays": 422.90658605324074,
+        "shortsShare": 0.2,
+        "medianDurationMin": 14.266666666666667
+      },
+      "score": 69
+    },
+    {
+      "id": "than-trung",
+      "name": "Thần trùng",
+      "seeds": [
+        "thần trùng"
+      ],
+      "suggestions": [
+        "thần trùng",
+        "thần trùng full game",
+        "thần trùng dũng ct",
+        "thần trùng 2",
+        "thần trùng độ mixi",
+        "thần trùng game",
+        "thần trùng là gì",
+        "thần trùng good ending",
+        "thần trùng hat snow",
+        "thần trùng trailer"
+      ],
+      "queries": [
+        {
+          "q": "thần trùng",
+          "metrics": {
+            "n": 25,
+            "medianViews": 437796,
+            "medianViewsPerDay": 723.2560014833102,
+            "recentStrong": 7,
+            "smallWins": 2,
+            "outlier": 0.9675831168831169,
+            "bigShare": 0.4,
+            "channels": 22,
+            "medianAgeDays": 1516.6357994791667,
+            "shortsShare": 0.04,
+            "medianDurationMin": 58.81666666666667
+          },
+          "videos": [
+            {
+              "id": "9pvVGVxRrGk",
+              "title": "Thần trùng trong truyền thuyết😰😰 #horrortok #creepypasta #kinhdi #horror #tamlinh",
+              "channel": "Giải Mã Tâm Linh",
+              "channelId": "UC2ON92HIP_QYgJFapod7sCg",
+              "subs": 6520,
+              "views": 3759799,
+              "ageDays": 164.50790596064815,
+              "duration": 14
+            },
+            {
+              "id": "El-iQE6zBr8",
+              "title": "bqThanh Chơi THẦN TRÙNG Thuê Nhầm Phòng Trọ Ma Ám Rồi Chuyện Gì Đã Xảy Ra ? - The Death",
+              "channel": "bqThanh TV",
+              "channelId": "UCdC8JBKvGhmoD3h2wMQM1tQ",
+              "subs": 2710000,
+              "views": 3118969,
+              "ageDays": 1517.6565286458333,
+              "duration": 5463
+            },
+            {
+              "id": "684-0u9s_P4",
+              "title": "CrisDevilGamer Reaction THẦN TRÙNG của DŨNG CT",
+              "channel": "Cris Devil Gamer",
+              "channelId": "UCd0neB_LB1xpwIYDetX2qTg",
+              "subs": 11300000,
+              "views": 2372934,
+              "ageDays": 2060.6565749421297,
+              "duration": 703
+            },
+            {
+              "id": "3DZ_WjAHHTg",
+              "title": "(THẦN TRÙNG) THẦN HỀ BIẾN THẦN TRÙNG THÀNH MỘT GAME HÀI",
+              "channel": "TUI TÊN BÔ",
+              "channelId": "UCWaqRVpfdjpR_nRRWe6vbog",
+              "subs": 2310000,
+              "views": 2235117,
+              "ageDays": 1517.9379175347221,
+              "duration": 5954
+            },
+            {
+              "id": "EJzHlVoP_S8",
+              "title": "Phân Tích Game: Thần Trùng - Tất Cả Tại Con Linh? | meGAME",
+              "channel": "meGAME",
+              "channelId": "UCT9aAKhmaMLO8QxmHrAzSXA",
+              "subs": 2570000,
+              "views": 1643501,
+              "ageDays": 1517.6565170717593,
+              "duration": 895
+            },
+            {
+              "id": "M6x8OTBgmls",
+              "title": "Phân Tích Game: THẦN TRÙNG - Bí ẩn ngôi nhà ma",
+              "channel": "Phân Tích Game",
+              "channelId": "UCAmiHmhyH7irW2Yr_RoI0uA",
+              "subs": 1040000,
+              "views": 1590616,
+              "ageDays": 1516.6357994791667,
+              "duration": 659
+            },
+            {
+              "id": "vdukMLoth4c",
+              "title": "(THẦN TRÙNG) HIẾU BALEN PHÁ ĐẢO THẦN TỐC TỰA GAME VIỆT CỦA DŨNG CT, LẤY LUÔN GOOD ENDING!!",
+              "channel": "Hiếu Leblanc",
+              "channelId": "UCV8KqnVjxzk0qzFG8hCz17g",
+              "subs": 610000,
+              "views": 1097654,
+              "ageDays": 1517.6562624421297,
+              "duration": 7559
+            },
+            {
+              "id": "lXP5EQuZCrE",
+              "title": "Thần Trùng Gameplay Trailer - Game kinh dị Việt Nam | Vietnam Horror Game | DUT Studio 2021",
+              "channel": "Trực Tiếp Game",
+              "channelId": "UCc_gMV4N9vJtpy7GcMUHaVw",
+              "subs": 2050000,
+              "views": 942898,
+              "ageDays": 2067.573172164352,
+              "duration": 294
+            },
+            {
+              "id": "-Hb-Tn7OaHo",
+              "title": "Thần trùng - Trùng tang kỳ truyện",
+              "channel": "Khuất mặt Kỳ Truyện",
+              "channelId": "UCYLno7MAM5OMNULbCcoyNjw",
+              "subs": 47300,
+              "views": 875105,
+              "ageDays": 60.50744299768518,
+              "duration": 1259
+            },
+            {
+              "id": "TXU11pjCjZc",
+              "title": "Facecam | Thần Trùng Là Một Game KHÁ HÀI | Duy Lê",
+              "channel": "Duy Lê",
+              "channelId": "UCy1HhzKyy_oa5Nd0VqfL1YQ",
+              "subs": 1140000,
+              "views": 709852,
+              "ageDays": 1517.0229754050927,
+              "duration": 3529
+            },
+            {
+              "id": "3RNV7lnEgK8",
+              "title": "It's Thần Trùng Time Baby",
+              "channel": "HK15",
+              "channelId": "UCfU42vu0J0xk6oa2S0SP-Eg",
+              "subs": 852000,
+              "views": 593138,
+              "ageDays": 1518.7399545717592,
+              "duration": 4082
+            },
+            {
+              "id": "dw8wE47R6rY",
+              "title": "Siro Lần Đầu Chơi Thần Trùng Rơi Trúng Vào Bad Ending",
+              "channel": "Siro Gaming",
+              "channelId": "UCEeCh1-21_Y4JLlxdskgj1A",
+              "subs": 623000,
+              "views": 587367,
+              "ageDays": 1511.4743642939816,
+              "duration": 7706
+            },
+            {
+              "id": "KTepiSmP590",
+              "title": "TRUNG THẦN TRÙNG | HẬN ANH DŨNG CT LÀM GAME MÀ CHƠI MUỐN BĨNH RA QUẦN",
+              "channel": "Thầy Giáo Ba",
+              "channelId": "UC5CkGZuzbB5xiKkiBT5WeMA",
+              "subs": 480000,
+              "views": 437796,
+              "ageDays": 1518.749422164352,
+              "duration": 5269
+            },
+            {
+              "id": "nk48rQqJmc0",
+              "title": "Ván bài định mệnh - Thần Trùng Kỳ Truyện P1",
+              "channel": "Khuất mặt Kỳ Truyện",
+              "channelId": "UCYLno7MAM5OMNULbCcoyNjw",
+              "subs": 47300,
+              "views": 349565,
+              "ageDays": 49.53321846064815,
+              "duration": 1835
+            },
+            {
+              "id": "BL0Jz_Pz2u4",
+              "title": "THẦN TRÙNG ( THE DEATH) | CÙNG CHƠI THẦN TRÙNG LÚC 12H ĐÊM ( Game Việt bom tấn 2022 )",
+              "channel": "Hat Snow Player",
+              "channelId": "UCN_Zhu6FImgfqKeHUBlZcVg",
+              "subs": 2260000,
+              "views": 286545,
+              "ageDays": 1519.5227092013888,
+              "duration": 5658
+            },
+            {
+              "id": "e5YsNVYyJto",
+              "title": "THẦN TRÙNG TÁI SINH - Series Nghề Viết Truyện Ma P9",
+              "channel": "Đất Đồng Radio - Truyện ma Nguyễn Huy",
+              "channelId": "UClZp4zxzAYD2cstZPK2jjvA",
+              "subs": 975000,
+              "views": 263351,
+              "ageDays": 607.4782994791667,
+              "duration": 6200
+            },
+            {
+              "id": "P0xXIU5Lyr8",
+              "title": "Ván bài định mệnh - Thần Trùng P2",
+              "channel": "Khuất mặt Kỳ Truyện",
+              "channelId": "UCYLno7MAM5OMNULbCcoyNjw",
+              "subs": 47300,
+              "views": 209150,
+              "ageDays": 47.51501244212963,
+              "duration": 1652
+            },
+            {
+              "id": "aKGjvphSiXQ",
+              "title": "Sơn Đù Sợ Hết Hồn Với Chị Ma Trong Thần Trùng Game Kinh Dị Việt Nam Dũng CT",
+              "channel": "Su Đờn",
+              "channelId": "UCDurFr6wCtj1e9Km0JveffA",
+              "subs": 1170000,
+              "views": 200636,
+              "ageDays": 1901.6149892939816,
+              "duration": 1032
+            },
+            {
+              "id": "CaPQuYSBn2w",
+              "title": "THẦN TRÙNG | ĐI TÌM GOOD ENDING VÀ ... VÔ TÌNH THẤY SECRET ENDING",
+              "channel": "Hat Snow Player",
+              "channelId": "UCN_Zhu6FImgfqKeHUBlZcVg",
+              "subs": 2260000,
+              "views": 105915,
+              "ageDays": 1517.5318642939815,
+              "duration": 4180
+            },
+            {
+              "id": "pic_wi9XD_8",
+              "title": "Nguyễn Ngọc Ngạn | Truyện Ma Có Thật #92 Thần Trùng Gõ Cửa - MC Nguyễn Mạnh Tuấn",
+              "channel": "TRUYỆN MA NGUYỄN NGỌC NGẠN",
+              "channelId": "UC1viTFIs9Xn5mCBvyb_wBWg",
+              "subs": 44600,
+              "views": 100131,
+              "ageDays": 861.9063897569445,
+              "duration": 5022
+            },
+            {
+              "id": "h2vVFeUv7a4",
+              "title": "Thần Trùng - Chiếc Khăn Tang Thứ Ba Mươi Hai",
+              "channel": "Dạ Hành Dị Tạp",
+              "channelId": "UCZKGCIS9IfnnJ8r2Ril1Dag",
+              "subs": 394,
+              "views": 99665,
+              "ageDays": 4.466158275462963,
+              "duration": 1799
+            },
+            {
+              "id": "8Al2mBfZBuk",
+              "title": "Tang Trùng Tang - Thần Trùng Dị Truyện | Lão Già Làng",
+              "channel": "Lão Già Làng",
+              "channelId": "UCF8crFzFgncKuZoNCXfQTqw",
+              "subs": 42000,
+              "views": 48335,
+              "ageDays": 22.66344994212963,
+              "duration": 1923
+            },
+            {
+              "id": "Fn25tYUvQCE",
+              "title": "The Death | Thần Trùng - Full Gameplay Walkthrough",
+              "channel": "Levas",
+              "channelId": "UC9_rPS0lwLSpn-W9k_iVBlg",
+              "subs": 270000,
+              "views": 28109,
+              "ageDays": 1514.7496652199075,
+              "duration": 7135
+            },
+            {
+              "id": "Ia-0JZTcZfg",
+              "title": "THẦN TRÙNG – Đừng Để Người Chết Khai Tên Bạn",
+              "channel": "Người Khuất Mặt ",
+              "channelId": "UCp5s3nwvFx0vS4SyyutA8DQ",
+              "subs": 491,
+              "views": 21563,
+              "ageDays": 31.564711516203705,
+              "duration": 3030
+            },
+            {
+              "id": "lfYPqH5nGsY",
+              "title": "QUÀNG A TŨN - AUDIO CÕI ÂM: THẦN TRÙNG VỀ BÁO MỘNG | MC A TŨN DIỄN ĐỌC",
+              "channel": "QUÀNG A TŨN - AUDIO CÕI ÂM ",
+              "channelId": "UCeV6kqaOg5dIh-qOuszeBkA",
+              "subs": 231,
+              "views": 10428,
+              "ageDays": 10.573230034722222,
+              "duration": 12221
+            }
+          ]
+        }
+      ],
+      "metrics": {
+        "n": 25,
+        "medianViews": 437796,
+        "medianViewsPerDay": 723.2560014833102,
+        "recentStrong": 7,
+        "smallWins": 2,
+        "outlier": 0.9675831168831169,
+        "bigShare": 0.4,
+        "channels": 22,
+        "medianAgeDays": 1516.6357994791667,
+        "shortsShare": 0.04,
+        "medianDurationMin": 58.81666666666667
+      },
+      "score": 67
+    },
+    {
+      "id": "chieu-hon",
+      "name": "Gọi hồn",
+      "seeds": [
+        "gọi hồn"
+      ],
+      "suggestions": [
+        "gọi hồn kiban",
+        "goi hong ơi",
+        "gọi hồng ơi karaoke",
+        "gọi hồn quỷ dữ",
+        "gọi hồn sư phụ",
+        "gọi hồn ma",
+        "gọi hồn online",
+        "gọi hồn nam ok",
+        "gọi hồng ơi nhạc chế karaoke",
+        "gọi hồn tập 1"
+      ],
+      "queries": [
+        {
+          "q": "gọi hồn",
+          "metrics": {
+            "n": 25,
+            "medianViews": 159623,
+            "medianViewsPerDay": 1039.892732597373,
+            "recentStrong": 12,
+            "smallWins": 2,
+            "outlier": 0.7146273885350318,
+            "bigShare": 0.2,
+            "channels": 22,
+            "medianAgeDays": 321.61487927083334,
+            "shortsShare": 0.08,
+            "medianDurationMin": 31.683333333333334
+          },
+          "videos": [
+            {
+              "id": "GWhIGOWZcJs",
+              "title": "GỌI HỒN CÔ ĐỒNG SINH :   THIÊNG QUÁ ĐI THÔI - TUYỆT VỜI",
+              "channel": "tuan anh",
+              "channelId": "UCQh1kriYyk1bIE8yfxqGsew",
+              "subs": 263000,
+              "views": 6713043,
+              "ageDays": 2910.083247326389,
+              "duration": 2434
+            },
+            {
+              "id": "jhLIxDHXJFI",
+              "title": "Tập 3 - GỌI HỒN - CHỐN SINH TỬ | Series Chuyện Ma MỘT NÉN NHANG SS7 | HUỲNH LẬP [OFFICIAL]",
+              "channel": "Huỳnh Lập Official",
+              "channelId": "UC8vQFLQ6RUSh8_G0Gv8lsGg",
+              "subs": 4540000,
+              "views": 3088085,
+              "ageDays": 411.40648806712966,
+              "duration": 2138
+            },
+            {
+              "id": "-YYpep1Oaoo",
+              "title": "Bóc trần chiêu gọi hồn, áp vong, vòi tiền của bà thầy bói ở Thái Bình | VTV24",
+              "channel": "VTV24",
+              "channelId": "UCabsTV34JwALXKGMqHpvUiA",
+              "subs": 7010000,
+              "views": 1417450,
+              "ageDays": 1363.0732820486112,
+              "duration": 600
+            },
+            {
+              "id": "QymzcGCHmBk",
+              "title": "Nhạc gọi hồn à :))))#nhachaymoingay #vaigiayamnhac #viral #trend",
+              "channel": "Cười Vài Giây",
+              "channelId": "UCby7OZLTxZxLxSqgqhsAlsA",
+              "subs": 65800,
+              "views": 637627,
+              "ageDays": 40.12443945601852,
+              "duration": 40
+            },
+            {
+              "id": "KTI9t7_swmU",
+              "title": "[RỢN] Với GỌI HỒN - Truyện Ma Có Thật Đình Soạn Kể Mà Thấy Sợ",
+              "channel": "Truyện Đình Soạn",
+              "channelId": "UCreRFNywHGrkRvixVkc_gUQ",
+              "subs": 740000,
+              "views": 615563,
+              "ageDays": 2525.531511215278,
+              "duration": 4360
+            },
+            {
+              "id": "9JnywN2OjY8",
+              "title": "[2012] Gọi Hồn - Torai9 ft. Kiban (Dizz VD)",
+              "channel": "Sư Tử RV",
+              "channelId": "UCr4a064supcc8y4EJRAd36Q",
+              "subs": 255000,
+              "views": 542272,
+              "ageDays": 3389.6358399189817,
+              "duration": 253
+            },
+            {
+              "id": "QYbxIRwe0Io",
+              "title": "Gọi Nhầm Hồn của \"Ác Linh\" và Đi Luôn 6 Mạng Người | Trưởng Thôn Review Phim",
+              "channel": "Trưởng Thôn Review",
+              "channelId": "UCkfDvuBsadkiFe9X6KeIJkA",
+              "subs": 218000,
+              "views": 361185,
+              "ageDays": 745.6772751041667,
+              "duration": 556
+            },
+            {
+              "id": "7n34tYuGy3g",
+              "title": "[ Tập 1992 ] GỌI HỒN TRONG ĐÊM - Chuyện Tâm Linh",
+              "channel": "MYSU - Thy Thanh Pham",
+              "channelId": "UCLQzP5h6kdHZo7KRxumC_sw",
+              "subs": 1380000,
+              "views": 354675,
+              "ageDays": 14.612448715277777,
+              "duration": 3892
+            },
+            {
+              "id": "68-kLZJRYI0",
+              "title": "(Full) Livestream Gọi Hồn Cho Phú Bà! | TTD Vietsub",
+              "channel": "TE DE Vietsub",
+              "channelId": "UCAxzATibTc5aaxtFmKr6Fug",
+              "subs": 110000,
+              "views": 347998,
+              "ageDays": 158.8629811226852,
+              "duration": 982
+            },
+            {
+              "id": "HbB8cYFlzH4",
+              "title": "(Full) GỌI HỒN - Truyện Làng Ma",
+              "channel": "Lão Già Làng",
+              "channelId": "UCF8crFzFgncKuZoNCXfQTqw",
+              "subs": 42000,
+              "views": 286006,
+              "ageDays": 159.95405751157406,
+              "duration": 1883
+            },
+            {
+              "id": "AksURdemizk",
+              "title": "Full ( Tập 1-25 ) | Kẻ Gọi Hồn Mạnh Nhất | Thế Vietsub",
+              "channel": "Thế Vietsub",
+              "channelId": "UCfrJX6Jb-jvn1sk1eOR7FsQ",
+              "subs": 314000,
+              "views": 224393,
+              "ageDays": 150.94787695601852,
+              "duration": 7547
+            },
+            {
+              "id": "6D0rL6hlTFs",
+              "title": "GỌI HỒN (4K - THUYẾT MINH) - PHIM KINH DỊ CỰC HẤP DẪN │PHIM MỚI 2026",
+              "channel": "A FILM",
+              "channelId": "UCCfXdwO2izIFPCGRXlwPyDA",
+              "subs": 1650000,
+              "views": 164937,
+              "ageDays": 117.61452047453703,
+              "duration": 5564
+            },
+            {
+              "id": "T0mOCYnQeZg",
+              "title": "Phiên Gọi Hồn Full Tập | Mèo Ngơ Ngác",
+              "channel": "Mèo Ngơ Ngác",
+              "channelId": "UCP7AuyiN4PGgqUov8ZzbDIg",
+              "subs": 38300,
+              "views": 159623,
+              "ageDays": 147.07295797453705,
+              "duration": 1901
+            },
+            {
+              "id": "SJ4cIaDkKkM",
+              "title": "Gọi Hồn Có Thật Không? Có Nên Gọi Hồn Người Chết? Chuyện Tâm Linh Thầy Thích Trúc Thái Minh",
+              "channel": "TT. Thích Trúc Thái Minh",
+              "channelId": "UCrMDHvQnAcVW7YDDXjKugVA",
+              "subs": 502000,
+              "views": 104445,
+              "ageDays": 321.61487927083334,
+              "duration": 7511
+            },
+            {
+              "id": "Cg5SUIvGTIU",
+              "title": "Ba tôi lên đồng gọi hồn ông nội, người nhập vô không phải ông - Gọi hồn kỳ truyện",
+              "channel": "Bách Quỷ Dân Gian",
+              "channelId": "UCOxco5RGQJNrBCFVtD8kOKg",
+              "subs": 13200,
+              "views": 85069,
+              "ageDays": 27.659462604166666,
+              "duration": 1558
+            },
+            {
+              "id": "xiJs7BFsXNg",
+              "title": "Tiếng Chiêng Gọi Hồn: Lỡ Tay Phá Yểm Nguyền Cổ 100 Năm Khu Nhà Mồ | Truyện Ma Đình Soạn Kể",
+              "channel": "Truyện Đình Soạn",
+              "channelId": "UCreRFNywHGrkRvixVkc_gUQ",
+              "subs": 740000,
+              "views": 73475,
+              "ageDays": 15.573189456018518,
+              "duration": 4174
+            },
+            {
+              "id": "q8RRm56HABg",
+              "title": "(Full) Gọi Hồn Ở Ngôi Làng Quỷ Dị",
+              "channel": "Cáo Hồi Hộp",
+              "channelId": "UC1LOQVowXJ0pDAT3g63asaQ",
+              "subs": 55000,
+              "views": 67048,
+              "ageDays": 77.67930056712963,
+              "duration": 1969
+            },
+            {
+              "id": "ArkwPELn-oU",
+              "title": "Gọi Hồn M.A ĐÓI Vào Lúc Nữa Đêm | Phim Ma - Roma Vlogs | Call the hungry ghost",
+              "channel": "Roma Vlogs",
+              "channelId": "UCE_icg25WfSmYn5mmlL-XVA",
+              "subs": 285000,
+              "views": 62315,
+              "ageDays": 914.6148561226852,
+              "duration": 1326
+            },
+            {
+              "id": "RebMVe8W9Qk",
+              "title": "“Thầy Gọi Hồn” Bị Công An Gọi Lên Đồn, Xử Phạt 7,5 Triệu Đồng Vì Truyền Bá Mê Tín, Dị Đoan | SKĐS",
+              "channel": "Báo Sức khỏe & Đời sống",
+              "channelId": "UCD09NCZlzMj4yGvGkLbuBpw",
+              "subs": 3140000,
+              "views": 56714,
+              "ageDays": 1347.0211871412037,
+              "duration": 78
+            },
+            {
+              "id": "jLM2QZuNy-U",
+              "title": "1477: GỌI HỒN BỐ MỚI CHẾT SÁNG HÔM QUA",
+              "channel": "TÙNG GỌI HỒN",
+              "channelId": "UCPptMw30P7MgF3FwOcZYflg",
+              "subs": 87200,
+              "views": 54909,
+              "ageDays": 541.7506315856482,
+              "duration": 2375
+            },
+            {
+              "id": "XbhVMJlbIjI",
+              "title": "TÙNG GỌI HỒN đang phát trực tiếp! 4. Quỷ theo chồng ám vợ.",
+              "channel": "TÙNG GỌI HỒN",
+              "channelId": "UCPptMw30P7MgF3FwOcZYflg",
+              "subs": 87200,
+              "views": 46826,
+              "ageDays": 666.7447288078704,
+              "duration": 1704
+            },
+            {
+              "id": "Dr1wbFWZGw8",
+              "title": "GỌI HỒN CÔ ĐỒNG SINH: PHẢI CHĂM CHÚT THỜ CÚNG THÌ MỚI CÓ LỘC",
+              "channel": "tuan anh",
+              "channelId": "UCv-OmKwz-aR2_Jp3sj2nU1g",
+              "subs": 1080,
+              "views": 43378,
+              "ageDays": 25.9709209375,
+              "duration": 1121
+            },
+            {
+              "id": "mdZ2BnYR0MA",
+              "title": "10 Cách Gọi Hồn Trong Dân Gian Việt Nam #shorts",
+              "channel": "Cậu Bé Tò Mò",
+              "channelId": "UCMmvEQnNwTkmdXBLG_WfDkg",
+              "subs": 8510,
+              "views": 27316,
+              "ageDays": 730.9462334375,
+              "duration": 35
+            },
+            {
+              "id": "UlyXjVgqOXE",
+              "title": "1594: GỌI HỒN BỐ MỚI CHẾT SÁNG NAY",
+              "channel": "TÙNG GỌI HỒN",
+              "channelId": "UCPptMw30P7MgF3FwOcZYflg",
+              "subs": 87200,
+              "views": 23766,
+              "ageDays": 367.4841038078704,
+              "duration": 3296
+            },
+            {
+              "id": "6Knz-MZ6LVM",
+              "title": "GỌI HỒN NGƯỜI CHẾT VỀ NHẬP QUAN ? 3 HỒN 7 VÍA VÀ 3 HỒN 9 VÍA SỰ THẬT ÍT AI BIẾT | Thầy Đạo Thịnh",
+              "channel": "Bài Giảng Hay",
+              "channelId": "UCXIf7YH5mMp4ROfrztf0k3w",
+              "subs": 183000,
+              "views": 17159,
+              "ageDays": 105.08343251157407,
+              "duration": 3279
+            }
+          ]
+        }
+      ],
+      "metrics": {
+        "n": 25,
+        "medianViews": 159623,
+        "medianViewsPerDay": 1039.892732597373,
+        "recentStrong": 12,
+        "smallWins": 2,
+        "outlier": 0.7146273885350318,
+        "bigShare": 0.2,
+        "channels": 22,
+        "medianAgeDays": 321.61487927083334,
+        "shortsShare": 0.08,
+        "medianDurationMin": 31.683333333333334
+      },
+      "score": 65
+    },
+    {
+      "id": "chim-lon",
+      "name": "Chim lợn",
+      "seeds": [
+        "chim lợn kêu"
+      ],
+      "suggestions": [
+        "chim lợn kêu",
+        "chim lợn kêu thế nào",
+        "chim lợn kêu ngang trời",
+        "chim lợn kêu như thế nào",
+        "chim lợn kêu đêm",
+        "chim lợn kêu ban đêm",
+        "chim lợn kêu có điềm gì",
+        "chim lợn kêu sao",
+        "chim lợn kêu kiểu gì",
+        "chim lợn kêu sẽ có người chết"
+      ],
+      "queries": [
+        {
+          "q": "chim lợn kêu",
+          "metrics": {
+            "n": 25,
+            "medianViews": 120017,
+            "medianViewsPerDay": 106.86189243862069,
+            "recentStrong": 3,
+            "smallWins": 5,
+            "outlier": 1.2342696629213483,
+            "bigShare": 0.2,
+            "channels": 24,
+            "medianAgeDays": 1131.7716592476852,
+            "shortsShare": 0.36,
+            "medianDurationMin": 3.316666666666667
+          },
+          "videos": [
+            {
+              "id": "BfY2Rzl4-o0",
+              "title": "TIẾNG KÊU KINH DỊ NHẤT CỦA NHỮNG LOÀI CHIM#nguyenphuongthao",
+              "channel": "Nguyễn Phương Thảo",
+              "channelId": "UC_gW83_CkoAH8X_ywUSQ7ww",
+              "subs": 1110000,
+              "views": 2748409,
+              "ageDays": 815.5731523032407,
+              "duration": 51
+            },
+            {
+              "id": "bDnEUlyLJx0",
+              "title": "Chim lợn 🦉🦉🦉#chimlợn #cú #chữabệnhcú",
+              "channel": "Tấn Vẹt Vui Vẻ Official",
+              "channelId": "UC_SuEmOXNt5duWdntFMVLZQ",
+              "subs": 5230,
+              "views": 985885,
+              "ageDays": 246.90788609953702,
+              "duration": 52
+            },
+            {
+              "id": "L30FQjQdRik",
+              "title": "Thấy CHIM LẠ bay vào nhà, thanh niên ĐĂNG CLIP HỎI và cái kết TÁI MẶT | Tin 3 Phút",
+              "channel": "TIN 3 PHÚT",
+              "channelId": "UCqFTi1Xzf115w-z1NID0g7g",
+              "subs": 1690000,
+              "views": 786749,
+              "ageDays": 1247.6180597106481,
+              "duration": 93
+            },
+            {
+              "id": "2r2tzzSelXU",
+              "title": "Chim Lợn Kêu Ngang Trời - Giọng đọc NSƯT Hà Phương | Đọc Truyện Đêm Khuya Đài Tiếng Nói Việt Nam 659",
+              "channel": "VOV Live - Đọc Truyện",
+              "channelId": "UC_YlqtZlCE7wUXaxCt2M3-g",
+              "subs": 1020000,
+              "views": 561402,
+              "ageDays": 1867.5732911921295,
+              "duration": 3229
+            },
+            {
+              "id": "ICZlvPZA6vI",
+              "title": "Giải mã tiếng CHIM LỢN kêu ban đêm, vì sao nó bị coi là điềm báo TANG TÓC | Tin 3 Phút Bí Ẩn",
+              "channel": "TIN 3 PHÚT BÍ ẨN",
+              "channelId": "UCnMwTqsL8_vgOtWuGxOKMtQ",
+              "subs": 592000,
+              "views": 557196,
+              "ageDays": 390.9142749884259,
+              "duration": 223
+            },
+            {
+              "id": "N6Gus-HIJfo",
+              "title": "Chim lợn kêu có phải điểm báo về cái chết?",
+              "channel": "Thầy Thích Trúc Thái Minh",
+              "channelId": "UCVxXqKctjgo_GPlA7gEHkUQ",
+              "subs": 629000,
+              "views": 528015,
+              "ageDays": 2340.593962488426,
+              "duration": 499
+            },
+            {
+              "id": "1W1MhCsWlGc",
+              "title": "Giải mã tiếng chim lợn #shorts",
+              "channel": "Từ Điển Lịch Sử",
+              "channelId": "UCdgaollH1RP8LsyvUrsRKQw",
+              "subs": 120000,
+              "views": 436497,
+              "ageDays": 1645.0134300810184,
+              "duration": 32
+            },
+            {
+              "id": "gG9JrNbvrcI",
+              "title": "Chim Lợn Kêu Sẽ có người chết? #shorts #chimlợn #chuyệnma #truyềnthuyết #kinhdị #truyệntâmlinh",
+              "channel": "Tui là Eito",
+              "channelId": "UCeo0mN_h5ITLEdYUh534wog",
+              "subs": 1170,
+              "views": 419603,
+              "ageDays": 501.59832591435185,
+              "duration": 56
+            },
+            {
+              "id": "2ZCBBcROdMo",
+              "title": "Chim Lợn Kêu Dự Báo Gì Và TOP 15 Câu Đố Bí Ẩn Về Quạ Giúp Bạn Tránh Xui Rủi Rước May Mắn | Nhanh Trí",
+              "channel": "Nhanh Trí",
+              "channelId": "UCMZkL76BkntapEIs4MotDqg",
+              "subs": 1820000,
+              "views": 349164,
+              "ageDays": 1494.719136099537,
+              "duration": 576
+            },
+            {
+              "id": "OEotvIXJdF0",
+              "title": "Chim Lợn trong truyền thuyết. Kêu eng éc như Lợn.",
+              "channel": "Gialinh4309",
+              "channelId": "UC73fpjgHxPuivmu7y6CDg8w",
+              "subs": 1310,
+              "views": 273533,
+              "ageDays": 2841.905247210648,
+              "duration": 12
+            },
+            {
+              "id": "VQJ-8ynENSg",
+              "title": "Chuyện Ma: Tiếng Chim Lợn Tháng 7 - Cái Chết Bí Ẩn Của Người Cậu | Cô Bé Hà Nội",
+              "channel": "Cô Bé Hà Nội ",
+              "channelId": "UCf_ThrhqhRmQpiicVaYOzDA",
+              "subs": 86700,
+              "views": 162345,
+              "ageDays": 413.9065666550926,
+              "duration": 3207
+            },
+            {
+              "id": "wg69McUCCTM",
+              "title": "Tiếng chim lợn :))",
+              "channel": "HQĐ",
+              "channelId": "UCKByIRwM9UV243sGTt7rDvQ",
+              "subs": 238,
+              "views": 131555,
+              "ageDays": 4243.390247210648,
+              "duration": 12
+            },
+            {
+              "id": "25Hq8ne66m8",
+              "title": "Giải Mã Tiếng Chim Lợn Kêu Là Điềm Báo Thấy SỨ GIẢ CỦA THẦN CHẾT",
+              "channel": "Phúc Đức Hồng Vận",
+              "channelId": "UCzfjdQw69SMDN54dUPMqOrA",
+              "subs": 1240000,
+              "views": 120017,
+              "ageDays": 2466.6045527662036,
+              "duration": 1132
+            },
+            {
+              "id": "DMYvt7SQzpA",
+              "title": "Chuyện Ma: Tiếng Chim Lợn Tháng 7- Lời Nguyền Chiếc Chén Vàng Đào Được Dưới Gốc Đa | Cô Bé Hà Nội",
+              "channel": "Cô Bé Hà Nội ",
+              "channelId": "UCf_ThrhqhRmQpiicVaYOzDA",
+              "subs": 86700,
+              "views": 94219,
+              "ageDays": 411.9065666550926,
+              "duration": 3504
+            },
+            {
+              "id": "inYg1vBHe2k",
+              "title": "Giải Mã Hiện Tượng Chim Lợn Kêu - Là Điềm Báo Gì ???",
+              "channel": "FAMI Animals",
+              "channelId": "UCnYvc5MY4HH2LYtyYVoe05g",
+              "subs": 359,
+              "views": 91376,
+              "ageDays": 1902.959587488426,
+              "duration": 264
+            },
+            {
+              "id": "G7iuBhFqjpU",
+              "title": "Vì sao cú lợn lại bị coi là điềm xấu trong nhiều nền văn hóa?. #dongvat",
+              "channel": "LYsT 147",
+              "channelId": "UCWy18jE16SUTF52gT9iFeKA",
+              "subs": 223000,
+              "views": 80020,
+              "ageDays": 126.7483490625,
+              "duration": 37
+            },
+            {
+              "id": "IvitrOpK6T8",
+              "title": "Chim Lợn Kêu | Điềm Báo Cho Những Vận Xui #Shorts",
+              "channel": "Củn TV",
+              "channelId": "UCk5f4bIVE7XtGK7awGfm8Eg",
+              "subs": 137000,
+              "views": 70156,
+              "ageDays": 1232.6981291550926,
+              "duration": 59
+            },
+            {
+              "id": "QemPiYScC24",
+              "title": "Chim lợn kêu báo hiệu điều gì? #lethucquyen #phongthuy #shorts",
+              "channel": "Lê Thục Quyên",
+              "channelId": "UCfsGCaPar-AlW4FxUs3HVnA",
+              "subs": 105000,
+              "views": 36063,
+              "ageDays": 1426.5390319328703,
+              "duration": 28
+            },
+            {
+              "id": "9isrZiZ2QW4",
+              "title": "Chim Lợn Kêu Có Thật Báo Tang? Góc Nhìn Phật Pháp Về Điềm Báo Khiến Ai Cũng Giật Mình",
+              "channel": "Lời An Tịnh",
+              "channelId": "UCmNGZ1A1afW6Oopxl_jrygQ",
+              "subs": 7390,
+              "views": 26140,
+              "ageDays": 244.61479582175926,
+              "duration": 835
+            },
+            {
+              "id": "vLlUFgC8LU8",
+              "title": "Chim Lợn Bỗng Dưng Kêu Gần Nhà LÀ ĐIỀM BÁO GÌ? Sự Thật Nhiều Người Chưa Biết",
+              "channel": "Bản Tin Việt Q1V",
+              "channelId": "UCWnQ31-pk-XOxVyuPVwYh3g",
+              "subs": 427000,
+              "views": 23846,
+              "ageDays": 617.4669485995371,
+              "duration": 742
+            },
+            {
+              "id": "ySVzUY0AVE0",
+              "title": "Điềm báo chim lợn kêu: Có phải cứ đậu trên nhà nào kêu éc éc là nhà đó có tang?",
+              "channel": "PHÚ QUÝ AN KHANG",
+              "channelId": "UC7tZrcNYs19bxuRx1IJSE_g",
+              "subs": 5990,
+              "views": 15320,
+              "ageDays": 1143.9898884143518,
+              "duration": 337
+            },
+            {
+              "id": "DOVCU7eokkA",
+              "title": "Bí ẩn về loài Chim Lợn: Có thật sự báo hiệu những Điều Xui Rủi?",
+              "channel": "Thích Khám Phá",
+              "channelId": "UC405XTcnzn79uhH48P2FtZQ",
+              "subs": 8120,
+              "views": 14399,
+              "ageDays": 753.5761268402778,
+              "duration": 102
+            },
+            {
+              "id": "m0GN8nUCbrE",
+              "title": "Loài chim lợn, cú mèo kêu là điềm báo gì?",
+              "channel": "Top Review 365 Day Việt Nam",
+              "channelId": "UCIY7n7PuMPzrH0CNuNuA6RA",
+              "subs": 2320,
+              "views": 8752,
+              "ageDays": 1131.7716592476852,
+              "duration": 199
+            },
+            {
+              "id": "B1ArT0aCj9w",
+              "title": "Rợn người câu chuyện tiếng chim lợn kêu mỗi đêm - Âm thanh đến từ thế giới bên kia - Tập 29",
+              "channel": "Hồ Sơ Tuyệt Mật",
+              "channelId": "UCdFG7whTOK7YcAFhNpJqXOw",
+              "subs": 13100,
+              "views": 8090,
+              "ageDays": 780.6237773032408,
+              "duration": 85
+            },
+            {
+              "id": "01hfWDfXOT4",
+              "title": "Chim lợn vào nhà là điềm gì ‐ Câu chuyện tâm linh !",
+              "channel": "Sự kiện nổi tiếng",
+              "channelId": "UC82h79H0qXRSATdNkKfSmAg",
+              "subs": 1780,
+              "views": 2197,
+              "ageDays": 298.656624525463,
+              "duration": 553
+            }
+          ]
+        }
+      ],
+      "metrics": {
+        "n": 25,
+        "medianViews": 120017,
+        "medianViewsPerDay": 106.86189243862069,
+        "recentStrong": 3,
+        "smallWins": 5,
+        "outlier": 1.2342696629213483,
+        "bigShare": 0.2,
+        "channels": 24,
+        "medianAgeDays": 1131.7716592476852,
+        "shortsShare": 0.36,
+        "medianDurationMin": 3.316666666666667
+      },
+      "score": 62
+    },
+    {
+      "id": "duyen-am",
+      "name": "Duyên âm",
+      "seeds": [
+        "duyên âm"
+      ],
+      "suggestions": [
+        "duyên âm",
+        "duyên âm karaoke",
+        "duyên âm remix",
+        "duyên âm karaoke hoang thuy linh",
+        "duyên âm hoàng thùy linh",
+        "duyên âm dance",
+        "duyên âm lyrics",
+        "duyên âm x đánh đố remix",
+        "duyên âm karaoke tone nữ",
+        "duyên âm bạch công khanh"
+      ],
+      "queries": [
+        {
+          "q": "duyên âm",
+          "metrics": {
+            "n": 25,
+            "medianViews": 373687,
+            "medianViewsPerDay": 355.7045715558342,
+            "recentStrong": 1,
+            "smallWins": 1,
+            "outlier": 0.971280276816609,
+            "bigShare": 0.4,
+            "channels": 21,
+            "medianAgeDays": 1190.5211236805555,
+            "shortsShare": 0.04,
+            "medianDurationMin": 32.03333333333333
+          },
+          "videos": [
+            {
+              "id": "T1xzr_iEy_I",
+              "title": "Hoàng Thùy Linh - Duyên Âm (Love of Ghost) | Official Music Video",
+              "channel": "Hoàng Thùy Linh",
+              "channelId": "UCMLVQcgkkFsTR7o8_sMt7lQ",
+              "subs": 1570000,
+              "views": 64562650,
+              "ageDays": 2520.61488525463,
+              "duration": 239
+            },
+            {
+              "id": "u9Zciw-IsEA",
+              "title": "[NHẢY CỰC BỐC TRÊN PHỐ ĐI BỘ] DUYÊN ÂM - HOÀNG THÙY LINH Dance Cover & Choreography by C.A.C",
+              "channel": "CAC Official",
+              "channelId": "UCr3FfdulMjmNb5-mSDBvZBg",
+              "subs": 1160000,
+              "views": 24232571,
+              "ageDays": 2509.5940287731482,
+              "duration": 212
+            },
+            {
+              "id": "pTvT9qorZuY",
+              "title": "♬ DUYÊN ÂM - Hoàng Thùy Linh ( VisconC Remix ) Nhạc Gây Nghiện Mới Nhất",
+              "channel": "HOA HỒNG DẠI MUSIC",
+              "channelId": "UC4L6cAm9LPirrd6Va-8NheQ",
+              "subs": 4430000,
+              "views": 11053148,
+              "ageDays": 2507.6981722916667,
+              "duration": 262
+            },
+            {
+              "id": "G9QiME3loAU",
+              "title": "Duyên Âm (#DA) - Hoàng Thùy Linh 「Lyrics Video」",
+              "channel": "Mưa.",
+              "channelId": "UCx4bjbsXnbgKxlf8wfY22rw",
+              "subs": 190000,
+              "views": 10226410,
+              "ageDays": 2519.5733227546298,
+              "duration": 180
+            },
+            {
+              "id": "BO-aXR7AxwI",
+              "title": "Tập 3 - DUYÊN ÂM | Series Chuyện Ma MỘT NÉN NHANG SS2 | HUỲNH LẬP,  KHÁNH VÂN, LU DO [OFFICIAL]",
+              "channel": "Huỳnh Lập Official",
+              "channelId": "UC8vQFLQ6RUSh8_G0Gv8lsGg",
+              "subs": 4540000,
+              "views": 9960594,
+              "ageDays": 2218.4065750694444,
+              "duration": 1672
+            },
+            {
+              "id": "MemZgTtXWZ8",
+              "title": "DUYÊN ÂM - PHẦN 1 | PHIM CỔ TÍCH MỚI HAY NHẤT 2021 | CỔ TÍCH VIỆT NAM 2021",
+              "channel": "THVL Cổ Tích",
+              "channelId": "UCAr6AEwPOOjYzivYRlLcXxQ",
+              "subs": 736000,
+              "views": 1690842,
+              "ageDays": 1855.9586468287036,
+              "duration": 9787
+            },
+            {
+              "id": "HtgYJKqokHU",
+              "title": "DUYÊN ÂM - PHẦN CUỐI | PHIM CỔ TÍCH MỚI HAY NHẤT 2021 | CỔ TÍCH VIỆT NAM 2021",
+              "channel": "THVL Cổ Tích",
+              "channelId": "UCAr6AEwPOOjYzivYRlLcXxQ",
+              "subs": 736000,
+              "views": 1384426,
+              "ageDays": 1853.6565519212963,
+              "duration": 10522
+            },
+            {
+              "id": "bj1q4v0sb3E",
+              "title": "DUYÊN ÂM - BẠCH CÔNG KHANH | Official OST Âm Dương Lộ - Phim đang chiếu tại rạp",
+              "channel": "Bạch Công Khanh Official",
+              "channelId": "UCxRYuWnq4PoOMGkhQw9rM2Q",
+              "subs": 200000,
+              "views": 900645,
+              "ageDays": 594.9066097916667,
+              "duration": 352
+            },
+            {
+              "id": "vyNkzsl9Dqo",
+              "title": "CHUYỆN MA CHÚ 3 DUY | TẬP 406: ĐẠP NGẢI DUYÊN ÂM",
+              "channel": "CHUYỆN MA CHÚ 3 DUY",
+              "channelId": "UCOoPlGpHO_HceMssbuIB8-w",
+              "subs": 1840000,
+              "views": 652260,
+              "ageDays": 892.908068125,
+              "duration": 2839
+            },
+            {
+              "id": "nOZgWGqsaD4",
+              "title": "CHUYỆN MA CHÚ 3 DUY | TẬP 157: DUYÊN ÂM VONG HỒN CÔ Y TÁ",
+              "channel": "CHUYỆN MA CHÚ 3 DUY",
+              "channelId": "UCOoPlGpHO_HceMssbuIB8-w",
+              "subs": 1840000,
+              "views": 524319,
+              "ageDays": 1474.0294107175926,
+              "duration": 2518
+            },
+            {
+              "id": "v48nSPZnkWQ",
+              "title": "[Siêu Phẩm] Truyện Ma: 17 Năm Một Mối Duyên Âm - Vong Nam Dưới Sông  TG Phú Dương MC Đình Soạn Kể",
+              "channel": "HẺM Truyện Ma",
+              "channelId": "UCpnZwzQZ2TLyHBoE8CmLliA",
+              "subs": 1500000,
+              "views": 448908,
+              "ageDays": 1190.5211236805555,
+              "duration": 3960
+            },
+            {
+              "id": "FwmTGraDTy8",
+              "title": "CHUYỆN MA CHÚ 3 DUY | TẬP 283: ÂM BINH CẮT DUYÊN ÂM",
+              "channel": "CHUYỆN MA CHÚ 3 DUY",
+              "channelId": "UCOoPlGpHO_HceMssbuIB8-w",
+              "subs": 1840000,
+              "views": 415794,
+              "ageDays": 1218.9073736805556,
+              "duration": 1922
+            },
+            {
+              "id": "CkD24_Uw2GE",
+              "title": "CHUYỆN MA CHÚ 3 DUY | TẬP 153: MẮC DUYÊN ÂM TRÊN ĐÈO HẢI VÂN",
+              "channel": "CHUYỆN MA CHÚ 3 DUY",
+              "channelId": "UCOoPlGpHO_HceMssbuIB8-w",
+              "subs": 1840000,
+              "views": 373687,
+              "ageDays": 1485.020406087963,
+              "duration": 2013
+            },
+            {
+              "id": "RuOr_Sw-xCY",
+              "title": "Nghe truyện ma : DUYÊN ÂM TIỀN KIẾP - Chuyện ma về mối nghiệt duyên hai kiếp của cô gái trẻ",
+              "channel": "Đất Đồng Radio - Truyện ma Nguyễn Huy",
+              "channelId": "UClZp4zxzAYD2cstZPK2jjvA",
+              "subs": 975000,
+              "views": 366333,
+              "ageDays": 1280.5732533101852,
+              "duration": 3628
+            },
+            {
+              "id": "fyZk12nhU3c",
+              "title": "Full Duyên Âm Cố Giữ II Cô Gái Bị Duyên Âm Nhưng Không Muốn Gỡ II Phim Ma Bắp Kể",
+              "channel": "Bibimbap Bắp - Phim Ma Bắp Kể",
+              "channelId": "UCEBQDN9AkNKZ2aiw9aNuZaw",
+              "subs": 243000,
+              "views": 334506,
+              "ageDays": 645.0342949768518,
+              "duration": 6749
+            },
+            {
+              "id": "v7VWWaxps_k",
+              "title": "DUYÊN ÂM - OST ÂM DƯƠNG LỘ - ĐÌNH DŨNG (Phiên bản tác giả) | LYRIC VIDEO",
+              "channel": "Đình Dũng Official",
+              "channelId": "UC97K8n_8YTcLVfjfXHOkc0w",
+              "subs": 1200000,
+              "views": 145444,
+              "ageDays": 592.6148852546296,
+              "duration": 356
+            },
+            {
+              "id": "SOR2ZLLBn20",
+              "title": "Duyên Âm x Đánh Đố - QTrung Remix | Nhạc Hot Tik Tok Remix Mới Nhất 2024",
+              "channel": "Ozun Music",
+              "channelId": "UCKIVZj7GKbbJNXMF-0C6sig",
+              "subs": 2490,
+              "views": 129636,
+              "ageDays": 1029.6600241435185,
+              "duration": 185
+            },
+            {
+              "id": "mvpvKGHlY78",
+              "title": "DUYÊN ÂM TIỀN KIẾP - Truyện Ma Đình Soạn Về CẮT DUYÊN QUỶ ÁM",
+              "channel": "Truyện Đình Soạn",
+              "channelId": "UCreRFNywHGrkRvixVkc_gUQ",
+              "subs": 740000,
+              "views": 127514,
+              "ageDays": 667.5732648842593,
+              "duration": 3865
+            },
+            {
+              "id": "sLJNm31pSR4",
+              "title": "(Full) Duyên âm trong tiệm bánh bao | Thế Giới Kì Quái",
+              "channel": "Thế Giới Kì Quái",
+              "channelId": "UCD7fSaifIXiByqWR4JCT2NA",
+              "subs": 209000,
+              "views": 124566,
+              "ageDays": 177.86305655092593,
+              "duration": 2746
+            },
+            {
+              "id": "GKSn-KWEDfQ",
+              "title": "TRUYỆN MA CÔ BÉ HÀ NỘI | DUYÊN ÂM VỚI QUỶ CỤT ĐẦU",
+              "channel": "Cô Bé Hà Nội ",
+              "channelId": "UCf_ThrhqhRmQpiicVaYOzDA",
+              "subs": 86700,
+              "views": 84210,
+              "ageDays": 745.5522116435185,
+              "duration": 1765
+            },
+            {
+              "id": "qtqgHkbRqJk",
+              "title": "Tập 1 - 33 | Duyên âm | Mưa Vietsub",
+              "channel": "Mưa Vietsub",
+              "channelId": "UCmtwEe9KenTiAJjZWAT05bQ",
+              "subs": 148000,
+              "views": 39617,
+              "ageDays": 388.7153597916667,
+              "duration": 7075
+            },
+            {
+              "id": "11LMHpNmwyk",
+              "title": "Duyên Âm - Hoàng Thùy Linh #music #karaoke #bigsalemuasam",
+              "channel": "Bigsale Mua Sắm",
+              "channelId": "UCOxZL8O-xYL15TU-RoEN6JA",
+              "subs": 34400,
+              "views": 37367,
+              "ageDays": 588.0543644212963,
+              "duration": 41
+            },
+            {
+              "id": "RLc2mupDVxA",
+              "title": "[ TRUYỆN KINH DỊ ] DUYÊN ÂM 1 | TÁO LINH DỊ",
+              "channel": "Táo Linh Dị",
+              "channelId": "UCmINqhboycvbX9lwsgNjmaA",
+              "subs": 27100,
+              "views": 16912,
+              "ageDays": 596.5312857175926,
+              "duration": 5262
+            },
+            {
+              "id": "zbfe3IcbTp8",
+              "title": "Duyên âm là gì? Dấu hiệu nhận biết có duyên âm theo đuổi - Chân lý sống",
+              "channel": "Chân lý cuộc sống",
+              "channelId": "UCL4hUiQoA8W5f2Y18gp2fFw",
+              "subs": 3170,
+              "views": 15827,
+              "ageDays": 1667.0107417361112,
+              "duration": 181
+            },
+            {
+              "id": "-GYXy6Hu_8A",
+              "title": "Duyên Âm Remix (Bản Hot TikTok) - Hoàng Thùy Linh | Thiên Linh Linh Ơ Địa Linh Linh Remix",
+              "channel": "Diệu Anh Music",
+              "channelId": "UCdicUthP3j7UQr0dFxGprkg",
+              "subs": 3380,
+              "views": 2017,
+              "ageDays": 10.07329960648148,
+              "duration": 232
+            }
+          ]
+        }
+      ],
+      "metrics": {
+        "n": 25,
+        "medianViews": 373687,
+        "medianViewsPerDay": 355.7045715558342,
+        "recentStrong": 1,
+        "smallWins": 1,
+        "outlier": 0.971280276816609,
+        "bigShare": 0.4,
+        "channels": 21,
+        "medianAgeDays": 1190.5211236805555,
+        "shortsShare": 0.04,
+        "medianDurationMin": 32.03333333333333
+      },
+      "score": 55
+    },
+    {
+      "id": "ma-troi",
+      "name": "Ma trơi",
+      "seeds": [
+        "ma trơi"
+      ],
+      "suggestions": [
+        "ma trơi",
+        "ma trơi là gì",
+        "ma trơi ngoài đời",
+        "ma trơi xuất hiện",
+        "ma trơi đá",
+        "ma trơi bibimbap",
+        "brand ma trơi cháy phố",
+        "lửa ma trơi",
+        "doraemon ma trơi",
+        "con ma trơi"
+      ],
+      "queries": [
+        {
+          "q": "ma trơi",
+          "metrics": {
+            "n": 25,
+            "medianViews": 79324,
+            "medianViewsPerDay": 90.55405657300605,
+            "recentStrong": 3,
+            "smallWins": 3,
+            "outlier": 1.199,
+            "bigShare": 0.24,
+            "channels": 24,
+            "medianAgeDays": 1189.6045425925927,
+            "shortsShare": 0.44,
+            "medianDurationMin": 1.1333333333333333
+          },
+          "videos": [
+            {
+              "id": "DYcmPYKemi0",
+              "title": "Trừ tà nhưng hơi nhát",
+              "channel": "Hat Snow Player",
+              "channelId": "UCN_Zhu6FImgfqKeHUBlZcVg",
+              "subs": 2260000,
+              "views": 9681323,
+              "ageDays": 538.6363134259259,
+              "duration": 27
+            },
+            {
+              "id": "y5zIFRIGYgM",
+              "title": "Cô gái trải nghiệm thử căn nhà ma và cái kết 🙄",
+              "channel": "Mạnh Mới Mẻ",
+              "channelId": "UCVxGudjvaHXM72Ftqw0B4yQ",
+              "subs": 4750000,
+              "views": 8782507,
+              "ageDays": 665.8891722222222,
+              "duration": 23
+            },
+            {
+              "id": "eeQBSbEx9TM",
+              "title": "Sét đánh ma kinh khủng trên ngọn dừa - #shorts",
+              "channel": "LBA Review",
+              "channelId": "UCc6svguUYKR1cEbAYrXxIqQ",
+              "subs": 2560,
+              "views": 4772169,
+              "ageDays": 1821.156325,
+              "duration": 9
+            },
+            {
+              "id": "cEvoMlt0hCs",
+              "title": "Trải nghiệm đáng sợ khi chơi nhà ma 😫  #Dukie #matnahuyenbi #Chuyenma #kinhdi #shorts",
+              "channel": "Mặt Nạ Huyền Bí",
+              "channelId": "UCf3oqmI6OTU2_OsB6R-_7NA",
+              "subs": 562000,
+              "views": 1304144,
+              "ageDays": 988.6658736111111,
+              "duration": 24
+            },
+            {
+              "id": "OoTwdGUDuOc",
+              "title": "Đi đêm về 'TƯỞNG GẶP MA TRƠI', cô gái sợ đỏ mặt cho đến khi nó 'TIẾN LẠI GẦN' | Tin Nhanh 3 Phút",
+              "channel": "TIN NHANH 3 PHÚT",
+              "channelId": "UCZkUq9FCPbKpo6jzZdz3cZw",
+              "subs": 1760000,
+              "views": 1134968,
+              "ageDays": 1189.6045425925927,
+              "duration": 122
+            },
+            {
+              "id": "7SFMIFsv4Qk",
+              "title": "Giải mã hiện tượng \"Lửa Ma Trơi\" #tomtatnhanh #reviewnhanh #quytrinhsanxuat #khampha #kienthuc",
+              "channel": "Tiếng Cười Kiến Thức",
+              "channelId": "UC0raWDVsHywdFReCdFXcZ6Q",
+              "subs": 449000,
+              "views": 1069184,
+              "ageDays": 617.5732115740741,
+              "duration": 68
+            },
+            {
+              "id": "mFB18emHwgw",
+              "title": "Ma Trơi Là Có Thật? Khoa Học Nói Gì? 😱👻",
+              "channel": "WonderLab AI VN",
+              "channelId": "UCVtuD8pUUcXrZViwmS1yCqg",
+              "subs": 1240,
+              "views": 526859,
+              "ageDays": 14.223385185185185,
+              "duration": 25
+            },
+            {
+              "id": "D9aUs8q_zeI",
+              "title": "Phim Hoạt Hình - MA TRƠI - Nhân Tài Đại Việt - Kỹ Năng Sống",
+              "channel": "Xưởng Phim Hoạt Hình",
+              "channelId": "UCY2SRXe4hzc2wy2cFnbyu6A",
+              "subs": 537000,
+              "views": 357783,
+              "ageDays": 1888.948176851852,
+              "duration": 496
+            },
+            {
+              "id": "LWScnxfNl34",
+              "title": "Ma Trơi - Tập 1 II Ma Trơi Nơi Trường Học II TG Thảo Trang II Truyện Ma Bắp Đọc",
+              "channel": "Bibimbap Bắp",
+              "channelId": "UCz9EKTfkli-d60xidsIhyxA",
+              "subs": 1790000,
+              "views": 246956,
+              "ageDays": 1714.9936398148147,
+              "duration": 2477
+            },
+            {
+              "id": "_4n8nVi8GH8",
+              "title": "Ma Trơi | Truyện Ma Dân Gian Hay | Nguyễn Huy | Thảo Trang - Series Tết Âm Hồn",
+              "channel": "Đất Đồng Radio - Truyện ma Nguyễn Huy",
+              "channelId": "UClZp4zxzAYD2cstZPK2jjvA",
+              "subs": 975000,
+              "views": 181975,
+              "ageDays": 2009.5731421296296,
+              "duration": 4581
+            },
+            {
+              "id": "pW29O8syaDQ",
+              "title": "MA TRƠI | CHUYỆN NỘI KỂ | Truyện Ngắn",
+              "channel": "Truyện của Emma",
+              "channelId": "UCgytV4KxfjU9jbBtpwQJ7ig",
+              "subs": 273000,
+              "views": 176089,
+              "ageDays": 1624.7547625,
+              "duration": 198
+            },
+            {
+              "id": "Aog71HtpvMw",
+              "title": "Ma Trơi - Tập 2/Hết II Ma Trơi Nơi Trường Học II TG Thảo Trang II Truyện Ma Bắp Đọc",
+              "channel": "Bibimbap Bắp",
+              "channelId": "UCz9EKTfkli-d60xidsIhyxA",
+              "subs": 1790000,
+              "views": 154667,
+              "ageDays": 1713.993662962963,
+              "duration": 2654
+            },
+            {
+              "id": "h5sSte-9flY",
+              "title": "Giải Thích Hiện Tượng: \" Ma trơi \" 📚 Mr. Skeleton Thí Nghiệm",
+              "channel": "Mr.Skeleton Thí Nghiệm",
+              "channelId": "UCmtZSIs4mtTrKsM-BAh2cCw",
+              "subs": 86200,
+              "views": 79324,
+              "ageDays": 1943.5875287037038,
+              "duration": 168
+            },
+            {
+              "id": "vpu4LzI1eWU",
+              "title": "Video ma. Lửa ma trơi .New 2017",
+              "channel": "Huy Nguyen",
+              "channelId": "UCVwlyU-MpH1ZsVbNZHfkg5w",
+              "subs": 58,
+              "views": 73413,
+              "ageDays": 3592.596938425926,
+              "duration": 11
+            },
+            {
+              "id": "zGi_g_esNTY",
+              "title": "Thầy Khoan Trấn Bãi Ma Trơi — Cây Cọc Thứ Bảy Đóng Vào Một Mạng Người",
+              "channel": "HẺM Truyện Ma",
+              "channelId": "UCpnZwzQZ2TLyHBoE8CmLliA",
+              "subs": 1500000,
+              "views": 71857,
+              "ageDays": 123.5211513888889,
+              "duration": 4283
+            },
+            {
+              "id": "xmGXdk60vUY",
+              "title": "Các Loại Ma Ở Việt Nam 🇻🇳 | Ma Trơi #creepy #horror #horrorstories #ghost #truyenma #vietnam",
+              "channel": "Truyện Mi Kể ",
+              "channelId": "UC0XhCXj_fV-CDPybhONya7g",
+              "subs": 139000,
+              "views": 31889,
+              "ageDays": 507.8081305555556,
+              "duration": 50
+            },
+            {
+              "id": "PIgoFYDU_1M",
+              "title": "Đêm nào ngoài nghĩa địa cũng có ba đốm lửa xanh đi thành hàng - Ma trơi kỳ truyện",
+              "channel": "Bách Quỷ Dân Gian",
+              "channelId": "UCOxco5RGQJNrBCFVtD8kOKg",
+              "subs": 13200,
+              "views": 28789,
+              "ageDays": 2.687841203703704,
+              "duration": 1699
+            },
+            {
+              "id": "tEsjqYC3TJo",
+              "title": "Giải thích hiện tượng ma trơi - Thầy Phạm Thắng",
+              "channel": "Thầy Phạm Thắng",
+              "channelId": "UCAddta3aiDh6u9B4xCh3w7g",
+              "subs": 179000,
+              "views": 26800,
+              "ageDays": 3398.63982037037,
+              "duration": 206
+            },
+            {
+              "id": "-zzIS1B6ilE",
+              "title": "Ma Trơi và bí ẩn \"sởn gai ốc\" #shorts",
+              "channel": "Lưu Trữ Kiến Thức",
+              "channelId": "UCpnnl44MDv1GYLGa2q1YZvw",
+              "subs": 17400,
+              "views": 22339,
+              "ageDays": 1397.9055148148148,
+              "duration": 21
+            },
+            {
+              "id": "vHno5kdRUHo",
+              "title": "Ma trơi",
+              "channel": "Huy",
+              "channelId": "UCrnlqmW12yvpNKmMpymtJcA",
+              "subs": 326,
+              "views": 19403,
+              "ageDays": 1069.5004916666667,
+              "duration": 8
+            },
+            {
+              "id": "AtNhZp-yGG8",
+              "title": "Ma trơi có thật không?  #hoahocthuvi",
+              "channel": "Hóa Học Không Khó (Cô Pha)",
+              "channelId": "UCfUBGXWGrwO4Y_-Cvk1KPvw",
+              "subs": 2490,
+              "views": 11393,
+              "ageDays": 408.50825787037036,
+              "duration": 35
+            },
+            {
+              "id": "f5GS7nx4_AQ",
+              "title": "Ma chơi",
+              "channel": "Manh Nobita",
+              "channelId": "UC6M_aTu7v92FbApMFp0AFIQ",
+              "subs": 124,
+              "views": 10746,
+              "ageDays": 1490.8850287037037,
+              "duration": 23
+            },
+            {
+              "id": "McKcD_sffS8",
+              "title": "Ma Trơi Là Gì? Giải Thích Hiện Tượng Ma Chơi Trong 3 Phút | Giải Pháp Và Sáng Tạo",
+              "channel": "Giải Pháp Và Sáng Tạo",
+              "channelId": "UChkqMublNqzoSV55BRweiTQ",
+              "subs": 34800,
+              "views": 4470,
+              "ageDays": 1132.8298666666667,
+              "duration": 188
+            },
+            {
+              "id": "QZphOWAsau8",
+              "title": "Ma Trơi Là Gì? Bí Ẩn Hiện Tượng Gặp Ma Trơi - Cùng MC Đình Soạn Vén Màn Bí Ẩn",
+              "channel": "Ế Ồ Review",
+              "channelId": "UCYTg42XI77RjqBfN-She7Yg",
+              "subs": 44400,
+              "views": 4012,
+              "ageDays": 2095.5835819444446,
+              "duration": 661
+            },
+            {
+              "id": "EFWrAMRaOrM",
+              "title": "Ma trơi là gì? Tia chớp trong bong bóng có thể là lời giải #shorts #hientuongbian  #khoahọctựnhiên",
+              "channel": "Vạn Tượng Ký",
+              "channelId": "UCsI4Db8aSqlMyJRWUXqt_Jw",
+              "subs": 858,
+              "views": 1199,
+              "ageDays": 60.53146388888889,
+              "duration": 64
+            }
+          ]
+        }
+      ],
+      "metrics": {
+        "n": 25,
+        "medianViews": 79324,
+        "medianViewsPerDay": 90.55405657300605,
+        "recentStrong": 3,
+        "smallWins": 3,
+        "outlier": 1.199,
+        "bigShare": 0.24,
+        "channels": 24,
+        "medianAgeDays": 1189.6045425925927,
+        "shortsShare": 0.44,
+        "medianDurationMin": 1.1333333333333333
+      },
+      "score": 54
+    },
+    {
+      "id": "do-dem",
+      "name": "Đò chở vong",
+      "seeds": [
+        "đò đêm truyện ma"
+      ],
+      "suggestions": [],
+      "queries": [
+        {
+          "q": "đò đêm truyện ma",
+          "metrics": {
+            "n": 25,
+            "medianViews": 104553,
+            "medianViewsPerDay": 391.52371859492257,
+            "recentStrong": 10,
+            "smallWins": 1,
+            "outlier": 0.105,
+            "bigShare": 0.64,
+            "channels": 10,
+            "medianAgeDays": 187.5212062847222,
+            "shortsShare": 0.08,
+            "medianDurationMin": 64.86666666666666
+          },
+          "videos": [
+            {
+              "id": "nOjIUuBr70Y",
+              "title": "[SỢ LẮM] Cô Gái Lái Đò - Truyện Ma Có Thật Ở Việt Nam TG Trường Lê",
+              "channel": "HẺM Truyện Ma",
+              "channelId": "UCpnZwzQZ2TLyHBoE8CmLliA",
+              "subs": 1500000,
+              "views": 2182064,
+              "ageDays": 2911.5326183217594,
+              "duration": 6691
+            },
+            {
+              "id": "kwMUNcuEbHs",
+              "title": "Cái Giá Phải Trả Khi Lấy Đồ Của Ma - Truyện Ma Có Thật Cực Hay Về Mộ",
+              "channel": "HẺM Truyện Ma",
+              "channelId": "UCpnZwzQZ2TLyHBoE8CmLliA",
+              "subs": 1500000,
+              "views": 1586924,
+              "ageDays": 3181.498532673611,
+              "duration": 4834
+            },
+            {
+              "id": "IRq6fm13oDA",
+              "title": "[PHẦN 2] SỢ LẮM Cô Gái Lái Đò - Truyện Ma Có Thật Ở Việt Nam TG Trường Lê",
+              "channel": "HẺM Truyện Ma",
+              "channelId": "UCpnZwzQZ2TLyHBoE8CmLliA",
+              "subs": 1500000,
+              "views": 1035445,
+              "ageDays": 2910.511784988426,
+              "duration": 4695
+            },
+            {
+              "id": "5nptqO8IVgc",
+              "title": "[ Tập 1311 ] PHƠI ĐỒ QUA ĐÊM - Chuyện Tâm Linh",
+              "channel": "MYSU - Thy Thanh Pham",
+              "channelId": "UCLQzP5h6kdHZo7KRxumC_sw",
+              "subs": 1380000,
+              "views": 440689,
+              "ageDays": 1673.425372951389,
+              "duration": 2112
+            },
+            {
+              "id": "I_gjGAdw7Ls",
+              "title": "Ăn Thịt Lợn Năm Móng Là Quỷ Đội Lốt  - Đêm Cả Làng Bị Gọi Tên | Truyện Ma Đình Soạn Kể",
+              "channel": "HẺM Truyện Ma",
+              "channelId": "UCpnZwzQZ2TLyHBoE8CmLliA",
+              "subs": 1500000,
+              "views": 395659,
+              "ageDays": 78.52119471064815,
+              "duration": 3951
+            },
+            {
+              "id": "WimsKq9lU_s",
+              "title": "Đọc Truyện Ma: ĐÊM LÀNG QUÊ NGHÈO - HỒN MA Sét Đánh Dưới Mưa MC Đình Soạn Kể",
+              "channel": "HẺM Truyện Ma",
+              "channelId": "UCpnZwzQZ2TLyHBoE8CmLliA",
+              "subs": 1500000,
+              "views": 277732,
+              "ageDays": 925.5212062847222,
+              "duration": 4436
+            },
+            {
+              "id": "1QT9be0LLP4",
+              "title": "Đọc Truyện Ma: ÔNG TÔI LÀ THẦY PHÁP – Oan Hồn Sau Bàn Thờ Lập Ngửa Dòng Họ Vũ MC Đình Soạn Kể",
+              "channel": "HẺM Truyện Ma",
+              "channelId": "UCpnZwzQZ2TLyHBoE8CmLliA",
+              "subs": 1500000,
+              "views": 252825,
+              "ageDays": 136.52119471064816,
+              "duration": 4073
+            },
+            {
+              "id": "PecXyEuERvo",
+              "title": "Truyện ma MỘT CHUYẾN XE ĐÊM - Mưu Đồ Thế Mạng Và Quỷ Kế Hiến Tế Tài Lộc",
+              "channel": "Đất Đồng Radio - Truyện ma Nguyễn Huy",
+              "channelId": "UClZp4zxzAYD2cstZPK2jjvA",
+              "subs": 975000,
+              "views": 252544,
+              "ageDays": 514.5732896180556,
+              "duration": 7957
+            },
+            {
+              "id": "IQ1f_h8V1Co",
+              "title": "Đọc Truyện Ma: MƯU ĐỒ ÔNG PHÁN - Quan Tài Mở Nắp BÁO MỘNG Ác Nghiệp Bà Bẻo",
+              "channel": "HẺM Truyện Ma",
+              "channelId": "UCpnZwzQZ2TLyHBoE8CmLliA",
+              "subs": 1500000,
+              "views": 151072,
+              "ageDays": 592.5212062847222,
+              "duration": 4341
+            },
+            {
+              "id": "081RT8c_Jes",
+              "title": "Câu Đêm Gặp Quỷ - Câu Trúng Đồ Cúng Vong Nơi Thuỷ Điện Bỏ Hoang | Truyện Ma MC Đình Soạn Kể",
+              "channel": "HẺM Truyện Ma",
+              "channelId": "UCpnZwzQZ2TLyHBoE8CmLliA",
+              "subs": 1500000,
+              "views": 148424,
+              "ageDays": 44.5211715625,
+              "duration": 3843
+            },
+            {
+              "id": "zg1Ldc9kDbs",
+              "title": "Đọc Truyện Ma: BÙA NGẢI VÙNG CAO - Dùng BÙA YÊU XỨ MƯỜNG Lên Người Đã Có Vợ Con MC Đình Soạn Kể RỢN",
+              "channel": "HẺM Truyện Ma",
+              "channelId": "UCpnZwzQZ2TLyHBoE8CmLliA",
+              "subs": 1500000,
+              "views": 130875,
+              "ageDays": 794.5211947106482,
+              "duration": 4386
+            },
+            {
+              "id": "zB-QmbJZ3ew",
+              "title": "Đọc Truyện Ma: YỂM BÙA ĐÊM MƯA – Hũ Sành Chôn Dưới Gốc Cau Gọi Vong Đòi Mạng MC Đình Soạn Kể",
+              "channel": "HẺM Truyện Ma",
+              "channelId": "UCpnZwzQZ2TLyHBoE8CmLliA",
+              "subs": 1500000,
+              "views": 116304,
+              "ageDays": 192.5212062847222,
+              "duration": 4183
+            },
+            {
+              "id": "MxjU-gmPRMA",
+              "title": "Đọc Truyện Ma: ÔNG ĐỒ ĐÀO MỘ – Đóng Đinh Trấn Xác Gọi Hồn Báo Oán MC Đình Soạn Kể",
+              "channel": "HẺM Truyện Ma",
+              "channelId": "UCpnZwzQZ2TLyHBoE8CmLliA",
+              "subs": 1500000,
+              "views": 104553,
+              "ageDays": 193.52119471064816,
+              "duration": 3892
+            },
+            {
+              "id": "rWg1A_Mo19Y",
+              "title": "Đọc Truyện Ma: LỘC QUỶ – Thuyền Ma Trôi Sông Chở Lộc Dẫn Quỷ Về Nhà MC Đình Soạn Kể",
+              "channel": "HẺM Truyện Ma",
+              "channelId": "UCpnZwzQZ2TLyHBoE8CmLliA",
+              "subs": 1500000,
+              "views": 97312,
+              "ageDays": 161.52119471064816,
+              "duration": 4141
+            },
+            {
+              "id": "5QoejWOka2M",
+              "title": "Chuyện tâm linh Thy kể : CHUYẾN XE ĐÒ ĐÊM KHUYA",
+              "channel": "Xóm Ma",
+              "channelId": "UCk-HxLHDPIL3bXabdGgqNAg",
+              "subs": 106000,
+              "views": 94965,
+              "ageDays": 396.6149562847222,
+              "duration": 2673
+            },
+            {
+              "id": "MztIYPQUByQ",
+              "title": "Đọc Truyện Ma: LỜI NGUYỀN ÔNG ĐỒ MÁN – Nghiên Mực Yểm Tà Gọi Oan Hồn Dưới Bến Đò MC Đình Soạn Kể",
+              "channel": "HẺM Truyện Ma",
+              "channelId": "UCpnZwzQZ2TLyHBoE8CmLliA",
+              "subs": 1500000,
+              "views": 92745,
+              "ageDays": 175.5212062847222,
+              "duration": 4050
+            },
+            {
+              "id": "RtgDtLUpxYQ",
+              "title": "Đọc Truyện Ma: CON HẺM SỐ 103 – Quan Tài Đỏ Trấn Yểm Oan Hồn Đòi Mạng MC Đình Soạn Kể",
+              "channel": "HẺM Truyện Ma",
+              "channelId": "UCpnZwzQZ2TLyHBoE8CmLliA",
+              "subs": 1500000,
+              "views": 80861,
+              "ageDays": 167.5212062847222,
+              "duration": 3877
+            },
+            {
+              "id": "_jnkGOnCQAY",
+              "title": "Đọc Truyện Ma: ÔNG KIÊN CHÈO ĐÒ – Hũ Tro Cốt Rơi Xuống Sông Gọi Oán Hồn Báo Oán MC Đình Soạn Kể",
+              "channel": "HẺM Truyện Ma",
+              "channelId": "UCpnZwzQZ2TLyHBoE8CmLliA",
+              "subs": 1500000,
+              "views": 73419,
+              "ageDays": 187.5212062847222,
+              "duration": 3783
+            },
+            {
+              "id": "3UdWgID0B2o",
+              "title": "Chuyện ma có thật tập 2 Chuyến Đò Nửa Đêm Khách Trả Tiền Vàng Mã Qua Sông Hậu",
+              "channel": "Quí Kể Chuyện Ma",
+              "channelId": "UCpKzDA2MmuCjMt8JCYocNdQ",
+              "subs": 5800,
+              "views": 54565,
+              "ageDays": 46.94806971064815,
+              "duration": 56
+            },
+            {
+              "id": "l8bZ8QhcOIE",
+              "title": "[TẬP 35] Chuyện Ma Có Thật : GẶP MA VÌ PHƠI ĐỒ ĐÊM.",
+              "channel": "Nam Kể Chuyện Ma",
+              "channelId": "UC6jt82q8H5ottcWhFlQA_PA",
+              "subs": 126000,
+              "views": 5169,
+              "ageDays": 1343.8857548958333,
+              "duration": 326
+            },
+            {
+              "id": "_2BxTx5B6Y0",
+              "title": "Chuyện Ma Miền Tây · Tập 01 - Đò Đêm",
+              "channel": "Bến Khuya · Chuyện Xưa Nam Kỳ",
+              "channelId": "UCoixStcdjULzNm5Cm-9iVrw",
+              "subs": 1180,
+              "views": 2273,
+              "ageDays": 168.5511715625,
+              "duration": 13
+            },
+            {
+              "id": "xwH3Ti04_2c",
+              "title": "Nghe Truyện Ma | OAN HỒN CHỜ CHUYẾN ĐÒ ĐÊM",
+              "channel": "Truyện kể lúc 0 giờ",
+              "channelId": "UCJBh2iza5dxcAO9cUzvAscQ",
+              "subs": 205,
+              "views": 1320,
+              "ageDays": 33.53635674768518,
+              "duration": 2765
+            },
+            {
+              "id": "qEGo1dEgYBw",
+              "title": "Chuyến Đò Đêm Rằm | Truyện Ma Sông Nước | Canh Ba Tập 2",
+              "channel": "Canh Ba (Chuyện Ma Nửa Đêm)",
+              "channelId": "UCehCuDhiZXdNW9vfcDZUriQ",
+              "subs": 26,
+              "views": 105,
+              "ageDays": 16.44824332175926,
+              "duration": 481
+            },
+            {
+              "id": "Sbad2aZMzPo",
+              "title": "Truyện Ma Có Thật | Chuyến Đò Đêm - Tập 1: Bến Đò Cũ - Mười Một Khách Lên, Mười Khách Xuống",
+              "channel": "Truyện Ma Dài Kỳ",
+              "channelId": "UCJI2sx_mGlmuqn0cdiWXE2g",
+              "subs": 277,
+              "views": 2,
+              "ageDays": 22.069539618055554,
+              "duration": 539
+            },
+            {
+              "id": "pZq6TRsPYBY",
+              "title": "Truyện Ma Có Thật | Chuyến Đò Đêm - Tập 2: Sổ Khách Đêm - Người Thứ Mười Một Chờ Giữa Dòng",
+              "channel": "Truyện Ma Dài Kỳ",
+              "channelId": "UCJI2sx_mGlmuqn0cdiWXE2g",
+              "subs": 277,
+              "views": 1,
+              "ageDays": 21.73673869212963,
+              "duration": 529
+            }
+          ]
+        }
+      ],
+      "metrics": {
+        "n": 25,
+        "medianViews": 104553,
+        "medianViewsPerDay": 391.52371859492257,
+        "recentStrong": 10,
+        "smallWins": 1,
+        "outlier": 0.105,
+        "bigShare": 0.64,
+        "channels": 10,
+        "medianAgeDays": 187.5212062847222,
+        "shortsShare": 0.08,
+        "medianDurationMin": 64.86666666666666
+      },
+      "score": 41
+    },
+    {
+      "id": "ma-tranh",
+      "name": "Ma trành",
+      "seeds": [
+        "ma trành"
+      ],
+      "suggestions": [
+        "ma trành",
+        "ma trành trở lại",
+        "ma trành trở lại nhân vật triệu hổ",
+        "ma trành trở lại tâp 2 nhân vật triệu hổ",
+        "ma trành là gì",
+        "ma trành chú ba duy",
+        "ma trành rừng u minh",
+        "ma trành rừng tây bắc",
+        "ma trành phần 2",
+        "ma trành thần hổ"
+      ],
+      "queries": [
+        {
+          "q": "ma trành",
+          "metrics": {
+            "n": 25,
+            "medianViews": 16921,
+            "medianViewsPerDay": 43.85546116870502,
+            "recentStrong": 4,
+            "smallWins": 2,
+            "outlier": 0.337,
+            "bigShare": 0.16,
+            "channels": 23,
+            "medianAgeDays": 379.57247399305555,
+            "shortsShare": 0.04,
+            "medianDurationMin": 54.733333333333334
+          },
+          "videos": [
+            {
+              "id": "C9ravu9d6qY",
+              "title": "CHUYỆN MA CHÚ 3 DUY | TẬP 463 | BÙA QUỶ TRÀNH (Thầy 6 Liêm)",
+              "channel": "CHUYỆN MA CHÚ 3 DUY",
+              "channelId": "UCOoPlGpHO_HceMssbuIB8-w",
+              "subs": 1840000,
+              "views": 1694033,
+              "ageDays": 752.8820110185185,
+              "duration": 3981
+            },
+            {
+              "id": "J8t9ralPb1Q",
+              "title": "THẦN HỔ MA TRÀNH - Truyện Ma Mới Có Thật MC Đình Soạn Kể Rợn",
+              "channel": "HẺM Truyện Ma",
+              "channelId": "UCpnZwzQZ2TLyHBoE8CmLliA",
+              "subs": 1500000,
+              "views": 246719,
+              "ageDays": 1785.510645289352,
+              "duration": 4495
+            },
+            {
+              "id": "c9EHQ2bpJGs",
+              "title": "Truyện ma Nguyễn Huy kể: BẪY CỦA MA TRÀNH",
+              "channel": "Đất Đồng Radio - Truyện ma Nguyễn Huy",
+              "channelId": "UClZp4zxzAYD2cstZPK2jjvA",
+              "subs": 975000,
+              "views": 241504,
+              "ageDays": 629.4226244444444,
+              "duration": 4416
+            },
+            {
+              "id": "Q-9uiUPZwlQ",
+              "title": "[THẬT RỢN] Ma Trành Bắt Người - Truyện Ma Mới Có Thật Thế Mạng Thần Hổ MC Đình Soạn Kể",
+              "channel": "HẺM Truyện Ma",
+              "channelId": "UCpnZwzQZ2TLyHBoE8CmLliA",
+              "subs": 1500000,
+              "views": 221177,
+              "ageDays": 2053.5106337037037,
+              "duration": 4133
+            },
+            {
+              "id": "KbgNrSxc2Uc",
+              "title": "Kể Truyện Ma: Oán Thù Của Hổ – Chuyện Ma Làng Quê Mới Về Ma Trành Báo Oán | HẺM Truyện Ma",
+              "channel": "HẺM Truyện Ma",
+              "channelId": "UCpnZwzQZ2TLyHBoE8CmLliA",
+              "subs": 1500000,
+              "views": 196372,
+              "ageDays": 1188.9065596412038,
+              "duration": 3911
+            },
+            {
+              "id": "HSUbahCf3nU",
+              "title": "Kẻ dẫn lối không đường về - Ma Trành kỳ truyện",
+              "channel": "Khuất mặt Kỳ Truyện",
+              "channelId": "UCYLno7MAM5OMNULbCcoyNjw",
+              "subs": 47300,
+              "views": 149818,
+              "ageDays": 62.50481194444444,
+              "duration": 1106
+            },
+            {
+              "id": "e3rdH0RwqCQ",
+              "title": "NHỮNG CHUYỆN KỲ BÍ - HỔ TRÀNH || PHẦN 1",
+              "channel": "Tiên Sinh Kể Chuyện",
+              "channelId": "UCRC-EXfdo0r27goHt5H9hpQ",
+              "subs": 6220,
+              "views": 52809,
+              "ageDays": 108.88211519675926,
+              "duration": 5078
+            },
+            {
+              "id": "Uh-DSfMoM34",
+              "title": "Truyền Thuyết Ma Trành | Truyện Kinh Dị #quyantang4 #quyantanghotinh #horror #teeyod",
+              "channel": "Bồ Câu Kể Chuyện",
+              "channelId": "UCZr272oxpXW4lmbzhsSI7LA",
+              "subs": 12000,
+              "views": 49934,
+              "ageDays": 26.03397861111111,
+              "duration": 101
+            },
+            {
+              "id": "a4c71Uh4kd0",
+              "title": "MA TRÀNH RỪNG U MINH | Truyện ma Lê Huy An | Nó Là Một Lời Nguyền Sống",
+              "channel": "Truyện ma Lê Huy An",
+              "channelId": "UCITvIHOspiWXUcnJ2sZrS0A",
+              "subs": 120000,
+              "views": 40297,
+              "ageDays": 447.5732262962963,
+              "duration": 3914
+            },
+            {
+              "id": "np7QjYVy9GQ",
+              "title": "MA TRÀNH: Ông Ba Mươi - Làng nuôi hổ | Truyện ma dân gian",
+              "channel": "Dân gian dị truyện",
+              "channelId": "UCDI86DLNuLIQSmsAf71cYPw",
+              "subs": 1480,
+              "views": 23172,
+              "ageDays": 9.593990185185184,
+              "duration": 1729
+            },
+            {
+              "id": "lUK-ITryD5o",
+              "title": "MA TRÀNH - Rùng rợn loài ma từ người bị hổ ăn thịt",
+              "channel": "Xóm Ma",
+              "channelId": "UCk-HxLHDPIL3bXabdGgqNAg",
+              "subs": 106000,
+              "views": 22953,
+              "ageDays": 642.6148929629629,
+              "duration": 2124
+            },
+            {
+              "id": "OcKItlzaekU",
+              "title": "TẬP 1081: CHUYỆN MA XA XƯA | MA TRÀNH | TẬP 1 | HÀN BẢO KỂ",
+              "channel": "Chuyện Ma Hàn Bảo Kể",
+              "channelId": "UCfD-88sEJSnKBLle_pmwM7w",
+              "subs": 147000,
+              "views": 22612,
+              "ageDays": 1024.6146151967594,
+              "duration": 3104
+            },
+            {
+              "id": "dpZniGl0njs",
+              "title": "MA TRÀNH - Truyện Ma Kinh Dị | Trạm Dừng 1314",
+              "channel": "Trạm Dừng 1314",
+              "channelId": "UCIMIRzaui6g302Jo7h34mZA",
+              "subs": 23900,
+              "views": 16921,
+              "ageDays": 769.5730295370371,
+              "duration": 4011
+            },
+            {
+              "id": "3mBxu2X4zmU",
+              "title": "MA TRÀNH RỪNG CẤM - Oan hồn dưới nanh vuốt cọp tinh | Xóm Truyện Ma",
+              "channel": "Xóm Truyện Ma",
+              "channelId": "UCT9lBJqLVqp7dy89vM61yVg",
+              "subs": 313000,
+              "views": 15592,
+              "ageDays": 355.53154805555556,
+              "duration": 3624
+            },
+            {
+              "id": "-8l26zAHjko",
+              "title": "Ma Trành là gì ? #shorts",
+              "channel": "Từ Điển Lịch Sử",
+              "channelId": "UCdgaollH1RP8LsyvUrsRKQw",
+              "subs": 120000,
+              "views": 6280,
+              "ageDays": 1646.7944647337963,
+              "duration": 32
+            },
+            {
+              "id": "nWFeguaNNEI",
+              "title": "MA TRÀNH: NGHE MÁ GỌI TÊN TRONG RỪNG, ĐỪNG TRẢ LỜI",
+              "channel": "Truyện Kể Đêm Khuya",
+              "channelId": "UCs0ofvtGcMmHeJEdHNb--nQ",
+              "subs": 965,
+              "views": 2989,
+              "ageDays": 15.593839722222222,
+              "duration": 1275
+            },
+            {
+              "id": "pZUXeDAmoEw",
+              "title": "MA TRÀNH - Bị Gọi Tên Lúc Nửa Đêm, Tuyệt Đối Đừng Thưa… | Truyện Ma Dân Gian",
+              "channel": "Tôi Kể Chuyện",
+              "channelId": "UCer4O1G6XEDDERa6ngUeK7A",
+              "subs": 453,
+              "views": 1623,
+              "ageDays": 18.50517074074074,
+              "duration": 1595
+            },
+            {
+              "id": "WuZRWMkNrjU",
+              "title": "MA TRÀNH – KẺ ĐI THỨ TƯ | Ba Người Vào Rừng, Ai Đang Đi Theo?",
+              "channel": "Sau Nửa Đêm",
+              "channelId": "UCHbRsxcYWbYRr3IcSMmb9ig",
+              "subs": 84,
+              "views": 1487,
+              "ageDays": 35.594013333333336,
+              "duration": 1059
+            },
+            {
+              "id": "F0YsihOvwmc",
+              "title": "Năm 1989, Gặp Ma Trành Ở Vùng Kinh Tế Mới - Thanh Hùng | Sài Gòn Ký",
+              "channel": "Sài Gòn Ký",
+              "channelId": "UC5H5DKdP2g-wvSF8QXXcKtQ",
+              "subs": 20500,
+              "views": 1385,
+              "ageDays": 148.57316842592593,
+              "duration": 3284
+            },
+            {
+              "id": "Ph0UtpzgkCI",
+              "title": "Ma Trành - Truyện Ma Nguyễn Ngọc Ngạn - Đọc Truyện Đêm Khuya",
+              "channel": "Chuyện Đời Về Khuya",
+              "channelId": "UC6OB_jHABJ4ew9YCpfyMRvg",
+              "subs": 6490,
+              "views": 1318,
+              "ageDays": 435.61445315972225,
+              "duration": 6147
+            },
+            {
+              "id": "UnBRjd_fQhk",
+              "title": "MA TRÀNH - HỒN NGƯỜI BỊ HỔ ĂN Ở NÚI BÀ ĐEN",
+              "channel": "Radio Truyện Ma ",
+              "channelId": "UCtHqIBM4V-zIiMfoYTL3ueQ",
+              "subs": 531,
+              "views": 1142,
+              "ageDays": 379.57247399305555,
+              "duration": 1652
+            },
+            {
+              "id": "DN_rXwnAvMM",
+              "title": "Truyện ma có thật: Ma Trành",
+              "channel": "Kẻ Nuốt Chửng Ánh Sáng",
+              "channelId": "UC3aipo-HEzEJ_StcYzH20_w",
+              "subs": 261,
+              "views": 563,
+              "ageDays": 30.851559641203703,
+              "duration": 591
+            },
+            {
+              "id": "xiY3tj4yRSM",
+              "title": "Ma Trành – Tiếng Gọi Lúc Chạng Vạng – Truyện Ma Dân Gian Miền Bắc | Truyện Ma Làng",
+              "channel": "Truyện Ma Làng",
+              "channelId": "UCjhpA8CQoj2B3mK-_fO9tkQ",
+              "subs": 61,
+              "views": 423,
+              "ageDays": 395.6137008449074,
+              "duration": 4463
+            },
+            {
+              "id": "m2GlIx2CdjY",
+              "title": "Truyền Thuyết Về Ma Trành  | Việt Nam Huyền Sử",
+              "channel": "Người Tối Cổ",
+              "channelId": "UCar91TAs5lMBH2jfL8S1R9w",
+              "subs": 120,
+              "views": 337,
+              "ageDays": 354.78439528935183,
+              "duration": 4181
+            },
+            {
+              "id": "hKSUQ6uuhQo",
+              "title": "Ma Trành - Trành Quỷ | Ai đang gọi tên tôi trong rừng?",
+              "channel": "Thành Chưa ngủ",
+              "channelId": "UC7n9axZmZyMAQqIM8qYSGGA",
+              "subs": 1,
+              "views": 120,
+              "ageDays": 13.752462418981482,
+              "duration": 1144
+            }
+          ]
+        }
+      ],
+      "metrics": {
+        "n": 25,
+        "medianViews": 16921,
+        "medianViewsPerDay": 43.85546116870502,
+        "recentStrong": 4,
+        "smallWins": 2,
+        "outlier": 0.337,
+        "bigShare": 0.16,
+        "channels": 23,
+        "medianAgeDays": 379.57247399305555,
+        "shortsShare": 0.04,
+        "medianDurationMin": 54.733333333333334
+      },
+      "score": 39
+    },
+    {
+      "id": "mo-gio",
+      "name": "Mộ gió",
+      "seeds": [
+        "mộ gió"
+      ],
+      "suggestions": [
+        "mộ gió",
+        "mộ gió lương hải như",
+        "mộ gió unlimited",
+        "mộ gió là gì",
+        "mộ gió của hải như",
+        "mộ gió karaoke",
+        "mộ gió của lương hải như",
+        "mộ gió nguyễn ngọc tư",
+        "bia mộ gió tây hsr",
+        "phim mộ gió"
+      ],
+      "queries": [
+        {
+          "q": "mộ gió",
+          "metrics": {
+            "n": 25,
+            "medianViews": 4540,
+            "medianViewsPerDay": 4.023332233031752,
+            "recentStrong": 0,
+            "smallWins": 1,
+            "outlier": 0.5861538461538461,
+            "bigShare": 0.08,
+            "channels": 25,
+            "medianAgeDays": 912.0323032060185,
+            "shortsShare": 0.44,
+            "medianDurationMin": 4.6
+          },
+          "videos": [
+            {
+              "id": "sX_UKajL594",
+              "title": "Làm cửa cho ngôi mộ",
+              "channel": "Hoàng Reaction",
+              "channelId": "UCYU1keaQXAPmm-WmiNPxjNg",
+              "subs": 867000,
+              "views": 1889189,
+              "ageDays": 383.68274302083336,
+              "duration": 12
+            },
+            {
+              "id": "qegYHh0f0Mc",
+              "title": "Đừng tò mò trước những ngôi mộ 😱#shorts",
+              "channel": "Mắt kính cận",
+              "channelId": "UCEvy0oGUtaR_FZRc7qE7M6A",
+              "subs": 2280000,
+              "views": 674438,
+              "ageDays": 580.6139814467592,
+              "duration": 18
+            },
+            {
+              "id": "VXl-78iirIw",
+              "title": "Ngôi mộ có cửa sổ? 😰  #matnahuyenbi #Chuyenma #kinhdi #shorts",
+              "channel": "Mặt Nạ Huyền Bí",
+              "channelId": "UCf3oqmI6OTU2_OsB6R-_7NA",
+              "subs": 562000,
+              "views": 402697,
+              "ageDays": 711.6871643171296,
+              "duration": 35
+            },
+            {
+              "id": "LuVlSx--bG0",
+              "title": "Cận cảnh bốc mộ bà ngoại, tháng 10 năm 2024",
+              "channel": "Giả Hoàng Vũ Vlog",
+              "channelId": "UCZ9B34GNxbDiwpaQLLgJZpw",
+              "subs": 2800,
+              "views": 219183,
+              "ageDays": 709.6524305208334,
+              "duration": 8
+            },
+            {
+              "id": "qrrW8y6Q3VA",
+              "title": "Cận Cảnh Bốc 2 Ngôi Mộ 30 Năm Ở Gò Công",
+              "channel": "Chú Cuội Vlog",
+              "channelId": "UCEgHi7Mr2N5K9_VV8JssI6g",
+              "subs": 151000,
+              "views": 147041,
+              "ageDays": 575.6669675578704,
+              "duration": 60
+            },
+            {
+              "id": "LXIpayS2lCQ",
+              "title": "Ngôi mộ kì lạ",
+              "channel": "Có thể bạn chưa biết 2",
+              "channelId": "UCo5MP6RaOvY11fE95UdgmUw",
+              "subs": 1810000,
+              "views": 142762,
+              "ageDays": 388.6618518171296,
+              "duration": 13
+            },
+            {
+              "id": "lh3uH3Klt9k",
+              "title": "Mộ Gió | UnlimiteD | Liveshow Unlimited Symphony 2008",
+              "channel": "TAKEAWAY MUSIC",
+              "channelId": "UCCX8DlNKZNeudQx31BONO-A",
+              "subs": 127000,
+              "views": 38593,
+              "ageDays": 4012.620370335648,
+              "duration": 397
+            },
+            {
+              "id": "f3cgqNwmWyk",
+              "title": "UnlimiteD - Mộ gió",
+              "channel": "HEHEMETAL",
+              "channelId": "UCBshQLaNTnrdhxF-eYO4FhQ",
+              "subs": 4260,
+              "views": 11027,
+              "ageDays": 5196.7796411689815,
+              "duration": 592
+            },
+            {
+              "id": "GNvIR-JIDHA",
+              "title": "Lập mộ giả (mộ gió) để thờ người đã Mất có về được không?",
+              "channel": "GIẢI MÃ TÂM LINH - TS VŨ THẾ KHANH",
+              "channelId": "UC98iXF5zwtmwePijM4vH2og",
+              "subs": 2180,
+              "views": 7718,
+              "ageDays": 1526.031446724537,
+              "duration": 403
+            },
+            {
+              "id": "FpF7k5vgkRg",
+              "title": "Mộ gió Việt Nam – Sự thật đau lòng phía sau nghi lễ lạ",
+              "channel": "Tôi Yêu Việt Nam Official",
+              "channelId": "UC-JGZhq1hn-RJVC6DnhSvcw",
+              "subs": 83700,
+              "views": 6055,
+              "ageDays": 185.03148144675927,
+              "duration": 39
+            },
+            {
+              "id": "d1ZjzPWApz4",
+              "title": "Bí Ẩn Mộ Gió Và Chiêu Hồn Nạp Táng | Củn TV #Shorts",
+              "channel": "Củn TV",
+              "channelId": "UCk5f4bIVE7XtGK7awGfm8Eg",
+              "subs": 137000,
+              "views": 5915,
+              "ageDays": 1097.6670022800927,
+              "duration": 57
+            },
+            {
+              "id": "8ckdTM1UD3w",
+              "title": "Thuật Phong Thủy Mộ Phần P5 -  Bí Ẩn Mộ Gió",
+              "channel": "GIẢI MÃ TÂM LINH",
+              "channelId": "UCHUK4Q4g_wKaRgWybGzL9mA",
+              "subs": 1170,
+              "views": 4973,
+              "ageDays": 1843.811886539352,
+              "duration": 374
+            },
+            {
+              "id": "nzcIG3oN8x8",
+              "title": "Truyện ngắn  Mộ Gió Nguyễn Ngọc Tư - SaiGonVoice 91",
+              "channel": "Quốc Cường Nguyễn",
+              "channelId": "UCjqOHJnp-x3v4LomSRmIZqA",
+              "subs": 2180,
+              "views": 4540,
+              "ageDays": 1426.5731944097222,
+              "duration": 881
+            },
+            {
+              "id": "JFTHI9E1QaI",
+              "title": "Dạy Cúng Nghi Thức làm mộ gió  \"thầy vũ duy đăng thái bình",
+              "channel": " LINH THÔNG BẢO THƯ ĐƯỜNG",
+              "channelId": "UCFwWcwRFoYeSfZSp65qk1FA",
+              "subs": 5410,
+              "views": 2773,
+              "ageDays": 1432.4945254282406,
+              "duration": 5978
+            },
+            {
+              "id": "YKL_iRupysg",
+              "title": "KHÚC TRÁNG CA BIỂN (MỘ GIÓ) | NSND QUỐC HƯNG & HỢP XƯỚNG (LIVE TRÁI TIM BIỂN ĐẢO 2023)",
+              "channel": "NSND QUỐC HƯNG",
+              "channelId": "UCaAhjBKwGr5xpVlnBxVclhw",
+              "subs": 17300,
+              "views": 2446,
+              "ageDays": 1341.495520798611,
+              "duration": 290
+            },
+            {
+              "id": "lvcPSljSNGw",
+              "title": "[#36] Truyện Ma | ĐÊM DỜI CHÍN MỘ GIÓ, NGÔI MỘ CUỐI GỌI TÊN NGƯỜI CÒN SỐNG | Đêm Âm Ký Audio",
+              "channel": "Đêm Âm Ký Audio",
+              "channelId": "UCjXC697AdxXgLj15Jkb6H6A",
+              "subs": 1370,
+              "views": 2394,
+              "ageDays": 91.65646987268518,
+              "duration": 5459
+            },
+            {
+              "id": "9GKbMOxZdEA",
+              "title": "Làm Mộ Gió #phongthuy #lyson #cuocsong",
+              "channel": "LÝ SỐ - PHONG THỦY",
+              "channelId": "UCgs6d__iZT6Q-e9HMfGygXw",
+              "subs": 14800,
+              "views": 2298,
+              "ageDays": 677.4933448726852,
+              "duration": 34
+            },
+            {
+              "id": "nzLDHx1r4aU",
+              "title": "Chiêu Hồn Mộ Gió - Tổ Cô linh thiêng về ứng nghiệmm bát hương hóa dương !",
+              "channel": "Lạc Việt",
+              "channelId": "UCF43O0kJYHKlaTCeJ_5cPBA",
+              "subs": 19,
+              "views": 1733,
+              "ageDays": 1767.1147569097222,
+              "duration": 376
+            },
+            {
+              "id": "cqXxCpa3pTc",
+              "title": "Mộ Gió | UnlimiteD | Bài Hát Việt |",
+              "channel": "Long Quoc",
+              "channelId": "UCeGLSw0sJgR4IT-U7P8r8Ew",
+              "subs": 1460,
+              "views": 1103,
+              "ageDays": 1953.8996874652778,
+              "duration": 465
+            },
+            {
+              "id": "wvXytwbCWjw",
+              "title": "Mộ không có xác? Mộ gió #shorts #truyenma",
+              "channel": "Đường Âm",
+              "channelId": "UChiCoWLkocc4nABxlYpHXUg",
+              "subs": 311,
+              "views": 1052,
+              "ageDays": 31.656354131944443,
+              "duration": 50
+            },
+            {
+              "id": "6x3p2H9XQVk",
+              "title": "Bí Ẩn Mộ Gió Ở Lý Sơn",
+              "channel": "Dã sử Kỳ thư",
+              "channelId": "UCDrZkSFNdG8ViPsOQXN9nBg",
+              "subs": 1300,
+              "views": 762,
+              "ageDays": 414.86488422453704,
+              "duration": 15
+            },
+            {
+              "id": "XQ4b_jbBXQ0",
+              "title": "80 Liệt sỹ (mất xác) lập mộ gió, mộ giả được không? Cách thức nếu được",
+              "channel": "Thầy Linh Phong thủy",
+              "channelId": "UCtO74ll6bCZjYajKWtFeTCw",
+              "subs": 5500,
+              "views": 700,
+              "ageDays": 1448.5731596875,
+              "duration": 276
+            },
+            {
+              "id": "kpEEgx_GIiE",
+              "title": "Mộ Gió Là Gì? Tại Sao? Phải Lập Mộ Gió.",
+              "channel": "Cuộc Sống Muôn Màu",
+              "channelId": "UCQ87cgNcRrMnN1B7RmrOouA",
+              "subs": 1670,
+              "views": 467,
+              "ageDays": 116.0729397800926,
+              "duration": 375
+            },
+            {
+              "id": "RN65N1QmUiE",
+              "title": "MỘ GIÓ - UnlimiteD Symphony 2009",
+              "channel": "Đức Nhà Xịn",
+              "channelId": "UCqdDPMrMDpFQnH7iFVLRmtg",
+              "subs": 2,
+              "views": 220,
+              "ageDays": 912.0323032060185,
+              "duration": 505
+            },
+            {
+              "id": "-cMEsQlb0BA",
+              "title": "Mộ Gió Trailer HD",
+              "channel": "Đỗ Xuân Thắng",
+              "channelId": "UC1-EblLQJO2741Q9wDd_6kQ",
+              "subs": 5,
+              "views": 182,
+              "ageDays": 4489.94196755787,
+              "duration": 96
+            }
+          ]
+        }
+      ],
+      "metrics": {
+        "n": 25,
+        "medianViews": 4540,
+        "medianViewsPerDay": 4.023332233031752,
+        "recentStrong": 0,
+        "smallWins": 1,
+        "outlier": 0.5861538461538461,
+        "bigShare": 0.08,
+        "channels": 25,
+        "medianAgeDays": 912.0323032060185,
+        "shortsShare": 0.44,
+        "medianDurationMin": 4.6
+      },
+      "score": 23
+    },
+    {
+      "id": "hinh-nhan",
+      "name": "Hình nhân thế mạng",
+      "seeds": [
+        "hình nhân thế mạng"
+      ],
+      "suggestions": [
+        "hình nhân thế mạng anh money",
+        "hình nhân thế mạng là gì",
+        "bùa hình nhân thế mạng",
+        "coi hình nhân thế mạng",
+        "đốt hình nhân thế mạng",
+        "làm hình nhân thế mạng",
+        "cách làm hình nhân thế mạng",
+        "ảo thuật hình nhân thế mạng",
+        "truyện ma hình nhân thế mạng",
+        "anh muốn đi hình nhân thế mạng"
+      ],
+      "queries": [
+        {
+          "q": "hình nhân thế mạng",
+          "metrics": {
+            "n": 25,
+            "medianViews": 3776,
+            "medianViewsPerDay": 12.441273253628044,
+            "recentStrong": 5,
+            "smallWins": 0,
+            "outlier": 0.5784285714285714,
+            "bigShare": 0.16,
+            "channels": 23,
+            "medianAgeDays": 196.1619779976852,
+            "shortsShare": 0.2,
+            "medianDurationMin": 15.266666666666667
+          },
+          "videos": [
+            {
+              "id": "w3dF9_q-TgI",
+              "title": "Ku Tý phiêu lưu ký #520 : Hình Nhân Thế Mạng :)) #anhmoney #hocsinh #shorts vlog đi học sinh",
+              "channel": "Anh Money 💰",
+              "channelId": "UCS1n-bPyQmcNmOcHG9U5Eow",
+              "subs": 1490000,
+              "views": 6263254,
+              "ageDays": 196.1619779976852,
+              "duration": 179
+            },
+            {
+              "id": "L63TR-cuUJc",
+              "title": "Ku Tý phiêu lưu ký #522 : Con Hình Nhân Báo Thủ #anhmoney #hocsinh #shorts vlog đi hoc sinh",
+              "channel": "Anh Money 💰",
+              "channelId": "UCS1n-bPyQmcNmOcHG9U5Eow",
+              "subs": 1490000,
+              "views": 3177661,
+              "ageDays": 191.1564340162037,
+              "duration": 180
+            },
+            {
+              "id": "A6MdZY1cMSo",
+              "title": "Ku Tý Phiêu Lưu Ký #520 - #524 (Tuyển tập video YouTube Shorts) : Hình Nhân Thế Mạng, Thiên Tài Toán",
+              "channel": "Anh Money 💰",
+              "channelId": "UCS1n-bPyQmcNmOcHG9U5Eow",
+              "subs": 1490000,
+              "views": 1784152,
+              "ageDays": 187.7812141087963,
+              "duration": 1381
+            },
+            {
+              "id": "m9WhpDtE9xE",
+              "title": "Cuốn sổ nợ - Hình nhân thế mạng kỳ truyện",
+              "channel": "Khuất mặt Kỳ Truyện",
+              "channelId": "UCYLno7MAM5OMNULbCcoyNjw",
+              "subs": 47300,
+              "views": 328422,
+              "ageDays": 43.531515034722226,
+              "duration": 2305
+            },
+            {
+              "id": "uceHHEpceiA",
+              "title": "HÌNH NHÂN THẾ MẠNG | Truyện Ngắn",
+              "channel": "Truyện của Emma",
+              "channelId": "UCgytV4KxfjU9jbBtpwQJ7ig",
+              "subs": 273000,
+              "views": 157911,
+              "ageDays": 1342.644304386574,
+              "duration": 205
+            },
+            {
+              "id": "SisO7WU6kAg",
+              "title": "HÌNH NHÂN THẾ MẠNG CÓ THỂ ĐIỀU KHIỂN MỌI NGƯỜI TRONG GAME CỦA SLENDERMAN",
+              "channel": "SlenderMan™",
+              "channelId": "UCtr3boXbtzcDAzY9b6M25NA",
+              "subs": 7900000,
+              "views": 91092,
+              "ageDays": 673.6427534606481,
+              "duration": 605
+            },
+            {
+              "id": "z3kbErWQCY4",
+              "title": "Hình Nhân Thế Mạng Được Hay Không? | Phật Pháp Vấn Đáp | Thầy Thích Trúc Thái Minh",
+              "channel": "Thầy Thích Trúc Thái Minh",
+              "channelId": "UCVxXqKctjgo_GPlA7gEHkUQ",
+              "subs": 629000,
+              "views": 60562,
+              "ageDays": 3006.573216423611,
+              "duration": 1038
+            },
+            {
+              "id": "AvFEIiaZP80",
+              "title": "Năm 11 Tuổi Tôi Lỡ Gọi Tên Em Trai Trong Đêm… | Hình Nhân Thế Mạng | Nam Dị Lục Quyển 2",
+              "channel": "Nam Dị Lục",
+              "channelId": "UCH6WF_62FlE0fwdYf10_IGQ",
+              "subs": 5140,
+              "views": 24012,
+              "ageDays": 46.547568275462964,
+              "duration": 1888
+            },
+            {
+              "id": "fnU3Uvfbi0o",
+              "title": "Tục lệ dùng hình nhân thế mạng của dân gian Trung Quốc và những điều bí ẩn đằng sau...(tập 1)",
+              "channel": "Super Detective",
+              "channelId": "UCeH6waGSF8YIVw-D69F05fw",
+              "subs": 118000,
+              "views": 14145,
+              "ageDays": 1623.9063877199073,
+              "duration": 216
+            },
+            {
+              "id": "yQJXn-swDc0",
+              "title": "Nguồn gốc của hình nhân thế mạng #shorts",
+              "channel": "Từ Điển Lịch Sử",
+              "channelId": "UCdgaollH1RP8LsyvUrsRKQw",
+              "subs": 120000,
+              "views": 13148,
+              "ageDays": 1643.8111793865742,
+              "duration": 42
+            },
+            {
+              "id": "bQTVzZK88pI",
+              "title": "VỤ ÁN HÌNH NHÂN THẾ MẠNG (PHẦN KẾT) #tintuc #nguocdonglichsu #kechuyen #news #yeah #giangho #giaitri",
+              "channel": "𝟾ᴋʙᴇᴛ - HỒ SƠ ĐEN",
+              "channelId": "UCMm2tqMIUJuz8HB5TtMViaQ",
+              "subs": 8360,
+              "views": 7816,
+              "ageDays": 555.3645474421296,
+              "duration": 41
+            },
+            {
+              "id": "KS5baRAs_80",
+              "title": "Hình nhân thế mạng - Truyền Thuyết Đô Thị - Hoạt hình",
+              "channel": "Truyền Thuyết Đô Thị",
+              "channelId": "UC09-1122QPXe-Yp4yN89r-Q",
+              "subs": 229,
+              "views": 7546,
+              "ageDays": 1064.1344317013888,
+              "duration": 20
+            },
+            {
+              "id": "EG0K8t3v6o0",
+              "title": "Full | Hình Nhân Thế Mạng | Vũ Vietsub",
+              "channel": "Vũ Vietsub",
+              "channelId": "UCFZegYUGp_vsQ3zJZWymu1g",
+              "subs": 52500,
+              "views": 3776,
+              "ageDays": 303.50591318287036,
+              "duration": 916
+            },
+            {
+              "id": "wYX0TrP6UJ4",
+              "title": "Tất Tần Tật Về Hình Nhân: Thế Mạng, Trấn Yểm, Thư Yếm | Huyền Môn Ký Sự",
+              "channel": "Huyền môn Ký sự",
+              "channelId": "UCXz5ym7Ap9uGh02Qcg7yCnQ",
+              "subs": 1140,
+              "views": 2763,
+              "ageDays": 484.57323957175925,
+              "duration": 976
+            },
+            {
+              "id": "EyxBmltFz8s",
+              "title": "HÌNH NHÂN THẾ MẠNG | Truyện Ma Nghe Mà Sởn Da Gà Vì Sợ",
+              "channel": "Truyện Ma Kể Muộn",
+              "channelId": "UCfQ7rv0fZBInlgZzO5-si2w",
+              "subs": 1730,
+              "views": 1974,
+              "ageDays": 10.594084479166666,
+              "duration": 4662
+            },
+            {
+              "id": "3ITghf7usLU",
+              "title": "Thế này gọi là Hình Nhân Thế Mạng",
+              "channel": "Người Lái Xe",
+              "channelId": "UCKV3LlKllr3EHvKQ1JTN2Ag",
+              "subs": 634,
+              "views": 1881,
+              "ageDays": 836.9801840162037,
+              "duration": 16
+            },
+            {
+              "id": "zQD4kxsS_5Q",
+              "title": "Hình Nhân Thế Mạng - Truyện Tâm Linh | Khách Trọ Cõi Âm",
+              "channel": "Khách Trọ Cõi Âm",
+              "channelId": "UCGLL4by4ouaQmfebuvm02rQ",
+              "subs": 287,
+              "views": 1454,
+              "ageDays": 9.903598368055556,
+              "duration": 2029
+            },
+            {
+              "id": "orKClvNl99U",
+              "title": "CỔ TÍCH HÌNH NHÂN THẾ MẠNG | CỔ TÍCH VIỆT NAM | PHIM TRUYỆN CỔ TÍCH HAY NHẤT 2025 | GHIỀN CỔ TÍCH",
+              "channel": "Ghiền Cổ Tích",
+              "channelId": "UCyq0ihPAENgLFewP56rBTpw",
+              "subs": 364000,
+              "views": 1202,
+              "ageDays": 437.61394559027775,
+              "duration": 8266
+            },
+            {
+              "id": "Zt7xcirkBHs",
+              "title": "Hình Nhân Thế Mạng Là Gì? Sự Thật Phía Sau Tục Đốt Hình Nhân!  #phongtucvietnam",
+              "channel": "Phong Tục Việt Nam TVT | Vietnamese Customs",
+              "channelId": "UC2koIf0V3AkqmT1BlKClvaA",
+              "subs": 10000,
+              "views": 1107,
+              "ageDays": 111.03129512731482,
+              "duration": 46
+            },
+            {
+              "id": "V53AzRKQ_b4",
+              "title": "Bí Ẩn Làng Nghề Làm Hình Nhân Thế Mạng",
+              "channel": "Cải Bắp review ",
+              "channelId": "UC-Zo59RP-uAf2_FpPLzwt_w",
+              "subs": 441,
+              "views": 644,
+              "ageDays": 43.96976734953704,
+              "duration": 6283
+            },
+            {
+              "id": "1HpkOtN9tDo",
+              "title": "TRUYỆN MA ĐÌNH SOẠN : HÌNH NHÂN THẾ MẠNG / CHUYỆN MA ĐÌNH SOẠN KỂ SỢ",
+              "channel": "TRUYỆN MA MC ĐÌNH SOẠN",
+              "channelId": "UCZVt8Flc15PkugOL1Nsj1mA",
+              "subs": 1170,
+              "views": 362,
+              "ageDays": 153.98990623842593,
+              "duration": 3715
+            },
+            {
+              "id": "LNZ1PMIXc4o",
+              "title": "Hình Nhân Thế Mạng – Chỉ Là Truyền Thuyết Hay Có Thật?",
+              "channel": "CCTV KHÁM PHÁ",
+              "channelId": "UCkwR0tpb9RdJfAQWPwwxpgw",
+              "subs": 17,
+              "views": 217,
+              "ageDays": 360.4150104050926,
+              "duration": 217
+            },
+            {
+              "id": "jyLdYP-tBxM",
+              "title": "[Truyện Audio] HÌNH NHÂN THẾ MẠNG | Hắc Hắc Audio",
+              "channel": "Hắc Hắc Audio",
+              "channelId": "UCBQ4coeS1Q5Ff5z6AqY2l5g",
+              "subs": 72,
+              "views": 192,
+              "ageDays": 69.90661920138889,
+              "duration": 2866
+            },
+            {
+              "id": "A80OdN3xUYQ",
+              "title": "TRUYỆN MA KINH DỊ : HÌNH NHÂN THẾ MẠNG | CHUYỆN MA ĐÌNH SOẠN MỚI NHẤT",
+              "channel": "Truyện Ma Mc Đình Soạn",
+              "channelId": "UCcPIPpYsY6Q6kn-JVDuuFkw",
+              "subs": 1160,
+              "views": 57,
+              "ageDays": 184.57323957175925,
+              "duration": 4140
+            },
+            {
+              "id": "BZ5Q4HXNAFs",
+              "title": "Ý NGhĩa của hình nhân thế mạng",
+              "channel": "Phong Thuỷ Tường Minh TV",
+              "channelId": "UCxVMAH7gUiM9-zszIDKj9uA",
+              "subs": 15500,
+              "views": 57,
+              "ageDays": 153.38439697916667,
+              "duration": 188
+            }
+          ]
+        }
+      ],
+      "metrics": {
+        "n": 25,
+        "medianViews": 3776,
+        "medianViewsPerDay": 12.441273253628044,
+        "recentStrong": 5,
+        "smallWins": 0,
+        "outlier": 0.5784285714285714,
+        "bigShare": 0.16,
+        "channels": 23,
+        "medianAgeDays": 196.1619779976852,
+        "shortsShare": 0.2,
+        "medianDurationMin": 15.266666666666667
+      },
+      "score": 21
+    }
+  ]
+}

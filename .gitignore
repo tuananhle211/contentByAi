@@ -1,22 +1,33 @@
-# Đưa lên toàn bộ mã nguồn dự án, TRỪ những thứ dưới đây.
+# Đẩy lên toàn bộ dự án (kể cả output, .cache, .env, .secrets — người dùng chọn 01/12/2026), TRỪ:
 
-# Video đã render, giọng đọc, khung hình, cache (sinh lại được bằng scripts/build.mjs)
-output/
-.cache/
+# File media nặng (ảnh, âm thanh, video). Ảnh minh hoạ README trong .github vẫn đưa lên.
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.gif
+*.mp4
+*.m4v
+*.mov
+*.webm
+*.mkv
+*.avi
+*.ogv
+*.mp3
+*.wav
+*.m4a
+*.ogg
+*.opus
+*.aac
+*.flac
+!.github/*.jpg
+!.github/*.png
+
+# Thư viện cài lại được (npm install / pip)
 node_modules/
 .venv/
 
-# Khung hình tách từ clip NASA/ESA (~2,9 GB) — tạo lại bằng scripts/anh-that.mjs --video
-videos/*/assets/clips/
-
-# Bí mật: khoá API, token YouTube
-.env
-.secrets/
-
-# Mẫu giọng OmniVoice (bản ghi giọng người thật, không phải mã nguồn)
-channel/research/giong-omnivoice/
-
-# Tài liệu mua của H2DEV — giấy phép cá nhân, không được chia sẻ
+# Tài liệu mua của H2DEV — giấy phép cá nhân "không chia sẻ"
 /skills/
 /h2dev_flow/
 /ancient_humans_master_prompt.docx.md
@@ -25,22 +36,6 @@ channel/research/giong-omnivoice/
 
 # Rác hệ thống
 .DS_Store
-*.bak
 
-# File media (ảnh, âm thanh, video) — chỉ giữ trên máy. Ảnh minh hoạ README trong .github vẫn đưa lên.
-*.jpg
-*.jpeg
-*.png
-*.webp
-*.gif
-*.mp4
-*.mov
-*.webm
-*.mp3
-*.wav
-*.m4a
-*.ogg
-*.aac
-*.flac
-!.github/*.jpg
-!.github/*.png
+# Token YouTube — GitHub chặn (push protection), chờ người dùng cho phép
+.secrets/

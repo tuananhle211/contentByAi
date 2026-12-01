@@ -1,0 +1,291 @@
+1
+00:00:00,422 --> 00:00:03,755
+Mỗi ngày ta ngước lên và thấy một bầu trời xanh ngắt
+
+2
+00:00:04,182 --> 00:00:05,576
+Nhưng nếu tôi nói rằng
+
+3
+00:00:05,576 --> 00:00:08,669
+ánh sáng Mặt Trời vốn dĩ không hề có màu xanh thì sao
+
+4
+00:00:10,468 --> 00:00:13,032
+Vậy tại sao bầu trời lại có màu xanh
+
+5
+00:00:13,447 --> 00:00:15,506
+Hãy cùng vẽ ra để hiểu nhé
+
+6
+00:00:17,310 --> 00:00:19,789
+Bí mật đầu tiên nằm ở chính ánh sáng
+
+7
+00:00:20,217 --> 00:00:24,376
+Năm 1666 nhà khoa học Isaac Newton chiếu một tia nắng qua
+
+8
+00:00:24,376 --> 00:00:25,665
+lăng kính thủy tinh
+
+9
+00:00:26,106 --> 00:00:27,729
+Và điều kỳ diệu xảy ra
+
+10
+00:00:27,729 --> 00:00:30,509
+ánh sáng trắng tách ra thành cả một dải cầu vồng
+
+11
+00:00:30,950 --> 00:00:32,681
+Đỏ cam vàng
+
+12
+00:00:32,681 --> 00:00:34,339
+lục lam chàm
+
+13
+00:00:34,339 --> 00:00:35,052
+tím
+
+14
+00:00:35,481 --> 00:00:38,282
+Nghĩa là ánh sáng trắng thực chất là hỗn hợp của tất
+
+15
+00:00:38,282 --> 00:00:39,415
+cả các màu
+
+16
+00:00:41,204 --> 00:00:43,019
+Mỗi màu là một sóng ánh sáng
+
+17
+00:00:43,019 --> 00:00:44,633
+với bước sóng khác nhau
+
+18
+00:00:45,060 --> 00:00:46,695
+Ánh sáng đỏ có sóng dài
+
+19
+00:00:46,695 --> 00:00:48,321
+khoảng 700 nanômét
+
+20
+00:00:48,762 --> 00:00:51,070
+Còn ánh sáng xanh lam có sóng ngắn hơn nhiều
+
+21
+00:00:51,070 --> 00:00:53,189
+chỉ khoảng 450 nanômét
+
+22
+00:00:53,618 --> 00:00:54,988
+Hãy nhớ chi tiết này
+
+23
+00:00:54,988 --> 00:00:56,794
+vì nó chính là chìa khóa
+
+24
+00:00:58,582 --> 00:01:00,000
+Trước khi đến mắt chúng ta
+
+25
+00:01:00,000 --> 00:01:02,420
+ánh sáng phải đi xuyên qua bầu khí quyển
+
+26
+00:01:02,847 --> 00:01:05,696
+Không khí chứa vô số phân tử nitơ và ôxy
+
+27
+00:01:05,696 --> 00:01:07,995
+nhỏ hơn bước sóng ánh sáng cả nghìn lần
+
+28
+00:01:08,424 --> 00:01:10,948
+Khi ánh sáng va vào những phân tử tí hon này
+
+29
+00:01:10,948 --> 00:01:12,886
+nó bị bật ra theo mọi hướng
+
+30
+00:01:13,316 --> 00:01:15,927
+Hiện tượng này gọi là tán xạ Rayleigh
+
+31
+00:01:17,724 --> 00:01:19,359
+Và đây là điều thú vị nhất
+
+32
+00:01:19,359 --> 00:01:21,814
+sóng càng ngắn thì càng bị tán xạ mạnh
+
+33
+00:01:22,241 --> 00:01:24,838
+Ánh sáng xanh lam bị tán xạ mạnh gần gấp sáu lần
+
+34
+00:01:24,838 --> 00:01:25,995
+ánh sáng đỏ
+
+35
+00:01:26,424 --> 00:01:28,888
+Thế là màu xanh bị hắt tung ra khắp bầu trời
+
+36
+00:01:28,888 --> 00:01:31,692
+còn màu đỏ và màu vàng thì phần lớn đi thẳng
+
+37
+00:01:33,482 --> 00:01:35,670
+Vì ánh sáng xanh bị tán xạ khắp nơi
+
+38
+00:01:35,670 --> 00:01:37,713
+dù bạn nhìn về hướng nào trên bầu trời
+
+39
+00:01:37,713 --> 00:01:40,553
+cũng có ánh sáng xanh từ hướng đó bay vào mắt bạn
+
+40
+00:01:40,992 --> 00:01:43,964
+Và đó chính là lý do bầu trời có màu xanh
+
+41
+00:01:45,748 --> 00:01:46,989
+Nhưng khoan đã
+
+42
+00:01:47,417 --> 00:01:49,376
+Ánh sáng tím có sóng còn ngắn hơn
+
+43
+00:01:49,376 --> 00:01:51,771
+lẽ ra phải bị tán xạ mạnh hơn nữa
+
+44
+00:01:52,213 --> 00:01:54,103
+Vậy sao trời không màu tím
+
+45
+00:01:54,532 --> 00:01:57,757
+Thứ nhất ánh sáng Mặt Trời vốn chứa ít màu tím hơn
+
+46
+00:01:58,186 --> 00:02:01,915
+Thứ hai một phần ánh tím bị hấp thụ ở tầng khí quyển cao
+
+47
+00:02:02,357 --> 00:02:03,378
+Và quan trọng nhất
+
+48
+00:02:03,378 --> 00:02:06,495
+mắt người nhạy với màu xanh hơn nhiều so với màu tím
+
+49
+00:02:08,298 --> 00:02:10,092
+Còn lúc hoàng hôn thì sao
+
+50
+00:02:10,520 --> 00:02:11,698
+Khi Mặt Trời xuống thấp
+
+51
+00:02:11,698 --> 00:02:15,030
+ánh sáng phải đi xuyên qua một lớp không khí dày hơn rất nhiều
+
+52
+00:02:15,460 --> 00:02:16,794
+Trên quãng đường dài ấy
+
+53
+00:02:16,794 --> 00:02:19,105
+ánh xanh đã bị tán xạ đi gần hết
+
+54
+00:02:19,534 --> 00:02:22,422
+Chỉ còn lại ánh đỏ và cam đến được mắt bạn
+
+55
+00:02:22,864 --> 00:02:25,139
+Và bầu trời rực lên sắc hoàng hôn
+
+56
+00:02:26,936 --> 00:02:28,294
+Một sự thật thú vị
+
+57
+00:02:28,294 --> 00:02:29,316
+trên sao Hỏa
+
+58
+00:02:29,316 --> 00:02:30,918
+mọi thứ lại ngược lại
+
+59
+00:02:31,357 --> 00:02:34,350
+Ban ngày bầu trời ở đó có màu vàng cam như bơ
+
+60
+00:02:34,350 --> 00:02:36,481
+còn hoàng hôn lại mang sắc xanh lam
+
+61
+00:02:36,910 --> 00:02:39,386
+Lý do là bụi mịn trên sao Hỏa tán xạ ánh sáng
+
+62
+00:02:39,386 --> 00:02:41,060
+theo một cách hoàn toàn khác
+
+63
+00:02:42,874 --> 00:02:43,860
+Tóm lại nhé
+
+64
+00:02:43,860 --> 00:02:45,714
+ánh sáng trắng gồm nhiều màu
+
+65
+00:02:46,141 --> 00:02:49,270
+Không khí tán xạ ánh sáng xanh mạnh hơn ánh sáng đỏ
+
+66
+00:02:49,699 --> 00:02:53,140
+Ánh xanh lan khắp bầu trời và đi vào mắt ta từ mọi hướng
+
+67
+00:02:53,569 --> 00:02:55,063
+Đơn giản vậy thôi
+
+68
+00:02:56,856 --> 00:02:58,503
+Và đây là câu hỏi cho bạn
+
+69
+00:02:58,503 --> 00:03:00,510
+nếu bầu trời xanh là vì tán xạ
+
+70
+00:03:00,510 --> 00:03:02,412
+vậy tại sao mây lại màu trắng
+
+71
+00:03:02,840 --> 00:03:05,535
+Hãy để lại dự đoán của bạn ở phần bình luận
+
+72
+00:03:05,977 --> 00:03:08,104
+Và đừng quên đăng ký kênh Vẽ Là Hiểu
+
+73
+00:03:08,104 --> 00:03:10,716
+để xem lời giải trong video tiếp theo nhé

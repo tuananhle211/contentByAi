@@ -1,0 +1,755 @@
+1
+00:00:00,391 --> 00:00:02,145
+You've heard it a hundred times
+
+2
+00:00:02,279 --> 00:00:04,424
+ancient people died at thirty
+
+3
+00:00:04,454 --> 00:00:06,091
+So here's a math puzzle
+
+4
+00:00:06,120 --> 00:00:07,862
+One baby dies at birth
+
+5
+00:00:07,891 --> 00:00:10,049
+Her sister lives to seventy
+
+6
+00:00:10,079 --> 00:00:11,664
+Their average lifespan
+
+7
+00:00:11,745 --> 00:00:12,809
+Thirty-five
+
+8
+00:00:12,813 --> 00:00:15,309
+Neither of them died at thirty-five
+
+9
+00:00:15,339 --> 00:00:20,427
+That's the trick hiding inside every ancient life expectancy
+
+10
+00:00:21,790 --> 00:00:26,188
+This is episode nine of How Your Ancestors Actually Lived
+
+11
+00:00:26,204 --> 00:00:29,472
+Today how long hunter-gatherers really live
+
+12
+00:00:29,472 --> 00:00:31,295
+when grandparents appeared
+
+13
+00:00:31,295 --> 00:00:33,883
+and why skeletons lie about age
+
+14
+00:00:33,913 --> 00:00:35,745
+Subscribe if you want the next one
+
+15
+00:00:37,091 --> 00:00:42,247
+In 2007 anthropologists Michael Gurven and Hillard Kaplan gathered
+
+16
+00:00:42,247 --> 00:00:45,759
+data on hunter-gatherer groups around the world
+
+17
+00:00:45,776 --> 00:00:47,817
+Life expectancy at birth
+
+18
+00:00:47,885 --> 00:00:50,486
+about thirty to thirty-seven years
+
+19
+00:00:50,516 --> 00:00:52,739
+Sounds like the myth is true
+
+20
+00:00:52,768 --> 00:00:56,345
+But that number is dragged down by one thing above all
+
+21
+00:00:56,388 --> 00:00:57,990
+children who died young
+
+22
+00:00:57,990 --> 00:01:00,173
+As we saw a few episodes ago
+
+23
+00:01:00,255 --> 00:01:03,950
+only about fifty-seven percent of children reached fifteen
+
+24
+00:01:05,282 --> 00:01:07,925
+So what about the ones who made it through childhood
+
+25
+00:01:07,925 --> 00:01:12,154
+Gurven and Kaplan looked at the most common age at which adults died
+
+26
+00:01:12,170 --> 00:01:15,187
+It was somewhere between sixty-eight and seventy-eight
+
+27
+00:01:15,217 --> 00:01:16,385
+Not thirty
+
+28
+00:01:16,402 --> 00:01:17,909
+Closer to seventy
+
+29
+00:01:17,938 --> 00:01:22,206
+The cavemen-die-at-thirty myth is basically a math error with a beard
+
+30
+00:01:23,548 --> 00:01:25,823
+Picture ten people from one camp
+
+31
+00:01:25,905 --> 00:01:27,464
+Four die as children
+
+32
+00:01:27,520 --> 00:01:29,196
+at one two
+
+33
+00:01:29,342 --> 00:01:31,149
+three and ten
+
+34
+00:01:31,152 --> 00:01:32,386
+Six grow up
+
+35
+00:01:32,454 --> 00:01:33,965
+and die at fifty-five
+
+36
+00:01:33,965 --> 00:01:36,699
+sixty-five seventy seventy
+
+37
+00:01:36,699 --> 00:01:38,688
+seventy-five and eighty
+
+38
+00:01:38,704 --> 00:01:40,605
+Their average age at death
+
+39
+00:01:40,605 --> 00:01:42,138
+about forty-three
+
+40
+00:01:42,168 --> 00:01:43,509
+The most common age
+
+41
+00:01:43,509 --> 00:01:44,495
+seventy
+
+42
+00:01:44,512 --> 00:01:46,969
+Which number tells you more about growing old
+
+43
+00:01:46,986 --> 00:01:50,107
+Averages are great at hiding grandmothers
+
+44
+00:01:51,462 --> 00:01:53,321
+But has it always been like this
+
+45
+00:01:53,337 --> 00:01:59,288
+In 2004 Rachel Caspari and Sang-Hee Lee counted older and younger
+
+46
+00:01:59,288 --> 00:02:01,419
+adults in fossil samples
+
+47
+00:02:01,449 --> 00:02:05,508
+Old here means roughly thirty or more
+
+48
+00:02:05,694 --> 00:02:07,435
+old enough to be a grandparent
+
+49
+00:02:07,452 --> 00:02:08,780
+In early Homo
+
+50
+00:02:08,780 --> 00:02:12,031
+there were about four young adults for every old one
+
+51
+00:02:12,048 --> 00:02:14,909
+Neanderthals still more young than old
+
+52
+00:02:14,952 --> 00:02:16,736
+But in the Early Upper Paleolithic
+
+53
+00:02:16,736 --> 00:02:18,949
+around thirty thousand years ago
+
+54
+00:02:18,949 --> 00:02:23,073
+it flipped about two older adults for every young one
+
+55
+00:02:23,090 --> 00:02:24,779
+Grandparents had arrived
+
+56
+00:02:26,120 --> 00:02:27,327
+Why does that matter
+
+57
+00:02:27,331 --> 00:02:29,554
+Older people carry knowledge
+
+58
+00:02:29,558 --> 00:02:31,355
+where the water is in a drought
+
+59
+00:02:31,355 --> 00:02:33,604
+which plants heal and which kill
+
+60
+00:02:33,620 --> 00:02:36,025
+the stories that hold a group together
+
+61
+00:02:36,042 --> 00:02:39,441
+And remember the Hadza grandmothers from episode five
+
+62
+00:02:39,441 --> 00:02:42,158
+digging tubers to feed the grandkids
+
+63
+00:02:42,162 --> 00:02:45,430
+More grandparents may have meant better-fed kids
+
+64
+00:02:45,430 --> 00:02:47,497
+and more knowledge passed down
+
+65
+00:02:47,526 --> 00:02:50,192
+Grandma the original search engine
+
+66
+00:02:51,525 --> 00:02:54,699
+Compare that with your closest living relatives
+
+67
+00:02:54,715 --> 00:02:58,123
+A 2001 study of wild chimpanzees
+
+68
+00:02:58,127 --> 00:02:59,581
+led by Kim Hill
+
+69
+00:02:59,624 --> 00:03:03,605
+found a life expectancy at birth of under fifteen years
+
+70
+00:03:03,635 --> 00:03:05,978
+And chimps that reach adulthood live
+
+71
+00:03:05,978 --> 00:03:09,113
+on average only about fifteen more
+
+72
+00:03:09,142 --> 00:03:14,152
+Hunter-gatherer humans who reach adulthood often get several decades more
+
+73
+00:03:14,168 --> 00:03:18,357
+A long old age is one of the strangest things about your species
+
+74
+00:03:19,716 --> 00:03:23,931
+And some ancestors made it to old age against the odds
+
+75
+00:03:23,948 --> 00:03:26,266
+At Dmanisi in Georgia
+
+76
+00:03:26,266 --> 00:03:31,223
+archaeologists found a skull about one point seven seven million years old
+
+77
+00:03:31,240 --> 00:03:34,166
+Its owner had lost nearly all their teeth
+
+78
+00:03:34,182 --> 00:03:35,845
+years before they died
+
+79
+00:03:35,862 --> 00:03:38,892
+No teeth no soft food from a supermarket
+
+80
+00:03:38,909 --> 00:03:42,200
+The researchers suggested someone may have helped them eat
+
+81
+00:03:42,216 --> 00:03:43,554
+That's still debated
+
+82
+00:03:43,583 --> 00:03:45,285
+But somehow they survived
+
+83
+00:03:46,646 --> 00:03:50,679
+Here's a detail about those Upper Paleolithic grandparents
+
+84
+00:03:50,709 --> 00:03:53,491
+They lived in the middle of the last Ice Age
+
+85
+00:03:53,508 --> 00:03:55,578
+Glaciers frozen winters
+
+86
+00:03:55,578 --> 00:03:56,838
+and no heating
+
+87
+00:03:56,868 --> 00:04:00,028
+So how did anyone survive long enough to get old
+
+88
+00:04:00,058 --> 00:04:01,512
+That's the next episode
+
+89
+00:04:02,848 --> 00:04:05,748
+There's another reason ancient people look young
+
+90
+00:04:05,791 --> 00:04:08,040
+the way we age skeletons
+
+91
+00:04:08,070 --> 00:04:11,885
+Bioarchaeologists read age from things like the pelvis
+
+92
+00:04:11,885 --> 00:04:13,252
+the skull's seams
+
+93
+00:04:13,252 --> 00:04:14,641
+and tooth wear
+
+94
+00:04:14,671 --> 00:04:16,855
+These work well for young adults
+
+95
+00:04:16,885 --> 00:04:21,087
+But many of the classic methods get blurry after about fifty
+
+96
+00:04:21,103 --> 00:04:25,865
+A seventy-year-old can end up in a box simply labeled fifty-plus
+
+97
+00:04:25,882 --> 00:04:27,167
+So in the record
+
+98
+00:04:27,236 --> 00:04:29,563
+old people can look younger than they were
+
+99
+00:04:29,567 --> 00:04:31,894
+The only time a skeleton flatters you
+
+100
+00:04:33,258 --> 00:04:36,614
+Remember Ötzi the Iceman from a few episodes back
+
+101
+00:04:36,644 --> 00:04:38,984
+He was about forty-five when he died
+
+102
+00:04:38,987 --> 00:04:40,494
+Not of old age
+
+103
+00:04:40,563 --> 00:04:43,541
+an arrowhead was found lodged in his shoulder
+
+104
+00:04:43,571 --> 00:04:46,670
+Yet his body already showed worn joints
+
+105
+00:04:46,670 --> 00:04:48,215
+and hardened arteries
+
+106
+00:04:48,258 --> 00:04:49,348
+That's typical
+
+107
+00:04:49,365 --> 00:04:52,044
+Ancient adults usually died of something
+
+108
+00:04:52,112 --> 00:04:54,521
+infections accidents violence
+
+109
+00:04:54,521 --> 00:04:55,663
+childbirth
+
+110
+00:04:55,693 --> 00:04:58,606
+Old age was often the one thing they never got to
+
+111
+00:04:59,948 --> 00:05:02,145
+Old writings tell the same story
+
+112
+00:05:02,175 --> 00:05:03,929
+The Bible's Psalm ninety
+
+113
+00:05:04,011 --> 00:05:06,602
+written around three thousand years ago
+
+114
+00:05:06,602 --> 00:05:10,322
+says a human life is threescore years and ten
+
+115
+00:05:10,365 --> 00:05:11,312
+Seventy
+
+116
+00:05:11,315 --> 00:05:12,852
+In ancient Greece
+
+117
+00:05:12,852 --> 00:05:16,624
+Socrates was about seventy when he was put on trial
+
+118
+00:05:16,667 --> 00:05:20,192
+The playwright Sophocles kept writing into his nineties
+
+119
+00:05:20,209 --> 00:05:21,924
+Plato reached about eighty
+
+120
+00:05:21,940 --> 00:05:24,632
+None of them got the memo about dying at thirty
+
+121
+00:05:25,953 --> 00:05:27,577
+Even in ancient Rome
+
+122
+00:05:27,607 --> 00:05:31,435
+where historians estimate life expectancy at birth was only around
+
+123
+00:05:31,435 --> 00:05:32,707
+twenty to thirty
+
+124
+00:05:32,763 --> 00:05:35,754
+the emperor Augustus lived to seventy-five
+
+125
+00:05:35,771 --> 00:05:38,332
+Same pattern as the hunter-gatherers
+
+126
+00:05:38,336 --> 00:05:40,315
+a terrible start for babies
+
+127
+00:05:40,315 --> 00:05:43,254
+and a decent run for anyone who made it through
+
+128
+00:05:43,258 --> 00:05:45,468
+Ancient life wasn't short
+
+129
+00:05:45,484 --> 00:05:46,783
+It was a filter
+
+130
+00:05:48,120 --> 00:05:49,666
+So what actually changed
+
+131
+00:05:49,683 --> 00:05:52,140
+Mostly children stopped dying
+
+132
+00:05:52,170 --> 00:05:54,539
+By Our World in Data's estimates
+
+133
+00:05:54,539 --> 00:05:56,450
+until at least 1800
+
+134
+00:05:56,480 --> 00:06:01,046
+more than a third of children everywhere died before their fifth birthday
+
+135
+00:06:01,063 --> 00:06:03,950
+Today it's about three and a half percent
+
+136
+00:06:03,967 --> 00:06:08,104
+Global life expectancy is now about seventy-three
+
+137
+00:06:08,120 --> 00:06:10,073
+Clean water toilets
+
+138
+00:06:10,073 --> 00:06:13,559
+vaccines antibiotics safer births
+
+139
+00:06:13,589 --> 00:06:16,893
+Your great-great-grandparents would call that a miracle
+
+140
+00:06:16,922 --> 00:06:18,208
+You call it Tuesday
+
+141
+00:06:19,562 --> 00:06:21,967
+What was killing so many children
+
+142
+00:06:21,984 --> 00:06:26,837
+Mostly infections diarrhea from dirty water and food
+
+143
+00:06:26,906 --> 00:06:31,056
+pneumonia measles and the dangers of birth itself
+
+144
+00:06:31,086 --> 00:06:33,413
+Remember last episode's toilets
+
+145
+00:06:33,429 --> 00:06:38,260
+Clean water and safe sanitation turned out to be some of the
+
+146
+00:06:38,260 --> 00:06:40,978
+most powerful medicine ever invented
+
+147
+00:06:42,316 --> 00:06:43,654
+And here's the twist
+
+148
+00:06:43,683 --> 00:06:46,505
+We've added a lot of years to the average
+
+149
+00:06:46,535 --> 00:06:48,358
+But the age that a lucky
+
+150
+00:06:48,358 --> 00:06:50,346
+healthy human can reach
+
+151
+00:06:50,376 --> 00:06:52,924
+It hasn't moved nearly as much
+
+152
+00:06:52,954 --> 00:06:55,385
+Seventy eighty ninety
+
+153
+00:06:55,571 --> 00:06:57,469
+your ancestors could get there too
+
+154
+00:06:57,485 --> 00:06:59,357
+The difference is that today
+
+155
+00:06:59,452 --> 00:07:01,258
+most people get the chance
+
+156
+00:07:02,598 --> 00:07:03,792
+And in one way
+
+157
+00:07:03,848 --> 00:07:06,553
+some foragers age better than you
+
+158
+00:07:06,557 --> 00:07:11,491
+In 2017 a team led by Hillard Kaplan scanned the hearts of over
+
+159
+00:07:11,491 --> 00:07:14,001
+seven hundred Tsimane adults in Bolivia
+
+160
+00:07:14,057 --> 00:07:15,827
+farmer-foragers who hunt
+
+161
+00:07:15,827 --> 00:07:17,516
+fish and farm
+
+162
+00:07:17,533 --> 00:07:21,787
+Eighty-five percent had no calcium buildup in their heart arteries at all
+
+163
+00:07:21,804 --> 00:07:27,438
+The researchers called it the lowest level of heart disease of any population studied
+
+164
+00:07:27,455 --> 00:07:28,666
+Lots of walking
+
+165
+00:07:28,666 --> 00:07:31,071
+a diet low in processed food
+
+166
+00:07:31,114 --> 00:07:34,313
+Their old people have the arteries your doctor dreams about
+
+167
+00:07:35,648 --> 00:07:38,691
+So did ancient humans die at thirty
+
+168
+00:07:38,721 --> 00:07:39,668
+Most didn't
+
+169
+00:07:39,685 --> 00:07:41,547
+Many never reached thirty at all
+
+170
+00:07:41,547 --> 00:07:43,744
+because they died as children
+
+171
+00:07:43,773 --> 00:07:47,276
+But those who made it through childhood often reached sixty
+
+172
+00:07:47,276 --> 00:07:49,134
+seventy or more
+
+173
+00:07:49,177 --> 00:07:51,478
+The real story isn't short lives
+
+174
+00:07:51,508 --> 00:07:54,681
+It's how many kids never got the chance to grow old
+
+175
+00:07:56,026 --> 00:07:57,142
+Quick recap
+
+176
+00:07:57,159 --> 00:08:00,085
+Low averages came mostly from child deaths
+
+177
+00:08:00,102 --> 00:08:03,002
+Adults often lived to around seventy
+
+178
+00:08:03,018 --> 00:08:06,908
+Grandparents became common about thirty thousand years ago
+
+179
+00:08:06,938 --> 00:08:07,989
+And next time
+
+180
+00:08:08,136 --> 00:08:10,684
+how did anyone survive the Ice Age
+
+181
+00:08:12,023 --> 00:08:16,225
+Next episode how did ancient humans survive the Ice Age
+
+182
+00:08:16,242 --> 00:08:18,729
+No heating no zippers
+
+183
+00:08:18,729 --> 00:08:21,043
+and winters that never seemed to end
+
+184
+00:08:21,073 --> 00:08:24,311
+Plus houses built out of mammoth bones
+
+185
+00:08:24,341 --> 00:08:25,392
+Coming soon
+
+186
+00:08:26,739 --> 00:08:29,031
+Who's the oldest person in your family
+
+187
+00:08:29,031 --> 00:08:30,407
+and what's their secret
+
+188
+00:08:30,437 --> 00:08:31,827
+Put it in the comments
+
+189
+00:08:31,856 --> 00:08:34,874
+And subscribe so you don't miss what happened next
