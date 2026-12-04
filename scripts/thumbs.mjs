@@ -1,5 +1,6 @@
 #!/usr/bin/env node
-// Render các mẫu thumbnail của một video: mỗi hàm export trong videos/<slug>/thumbs.js → output/<slug>/thumb-<tên>.jpg (1280x720)
+// Render các mẫu thumbnail của một video: mỗi hàm export trong videos/<slug>/thumbs.js → output/<slug>/thumb-<tên>.jpg (1280x720);
+// `export const doc = { a, b… }` → thumb-doc-<tên>.jpg dọc 1080x1920 (video dài khung dọc, ảnh bìa Facebook — channel/thumb-doc.js)
 // kèm bảng so sánh thumbs-preview.jpg (cỡ lớn + cỡ nhỏ như trên điện thoại).
 //   node scripts/thumbs.mjs <slug>
 import fs from 'node:fs';
@@ -28,30 +29,46 @@ const shots = await page.evaluate(async (slug) => {
   const images = {};
   await Promise.all(Object.entries(map).map(([n, f]) => new Promise((ok) => { const img = new Image(); img.onload = () => { images[n] = img; ok(); }; img.onerror = ok; img.src = `/videos/${slug}/${f}`; })));
   const res = {};
-  for (const [name, fn] of Object.entries(mod)) {
-    if (typeof fn !== 'function' || name === 'style') continue;
+  const draw = (fn, W, H) => {
     const c = document.createElement('canvas');
-    c.width = 1920; c.height = 1080;
-    const k = new Kit(c, { W: 1920, H: 1080, style: mod.style, images });
+    c.width = W; c.height = H;
+    const k = new Kit(c, { W, H, style: mod.style, images });
     k.credits = credits;
     k.begin({ scene: 0, t: 1e9, d: 1, gt: 0.2, still: true, pencil: false });
     fn(k);
-    res[name] = c.toDataURL('image/png');
+    return c.toDataURL('image/png');
+  };
+  for (const [name, fn] of Object.entries(mod)) {
+    if (typeof fn !== 'function' || name === 'style') continue;
+    res[name] = draw(fn, 1920, 1080);
   }
+  // export const doc = { a, b, … }: thumbnail DỌC 1080×1920 (video dài khung dọc → ảnh bìa Facebook), xem channel/thumb-doc.js
+  for (const [name, fn] of Object.entries(mod.doc ?? {})) if (typeof fn === 'function') res[`doc-${name}`] = draw(fn, 1080, 1920);
   return res;
 }, slug);
 await browser.close();
 server.close();
 
-const files = [];
+const files = [], docs = [];
+for (const f of fs.readdirSync(out)) if (/^thumb-doc-\w+\.jpg$/.test(f)) fs.unlinkSync(path.join(out, f)); // mẫu dọc cũ đã bỏ khỏi thumbs.js
 for (const [name, png] of Object.entries(shots)) {
   const tmp = path.join(out, `.thumb-${name}.png`);
   const jpg = path.join(out, `thumb-${name}.jpg`);
+  const vert = name.startsWith('doc-');
   fs.writeFileSync(tmp, Buffer.from(png.split(',')[1], 'base64'));
-  await run('ffmpeg', ['-y', '-loglevel', 'error', '-i', tmp, '-vf', 'scale=1280:720', '-q:v', '2', jpg]);
+  await run('ffmpeg', ['-y', '-loglevel', 'error', '-i', tmp, '-vf', vert ? 'scale=1080:1920' : 'scale=1280:720', '-q:v', '2', jpg]);
   fs.unlinkSync(tmp);
-  files.push(jpg);
+  (vert ? docs : files).push(jpg);
   console.log(`› ${path.relative(process.cwd(), jpg)}`);
+}
+// Bảng so sánh mẫu dọc: hàng trên 360x640, hàng dưới 135x240 (cỡ ô lưới Reels trên điện thoại).
+if (docs.length) {
+  const n = docs.length;
+  const inputs = docs.flatMap((f) => ['-i', f]);
+  const sc = docs.map((_, i) => `[${i}]split[s${i}a][s${i}b];[s${i}a]scale=360:640[b${i}];[s${i}b]scale=135:240,pad=360:260:112:10:0xf4f2ec[m${i}]`).join(';');
+  const fc = n > 1 ? `${sc};${docs.map((_, i) => `[b${i}]`).join('')}hstack=${n}[top];${docs.map((_, i) => `[m${i}]`).join('')}hstack=${n}[bot];[top][bot]vstack=2` : `${sc};[b0][m0]vstack=2`;
+  await run('ffmpeg', ['-y', '-loglevel', 'error', ...inputs, '-filter_complex', fc, path.join(out, 'thumbs-doc-preview.jpg')]);
+  console.log(`› ${path.relative(process.cwd(), path.join(out, 'thumbs-doc-preview.jpg'))}`);
 }
 // Bảng so sánh: hàng trên cỡ 640x360, hàng dưới cỡ 320x180 (như trong lưới đề xuất trên điện thoại).
 if (files.length) {

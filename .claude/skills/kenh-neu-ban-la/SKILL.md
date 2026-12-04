@@ -33,6 +33,20 @@ Ngày 13/11/2026 kênh đổi hướng: bỏ truyện lừa đảo kể ngôi "b
   - Cái rợn nhỏ, qua giác quan, có thể chối được: một tiếng động, một mùi, đồ vật xê dịch, ngày tháng trùng, câu người chết hay nói, đứa trẻ biết điều nó không thể biết. Cái nào cũng *gần như* giải thích được, nhưng không cái nào giải thích trọn (vẫn không debunk).
   - Tối đa MỘT khoảnh khắc "không thể" mỗi tập, gần cao trào, một người thấy, trong ánh sáng kém. KHÔNG cảnh phô diễn (đám rước lồng đèn tự đi, cá chép trôi ngược về đúng bến, trăng dưới giếng hát giọng bố, đếm ra 11 bàn chân).
   - Logic con người phải kín: động cơ, mốc thời gian, ai biết gì lúc nào; cú lật là một sự thật của con người (bí mật, món nợ, lời nói dối vì thương), yếu tố ma chỉ là khung.
+- **KHÓ ĐOÁN, ĐỔI MÔ TÍP (người dùng 02/12/2026: "từ tập sau thay đổi kịch bản 1 chút, khó đoán hơn, không người nghe cùng 1 mô típ bị chán").** Các tập 165–182 lặp một khuôn, người xem đoán được từ giữa truyện:
+  1. bí mật của thế hệ ông bà từ mấy chục năm trước (thời chiến, bỏ nhà, đổi con);
+  2. người khuất hoá ra thương / hy sinh / không giận → khóc, hoà giải;
+  3. một nhân chứng già ngồi kể một mạch để giải bí ẩn (ông Cửu, bà ngoại, bà Sáu);
+  4. người kể là đứa trẻ 10–12 tuổi, nhớ lại khi đã lớn;
+  5. kết bằng "năm nào cũng vậy…" + một chi tiết rợn mới;
+  6. con số năm tròn ("mười hai năm", "bốn mươi lăm năm");
+  7. làng ven sông / ao đồng bằng Bắc Bộ.
+  **Mỗi tập mới đổi ít nhất 3 trong 7 điểm trên, và không dùng điểm 2 hai tập liền.** Cách làm khó đoán:
+  - Gài một giả thuyết hợp lý (một nghi phạm, một lời giải thích ai cũng nghĩ tới) rồi lật nó ở giữa truyện; cú lật chính không đoán được trước 70% thời lượng.
+  - Cú lật có thể lạnh hoặc đáng sợ thay vì cảm động: người tưởng tốt có lỗi, nạn nhân hoá ra là người gây ra, người kể nhớ sai / chính người kể là nguyên nhân, "người khuất" không phải người ta tưởng.
+  - Để người kể tự lần ra qua vật chứng và chi tiết lệch, không để một người già kể lại cả đoạn.
+  - Đổi người kể (người lớn ở hiện tại, phụ nữ, người làm nghề), đổi bối cảnh (phố thị, chợ, bệnh viện, tàu hoả, miền núi, miền Tây), đổi kiểu kết (dừng ở một câu thoại, một phát hiện, một lựa chọn chưa làm).
+  - Vẫn giữ các luật khác: chân thật, một khoảnh khắc "không thể", không debunk, không ma.
 - **Ba lớp lật**:
   1. Giữa truyện: một vật hay giấy tờ lật thân phận (ví dụ chiếc vòng khắc cùng ngày sinh).
   2. Cao trào: lật ý nghĩa (thứ đáng sợ hoá ra là tình thương).
@@ -125,6 +139,7 @@ Ngày 13/11/2026 kênh đổi hướng: bỏ truyện lừa đảo kể ngôi "b
   - nền tối, một nguồn sáng, một vật hoặc nhân vật làm điểm nhìn;
   - từ khoá tín ngưỡng to màu `AMBER`, kèm MỘT câu hỏi 2 dòng chữ `PAPER` (≤ 9 chữ) ở bên trái;
   - không dùng nền tia, không viền sticker (đó là kiểu kênh cũ).
+  - **Video dài có thêm thumbnail DỌC 1080×1920** (người dùng 03/12/2026, từ tập 182) làm ảnh bìa khi đăng Facebook: trong `thumbs.js` thêm `export const doc = { a, b, c }` dùng `khung()` + `tieuDe()` của `channel/thumb-doc.js` (cùng cảnh với bản ngang, khung đứng quanh vật chứng; từ khoá ở trên, câu hỏi y≈1200, dải y > 1450 để trống cho caption/nút Facebook). Thu vật chứng cho lọt hẳn bề ngang 1080 (mẫu 182: áo `s: 1.5`; 187: mâm `ms: 0.8`). `node scripts/thumbs.mjs <slug>` → `thumb-doc-*.jpg` + `thumbs-doc-preview.jpg` (xem cả cỡ ô lưới); Studio → Gói đăng có mục tải.
 - **Mô tả:**
   - 2 đoạn nhá truyện ngôi "tôi", rồi 1 câu tóm tắt;
   - `footer` ghi "Truyện hư cấu dựa trên tín ngưỡng dân gian về …", câu định vị kênh và lời mời đăng ký;
@@ -182,7 +197,20 @@ Theo nhu cầu tìm kiếm, xem báo cáo.
     - Khung: một điều kiêng + tín hiệu gọi–đáp thời chống Pháp (câu sáo đầu/câu sau, đèn ở cửa sổ = có động) mà người kể vô tình đánh thức.
     - Cú lật: ông bị lính ép huýt gọi em về năm 1953, 45 năm tin mình lừa em; ông Cửu nấp cùng kể em đã thấy đèn mà vẫn tự về, láy dài cho bạn chạy.
     - Một khoảnh khắc "không thể": ván cầu ao lún, vệt chân trần ướt. Tập đầu có âm thật mang nội dung (tiếng huýt sáo tổng hợp `huyt`/`huyt2`).
-22. Phơi Áo Qua Đêm | Cái Áo Mẹ Tôi Quên Ngoài Dây Phơi: đã hứa trên poster cuối 181 (kiêng phơi quần áo qua đêm; áo ướt sũng mùi nước sông, túi có nắm cát, đêm không mưa).
+22. ✅ Phơi Áo Qua Đêm | Cái Áo Mẹ Tôi Quên Ngoài Dây Phơi: video 182 (02/12), làm một agent, không Short.
+    - Khung: một điều kiêng + món đồ lạ lặp lại (áo ướt, túi có cát → cát + hoa gạo → cát + kẹo lạc trên cột cổng → áo khô gấp trên hiên).
+    - Cú lật: nhãn cổ áo "Khang" = áo ông ngoại mẹ lấy đêm bỏ nhà; ảnh thờ = ông già ở quán nước đầu ngõ, 12 năm phiên nào cũng qua sông; mẹ biết, mỗi người đợi người kia bước qua cái ngõ.
+    - Một khoảnh khắc "không thể": cái áo căng phồng như có người mặc (qua cửa sổ). Kết: năm bà ngoại mất, trong túi có hai nắm cát.
+    Shorts làm bù 02/12: 183, 184 (của 182) và 185, 186 (của 181).
+23. ✅ Tiền Mua Đường | Tờ Tiền Tôi Nhặt Ở Ngã Ba Đầu Làng: video 187 + Shorts 188, 189 (02/12). **Tập đầu theo luật "khó đoán"** (đổi 6/7 điểm khuôn cũ).
+    - Khung: điều kiêng nhặt tiền ngã ba + món đồ lạ lặp lại (mâm thừa một bát úp sấp) + đánh lạc hướng hai lớp (trả tiền, cúng lễ mà bát vẫn thừa; ngờ bà Hến bán xôi rải tiền).
+    - Cú lật lạnh: người rải tiền mỗi đêm là bố (tiền gấp tam giác, đến bằng đường đê); bố ngủ gật tông anh Khải rồi bỏ chạy khi anh còn thở. Bố đi đầu thú, ba năm tù; mẹ anh Khải không tha.
+    - Một khoảnh khắc "không thể": ghế đẩu ở chỗ trống tự lùi ra. Kết: bố ra tù về, mâm vẫn sáu bát, cái thứ sáu úp sấp.
+24. ✅ Kỵ Tên | Mẹ Đặt Tên Em Tôi Trùng Tên Một Người Cả Họ Không Dám Nhắc: video 190 + Shorts 191, 192 (04/12), khung dọc, làm một agent. Đổi 7/7 điểm khuôn cũ (người kể 17 tuổi, khu tập thể nhà máy dệt thị xã 2001, bí mật của mẹ, vật chứng là giấy tờ).
+    - Khung: điều kiêng đặt tên trùng người đã khuất + em khóc đúng 1 giờ, chỉ nín khi gọi "Na" + lạc hướng hai lớp (cô út đã chết về đòi tên → gia phả gạch đỏ không ngày giỗ: cô còn sống; Na là con riêng của mẹ → giấy báo tử họ Đỗ).
+    - Cú lật lạnh: năm 1990 bà đứng sau cổng không mở cho cô Nguyệt bế con sốt cao; mẹ cầm nhẫn cưới đưa vào viện, Na mất 1 giờ 05 trong tay mẹ ("Na ơi, mẹ đây"). Bà đến chết vẫn không gọi tên ấy.
+    - Một khoảnh khắc "không thể": cái nôi tự đưa lúc 1 giờ, dừng khi tôi gọi "Na à?". Kết: em ba tuổi bảo người lạ "Con tên là Na."
+25. Đũa Cắm Bát Cơm | Đêm Nào Chị Y Tá Cũng Để Một Bát Cơm Ở Giường Số Chín: đã hứa trên poster cuối 190 (kiêng cắm đũa thẳng giữa bát cơm; người kể làm hộ lý bệnh viện huyện; giường số chín không có người nằm). Theo luật khó đoán.
 8. Trùng tang (đang bão hoà).
 
 ## Bài học từ dữ liệu

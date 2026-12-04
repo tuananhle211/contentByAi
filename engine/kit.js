@@ -70,6 +70,7 @@ export class Kit {
   // ---------- thời gian ----------
   cue(name, off = 0) {
     if (typeof name === 'number') return name + off;
+    if (Array.isArray(name)) return this.cue(name[0], (name[1] ?? 0) + off); // [cue, lệch]
     if (!(name in this.cues)) throw new Error(`Không có cue "{${name}}" trong lời thoại cảnh ${this.scene}`);
     return this.cues[name] + off;
   }

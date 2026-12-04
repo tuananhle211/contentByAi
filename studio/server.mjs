@@ -9,7 +9,7 @@ import { spawn } from 'node:child_process';
 import { ROOT, outDir, outputFile } from '../scripts/lib.mjs';
 import * as yt from '../scripts/youtube.mjs';
 import { videoReport, advice } from '../scripts/analytics.mjs';
-import { exportPubler, shareStatus, stopShare } from './facebook.mjs';
+import { exportPubler, shareStatus, stopShare, fbCaption } from './facebook.mjs';
 
 const PORT = +(process.env.STUDIO_PORT ?? 5180);
 const BASE = `http://127.0.0.1:${PORT}`;
@@ -92,12 +92,18 @@ function scanVideos(db) {
       ytDescription: ytj?.description ?? null,
       tags: ytj?.tags ?? [],
       thumbs: ['a', 'b', 'c'].filter((x) => fs.existsSync(path.join(out, `thumb-${x}.jpg`))).map((x) => `/output/${slug}/thumb-${x}.jpg?v=${fs.statSync(path.join(out, `thumb-${x}.jpg`)).mtimeMs}`),
+      // thumbnail DỌC 1080×1920 của video dài khung dọc (thumbs.js `export const doc`, channel/thumb-doc.js) → ảnh bìa Facebook
+      thumbsDoc: fs.existsSync(out) ? fs.readdirSync(out).filter((f) => /^thumb-doc-\w+\.jpg$/.test(f)).sort().map((f) => `/output/${slug}/${f}?v=${fs.statSync(path.join(out, f)).mtimeMs}`) : [],
       captions: fs.existsSync(path.join(out, 'captions.srt')) ? `/output/${slug}/captions.srt` : null,
       stills: fs.existsSync(stillsDir) ? fs.readdirSync(stillsDir).filter((f) => f.endsWith('.jpg')).sort().map((f) => `/output/${slug}/stills/${f}`) : [],
       uploaded,
       // Short: tập dài để chọn ở mục "Video liên quan" (meta.related = slug tập dài; Short không còn cảnh cuối "xem bản đầy đủ").
       relatedSlug: src.match(/related:\s*['"]([^'"]+)['"]/)?.[1] ?? null,
     };
+  }).map((v) => {
+    // Một ô Facebook trong Gói đăng: caption ngắn + hashtag (facebook.txt viết tay, không có thì tự ghép ≤ 400 ký tự, ≤ 5 hashtag).
+    const cap = fbCaption(v, db.channels.find((c) => c.id === v.channel)?.name);
+    return { ...v, fb: cap.text, fbHand: cap.hand };
   }).map((v, _, all) => {
     if (!v.relatedSlug) return v;
     const r = all.find((x) => x.slug === v.relatedSlug);

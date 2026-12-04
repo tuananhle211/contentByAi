@@ -485,22 +485,6 @@ async function renderAudience(v, refreshNow = false) {
 }
 function bindAud(v) { const b = $('#audRefresh'); if (b) b.onclick = () => renderAudience(v, true); }
 
-// Hashtag Facebook: hashtag cuối mô tả (bỏ #shorts → #reels) rồi tới thẻ YouTube, bỏ dấu, viết liền, tối đa 10;
-// luôn giữ hashtag tên kênh ở cuối.
-function fbTags(v) {
-  const norm = (s) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[đĐ]/g, 'd').toLowerCase().replace(/[^a-z0-9]+/g, '');
-  const fromDesc = ((v.ytDescription ?? v.description ?? '').match(/#[\p{L}\p{N}_]+/gu) ?? []).map((h) => h.slice(1));
-  const out = [];
-  for (const t of [...fromDesc, ...v.tags]) {
-    let h = norm(t);
-    if (h === 'shorts') h = 'reels';
-    if (h && !out.includes(h)) out.push(h);
-  }
-  const ch = norm(channels().find((c) => c.id === v.channel)?.name ?? '');
-  const list = ch ? [...out.filter((h) => h !== ch).slice(0, 9), ch] : out.slice(0, 10);
-  return list.map((h) => `#${h}`).join(' ');
-}
-
 // Gói đăng: mọi thứ cần dán vào YouTube Studio khi tải video lên tay, kèm giờ hẹn theo lịch và checklist.
 function kitHtml(v, topic) {
   const plan = topic?.planAt;
@@ -530,8 +514,9 @@ function kitHtml(v, topic) {
     ${field('Tiêu đề', 'kTitle', v.title)}
     ${field('Mô tả', 'kDesc', v.ytDescription ?? v.description)}
     ${v.tags.length ? field('Thẻ', 'kTags', v.tags.join(', ')) : ''}
-    ${fbTags(v) ? field('Tag Facebook', 'kFb', fbTags(v)) : ''}
+    ${v.fb ? field(`Facebook — caption + hashtag, dán một lần <span class="badge ${v.fb.length > 400 ? 'bad' : v.fbHand ? 'good' : ''}">${v.fbHand ? 'facebook.txt' : 'tự ghép từ mô tả'} · ${v.fb.length} ký tự</span>`, 'kFb', v.fb) : ''}
     ${v.thumbs.length ? `<div class="kitf"><b>Thumbnail</b><div class="kthumbs">${v.thumbs.map((t, i) => `<a href="${esc(t)}" download="${esc(v.slug)}-thumb-${'abc'[i]}.jpg" title="Tải xuống"><img src="${esc(t)}" alt="Mẫu ${'ABC'[i]}"><span>${'ABC'[i]}${i === 0 ? ' · đề xuất' : ''}</span></a>`).join('')}</div></div>` : ''}
+    ${v.thumbsDoc?.length ? `<div class="kitf"><b>Thumbnail dọc 9:16 — ảnh bìa khi đăng Facebook</b><div class="kthumbs doc">${v.thumbsDoc.map((t, i) => `<a href="${esc(t)}" download="${esc(v.slug)}-thumb-doc-${'abc'[i] ?? i}.jpg" title="Tải xuống"><img src="${esc(t)}" alt="Mẫu dọc ${'ABC'[i] ?? i}"><span>${'ABC'[i] ?? i}${i === 0 ? ' · đề xuất' : ''}</span></a>`).join('')}</div></div>` : ''}
     <div class="row">${v.captions ? `<a class="btn sm" href="${esc(v.captions)}" download="${esc(v.slug)}.srt">Tải phụ đề .srt</a>` : ''}<a class="btn sm" href="/output/${esc(v.slug)}/video.mp4" download="${esc(v.slug)}.mp4">Tải video</a></div>
     <div class="kitf"><b>Checklist khi đăng</b>${steps.map((s, i) => `<label class="check"><input type="checkbox" data-kit="${i}" ${done.includes(i) ? 'checked' : ''}> ${esc(s)}</label>`).join('')}
       <p class="muted small">Sau khi tải lên, Studio tự nhận ra video (trùng tiêu đề) và theo dõi trạng thái.</p></div>
